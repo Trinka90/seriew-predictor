@@ -53568,6 +53568,450 @@
 "n_titoli": 9
 }
 },
+"8e3d13f5f22e9105be554ed953fad73c0bdbf5a1": {
+"data": "2026-11-07",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna indicazione di chiusura"
+},
+"n_titoli": 21
+}
+},
+"04a443aec073535d320f447447934d049cce6814": {
+"data": "2026-11-07",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 3
+}
+},
+"fe3e5be777a5fb79c3458c66ade6a8bc1dd9aecd": {
+"data": "2026-11-07",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione su porte chiuse"
+},
+"n_titoli": 6
+}
+},
+"d5f24ad2a079965f7c76f07cb6ea8c0e8d7fb8af": {
+"data": "2026-11-07",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione su porte chiuse"
+},
+"n_titoli": 8
+}
+},
+"e0cfca7dafc79b07a433fdd7f0c9572a4f0ff541": {
+"data": "2026-11-07",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Gallagher",
+"ruolo": "centrocampista",
+"importanza": "riserva",
+"motivo": "infortunio",
+"certezza": "in dubbio",
+"titoli": [
+14
+],
+"fonte": "Stoke City team news: Galbraith suspended for Blackburn trip as Robins waits on Gallagher return - Dave.Sport"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "positivo",
+"note": "Dickie rientra prima del previsto, quattro giocatori tornano disponibili."
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Mo Toure",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+16
+],
+"fonte": "Norwich City were missing Mo Toure - but Jovon Makama is ready to fill the void - The72"
+},
+{
+"nome": "Field",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+18
+],
+"fonte": "Field and Wright soften double midfield injury blow for Clement - Eastern Daily Press"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 20
+}
+},
+"812ea1b51709f533603c3eedd74d31373241d90a": {
+"data": "2026-11-07",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "positivo",
+"note": "Vittoria 1-0 con Okafor, due rientri dall'infortunio."
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Mathys Tel",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+28,
+31
+],
+"fonte": "Tottenham’s Roberto De Zerbi fears Mathys Tel suffered a ‘bad injury’ in Leeds defeat - The New York Times"
+},
+{
+"nome": "Xavi Simons",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+41,
+46
+],
+"fonte": "Xavi Simons injury latest and return date as update issued on Tottenham star - Football London"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Sconfitta 1-0, infortunio grave a Tel, polemiche arbitrali."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Leeds vince 1-0, Tel infortunato, Bogle sfugge al rosso."
+},
+"n_titoli": 50
+}
+},
+"756060119fe0a8494dd93cb1b13f37d11a3384b7": {
+"data": "2026-11-07",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Thomas Waddingham",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+14
+],
+"fonte": "Pompey boss' frank Thomas Waddingham admission as he rules out Stoke selection - Portsmouth News"
+},
+{
+"nome": "Connor Ogilvie",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "in dubbio",
+"titoli": [
+12
+],
+"fonte": "Pompey boss provides concerning Connor Ogilvie latest as injury frustrations continue - Portsmouth News"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "13 assenti e 1 dubbio; infortunio lungo per un giocatore da 3 milioni."
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione specifica sugli assenti per questa partita nei titoli forniti."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Scontro diretto per la promozione; Portsmouth in emergenza."
+},
+"n_titoli": 30
+}
+},
+"9402edae6bc48169d9567bf6d9775d906909225a": {
+"data": "2026-11-07",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Sam Smith",
+"ruolo": "attaccante",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+4
+],
+"fonte": "Wrexham striker Sam Smith to miss rest of the season with cruciate injury - The Leader Wrexham"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Crisi in attacco dopo l'infortunio di Smith, poche opzioni per Parkinson."
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 23
+}
+},
+"3f03a2c750f99d66e0b39e6410470ef621b1a466": {
+"data": "2026-11-07",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Risultato negativo recente in casa, giornata da dimenticare."
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Quattro giocatori diffidati, altre assenze non specificate nei titoli."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessuna informazione rilevante aggiuntiva."
+},
+"n_titoli": 17
+}
+},
+"73e631f03b03f493a94b64333970914741bb9af2": {
+"data": "2026-11-07",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione disponibile."
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione disponibile."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessuna informazione rilevante nei titoli."
+},
+"n_titoli": 1
+}
+},
+"0f883244dcae2a2b583425f4ded1db1e0113a8b4": {
+"data": "2026-11-07",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Recio",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "altro",
+"certezza": "probabile",
+"titoli": [
+1
+],
+"fonte": "El Málaga descansa este lunes pendiente del virus de Recio y los cinco lesionados - FútbolFantasy"
+},
+{
+"nome": "Puga",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+3,
+5
+],
+"fonte": "Puga se cae la convocatoria para el choque contra el Racing por molestias en la rodilla - 101TV"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Infortuni chiave, ma squadra pronta per la sfida."
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna assenza segnalata, squadra in forma."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita in stadio aperto, nessun problema di sicurezza."
+},
+"n_titoli": 25
+}
+},
+"68993df802c4f150bdafe2aad0113a44d80cfdfc": {
+"data": "2026-11-07",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Squadra in difficoltà, cerca la svolta contro il Konyaspor"
+},
+"ospite": {
+"assenti": [],
+"turnover": "medio",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Rotazione prevista nel corridoio destro"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 14
+}
+},
+"98e3b71baf58b8dd01aa51393ea73fa065ae0eed": {
+"data": "2026-11-07",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "positivo",
+"note": "Cagliari in forma, vittoria recente"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Frosinone senza indisponibilità note"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita a porte aperte, clima positivo per Cagliari"
+},
+"n_titoli": 50
+}
+},
 "_ultima": {
 "Andorra|Burgos|2026-10-26": {
 "data": "2026-10-26",
@@ -66268,7 +66712,7 @@
 "campo_neutro": false,
 "note": "nessuna indicazione di chiusura"
 },
-"n_titoli": 20
+"n_titoli": 21
 }
 },
 "Nurnberg|Darmstadt|2026-11-07": {
@@ -66279,21 +66723,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione su assenze"
+"note": "nessuna informazione su assenti"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione su assenze"
+"note": "nessuna informazione su assenti"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
 "note": "nessuna informazione su porte chiuse"
 },
-"n_titoli": 5
+"n_titoli": 6
 }
 },
 "Osnabruck|Kaiserslautern|2026-11-07": {
@@ -66318,29 +66762,41 @@
 "campo_neutro": false,
 "note": "nessuna informazione su porte chiuse"
 },
-"n_titoli": 7
+"n_titoli": 8
 }
 },
 "Bristol City|Norwich|2026-11-07": {
 "data": "2026-11-07",
 "r": {
 "casa": {
-"assenti": [],
+"assenti": [
+{
+"nome": "Gallagher",
+"ruolo": "centrocampista",
+"importanza": "riserva",
+"motivo": "infortunio",
+"certezza": "in dubbio",
+"titoli": [
+14
+],
+"fonte": "Stoke City team news: Galbraith suspended for Blackburn trip as Robins waits on Gallagher return - Dave.Sport"
+}
+],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "positivo",
-"note": "ritorni giocatori, squadra rinforzata"
+"note": "Dickie rientra prima del previsto, quattro giocatori tornano disponibili."
 },
 "ospite": {
 "assenti": [
 {
 "nome": "Mo Toure",
-"ruolo": "centrocampista",
+"ruolo": "difensore",
 "importanza": "titolare",
-"motivo": "altro",
+"motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-13
+16
 ],
 "fonte": "Norwich City were missing Mo Toure - but Jovon Makama is ready to fill the void - The72"
 },
@@ -66351,7 +66807,7 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-14
+18
 ],
 "fonte": "Field and Wright soften double midfield injury blow for Clement - Eastern Daily Press"
 },
@@ -66364,7 +66820,9 @@
 "titoli": [
 14
 ],
-"fonte": "Field and Wright soften double midfield injury blow for Clement - Eastern Daily Press"
+"fonte": "Field and Wright soften double midfield injury blow for Clement - Eastern Daily Press",
+"visto": "2026-11-07",
+"memoria": true
 },
 {
 "nome": "Mo Touré",
@@ -66395,15 +66853,15 @@
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "negativo",
-"note": "infortuni a centrocampo"
+"clima": "neutro",
+"note": ""
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "sfida equilibrata"
+"note": ""
 },
-"n_titoli": 16
+"n_titoli": 20
 }
 },
 "Leeds|Tottenham|2026-11-07": {
@@ -66420,7 +66878,9 @@
 "titoli": [
 17
 ],
-"fonte": "Calvert-Lewin + Stach: Leeds injury latest for FPL Gameweek 10 - www.fantasyfootballscout.co.uk"
+"fonte": "Calvert-Lewin + Stach: Leeds injury latest for FPL Gameweek 10 - www.fantasyfootballscout.co.uk",
+"visto": "2026-11-07",
+"memoria": true
 },
 {
 "nome": "Dominic Calvert-Lewin",
@@ -66465,13 +66925,37 @@
 "memoria": true
 }
 ],
-"turnover": "medio",
+"turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Leeds con due assenti chiave, ma senza grandi cambi di formazione"
+"clima": "positivo",
+"note": "Vittoria 1-0 con Okafor, due rientri dall'infortunio."
 },
 "ospite": {
 "assenti": [
+{
+"nome": "Mathys Tel",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+28,
+31
+],
+"fonte": "Tottenham’s Roberto De Zerbi fears Mathys Tel suffered a ‘bad injury’ in Leeds defeat - The New York Times"
+},
+{
+"nome": "Xavi Simons",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+41,
+46
+],
+"fonte": "Xavi Simons injury latest and return date as update issued on Tottenham star - Football London"
+},
 {
 "nome": "Porro",
 "ruolo": "difensore",
@@ -66481,7 +66965,9 @@
 "titoli": [
 34
 ],
-"fonte": "De Zerbi reveals Tottenham right-back conundrum in new Porro injury update - London Evening Standard"
+"fonte": "De Zerbi reveals Tottenham right-back conundrum in new Porro injury update - London Evening Standard",
+"visto": "2026-11-07",
+"memoria": true
 },
 {
 "nome": "Pedro Porro",
@@ -66494,21 +66980,6 @@
 ],
 "fonte": "De Zerbi reveals Tottenham right-back conundrum in new Porro injury update - London Evening Standard",
 "visto": "2026-11-07",
-"memoria": true
-},
-{
-"nome": "Xavi Simons",
-"ruolo": "centrocampista",
-"importanza": "stella",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-13,
-25,
-29
-],
-"fonte": "Xavi Simons injury latest and return date as update issued on Tottenham star - Football London",
-"visto": "2026-11-06",
 "memoria": true
 },
 {
@@ -66555,15 +67026,15 @@
 "memoria": true
 }
 ],
-"turnover": "medio",
+"turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "Spurs colpiti da più assenze importanti"
+"note": "Sconfitta 1-0, infortunio grave a Tel, polemiche arbitrali."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Leeds in casa, Spurs con diversi assenti"
+"note": "Leeds vince 1-0, Tel infortunato, Bogle sfugge al rosso."
 },
 "n_titoli": 50
 }
@@ -66574,24 +67045,13 @@
 "casa": {
 "assenti": [
 {
-"nome": "Marko Milovanović",
-"ruolo": "attaccante",
-"importanza": "stella",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-6
-],
-"fonte": "Portsmouth vs Stoke injury news: Milovanović ruled out as Pompey await scan results - Dave.Sport"
-},
-{
 "nome": "Thomas Waddingham",
 "ruolo": "attaccante",
 "importanza": "titolare",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-12
+14
 ],
 "fonte": "Pompey boss' frank Thomas Waddingham admission as he rules out Stoke selection - Portsmouth News"
 },
@@ -66600,11 +67060,24 @@
 "ruolo": "centrocampista",
 "importanza": "titolare",
 "motivo": "infortunio",
-"certezza": "probabile",
+"certezza": "in dubbio",
 "titoli": [
-10
+12
 ],
 "fonte": "Pompey boss provides concerning Connor Ogilvie latest as injury frustrations continue - Portsmouth News"
+},
+{
+"nome": "Marko Milovanović",
+"ruolo": "attaccante",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+6
+],
+"fonte": "Portsmouth vs Stoke injury news: Milovanović ruled out as Pompey await scan results - Dave.Sport",
+"visto": "2026-11-07",
+"memoria": true
 },
 {
 "nome": "Stephen Welsh",
@@ -66620,24 +67093,24 @@
 "memoria": true
 }
 ],
-"turnover": "medio",
+"turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "Molti infortuni, dubbio su scelta titolare"
+"note": "13 assenti e 1 dubbio; infortunio lungo per un giocatore da 3 milioni."
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna assenza segnalata"
+"note": "Nessuna informazione specifica sugli assenti per questa partita nei titoli forniti."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Partita regolare senza restrizioni"
+"note": "Scontro diretto per la promozione; Portsmouth in emergenza."
 },
-"n_titoli": 31
+"n_titoli": 30
 }
 },
 "Wrexham|Wolves|2026-11-07": {
@@ -66673,7 +67146,7 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "Infortuni colpiscono l'attacco di Wrexham"
+"note": "Crisi in attacco dopo l'infortunio di Smith, poche opzioni per Parkinson."
 },
 "ospite": {
 "assenti": [
@@ -66686,7 +67159,9 @@
 "titoli": [
 16
 ],
-"fonte": "‘Still got bundles’ - Raul Jimenez injury blow ‘gutting’ for Mexican striker as ex-Wolves star explains why proven Premier League star has plenty to offer - Goal.com"
+"fonte": "‘Still got bundles’ - Raul Jimenez injury blow ‘gutting’ for Mexican striker as ex-Wolves star explains why proven Premier League star has plenty to offer - Goal.com",
+"visto": "2026-11-07",
+"memoria": true
 },
 {
 "nome": "Raúl Jiménez",
@@ -66731,14 +67206,14 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Wolves senza il loro bomber"
+"note": ""
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Sfida decisiva in Championship"
+"note": ""
 },
-"n_titoli": 26
+"n_titoli": 23
 }
 },
 "Clermont|Rodez|2026-11-07": {
@@ -66749,21 +67224,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": ""
+"note": "Nessuna informazione disponibile."
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": ""
+"note": "Nessuna informazione disponibile."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": ""
+"note": "Nessuna informazione rilevante nei titoli."
 },
-"n_titoli": 2
+"n_titoli": 1
 }
 },
 "Malaga|Santander|2026-11-07": {
@@ -66772,46 +67247,45 @@
 "casa": {
 "assenti": [
 {
-"nome": "Puga",
-"ruolo": "centrocampista",
-"importanza": "riserva",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-3
-],
-"fonte": "Puga no se recupera a tiempo y se cae de la convocatoria - FútbolFantasy"
-},
-{
 "nome": "Recio",
 "ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "altro",
+"certezza": "probabile",
+"titoli": [
+1
+],
+"fonte": "El Málaga descansa este lunes pendiente del virus de Recio y los cinco lesionados - FútbolFantasy"
+},
+{
+"nome": "Puga",
+"ruolo": "centrocampista",
 "importanza": "titolare",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-1
+3,
+5
 ],
-"fonte": "El Málaga descansa este lunes pendiente del virus de Recio y los cinco lesionados - FútbolFantasy",
-"visto": "2026-11-07",
-"memoria": true
+"fonte": "Puga se cae la convocatoria para el choque contra el Racing por molestias en la rodilla - 101TV"
 }
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Virus e cinque lesionati, ma solo Puga confermato assente"
+"note": "Infortuni chiave, ma squadra pronta per la sfida."
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna informazione su assenze"
+"note": "Nessuna assenza segnalata, squadra in forma."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Partita regolare senza restrizioni"
+"note": "Partita in stadio aperto, nessun problema di sicurezza."
 },
 "n_titoli": 25
 }
@@ -66823,22 +67297,22 @@
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna informazione su assenti"
+"clima": "negativo",
+"note": "Squadra in difficoltà, cerca la svolta contro il Konyaspor"
 },
 "ospite": {
 "assenti": [],
-"turnover": "nessuno",
+"turnover": "medio",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione su assenti"
+"note": "Rotazione prevista nel corridoio destro"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "nessuna indicazione di porte chiuse"
+"note": ""
 },
-"n_titoli": 15
+"n_titoli": 14
 }
 },
 "Cagliari|Frosinone|2026-11-07": {
@@ -66855,7 +67329,9 @@
 "titoli": [
 3
 ],
-"fonte": "Cagliari-Frosinone, le formazioni ufficiali: la scelta su Mendy e Bobcek! Wink fuori per infortunio - SOS Fanta"
+"fonte": "Cagliari-Frosinone, le formazioni ufficiali: la scelta su Mendy e Bobcek! Wink fuori per infortunio - SOS Fanta",
+"visto": "2026-11-07",
+"memoria": true
 },
 {
 "nome": "Mina",
@@ -66914,8 +67390,8 @@
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": ""
+"clima": "positivo",
+"note": "Cagliari in forma, vittoria recente"
 },
 "ospite": {
 "assenti": [
@@ -66936,12 +67412,12 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": ""
+"note": "Frosinone senza indisponibilità note"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": ""
+"note": "Partita a porte aperte, clima positivo per Cagliari"
 },
 "n_titoli": 50
 }
@@ -67173,20 +67649,20 @@
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna informazione su assenze"
+"clima": "negativo",
+"note": "Risultato negativo recente in casa, giornata da dimenticare."
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione su assenze"
+"note": "Quattro giocatori diffidati, altre assenze non specificate nei titoli."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "nessuna informazione su porte chiuse"
+"note": "Nessuna informazione rilevante aggiuntiva."
 },
 "n_titoli": 17
 }
@@ -67199,21 +67675,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna informazione su assenti"
+"note": ""
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna informazione su assenti"
+"note": ""
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Nessun dato su porte chiuse"
+"note": ""
 },
-"n_titoli": 2
+"n_titoli": 3
 }
 },
 "Torino|Lecce|2026-11-07": {
@@ -74322,16 +74798,29 @@
 },
 "Bristol City|Norwich|2026-11-07": {
 "data": "2026-11-07",
-"casa": {},
+"casa": {
+"gallagher": {
+"nome": "Gallagher",
+"ruolo": "centrocampista",
+"importanza": "riserva",
+"motivo": "infortunio",
+"certezza": "in dubbio",
+"titoli": [
+14
+],
+"fonte": "Stoke City team news: Galbraith suspended for Blackburn trip as Robins waits on Gallagher return - Dave.Sport",
+"visto": "2026-11-07"
+}
+},
 "ospite": {
 "mo toure": {
 "nome": "Mo Toure",
-"ruolo": "centrocampista",
+"ruolo": "difensore",
 "importanza": "titolare",
-"motivo": "altro",
+"motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-13
+16
 ],
 "fonte": "Norwich City were missing Mo Toure - but Jovon Makama is ready to fill the void - The72",
 "visto": "2026-11-07"
@@ -74343,7 +74832,7 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-14
+18
 ],
 "fonte": "Field and Wright soften double midfield injury blow for Clement - Eastern Daily Press",
 "visto": "2026-11-07"
@@ -74442,6 +74931,32 @@
 }
 },
 "ospite": {
+"mathys tel": {
+"nome": "Mathys Tel",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+28,
+31
+],
+"fonte": "Tottenham’s Roberto De Zerbi fears Mathys Tel suffered a ‘bad injury’ in Leeds defeat - The New York Times",
+"visto": "2026-11-07"
+},
+"xavi simons": {
+"nome": "Xavi Simons",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+41,
+46
+],
+"fonte": "Xavi Simons injury latest and return date as update issued on Tottenham star - Football London",
+"visto": "2026-11-07"
+},
 "porro": {
 "nome": "Porro",
 "ruolo": "difensore",
@@ -74465,20 +74980,6 @@
 ],
 "fonte": "De Zerbi reveals Tottenham right-back conundrum in new Porro injury update - London Evening Standard",
 "visto": "2026-11-07"
-},
-"xavi simons": {
-"nome": "Xavi Simons",
-"ruolo": "centrocampista",
-"importanza": "stella",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-13,
-25,
-29
-],
-"fonte": "Xavi Simons injury latest and return date as update issued on Tottenham star - Football London",
-"visto": "2026-11-06"
 },
 "savio": {
 "nome": "Savio",
@@ -74525,6 +75026,30 @@
 "Portsmouth|Stoke|2026-11-07": {
 "data": "2026-11-07",
 "casa": {
+"thomas waddingham": {
+"nome": "Thomas Waddingham",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+14
+],
+"fonte": "Pompey boss' frank Thomas Waddingham admission as he rules out Stoke selection - Portsmouth News",
+"visto": "2026-11-07"
+},
+"connor ogilvie": {
+"nome": "Connor Ogilvie",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "in dubbio",
+"titoli": [
+12
+],
+"fonte": "Pompey boss provides concerning Connor Ogilvie latest as injury frustrations continue - Portsmouth News",
+"visto": "2026-11-07"
+},
 "marko milovanović": {
 "nome": "Marko Milovanović",
 "ruolo": "attaccante",
@@ -74535,30 +75060,6 @@
 6
 ],
 "fonte": "Portsmouth vs Stoke injury news: Milovanović ruled out as Pompey await scan results - Dave.Sport",
-"visto": "2026-11-07"
-},
-"thomas waddingham": {
-"nome": "Thomas Waddingham",
-"ruolo": "attaccante",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-12
-],
-"fonte": "Pompey boss' frank Thomas Waddingham admission as he rules out Stoke selection - Portsmouth News",
-"visto": "2026-11-07"
-},
-"connor ogilvie": {
-"nome": "Connor Ogilvie",
-"ruolo": "centrocampista",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "probabile",
-"titoli": [
-10
-],
-"fonte": "Pompey boss provides concerning Connor Ogilvie latest as injury frustrations continue - Portsmouth News",
 "visto": "2026-11-07"
 },
 "stephen welsh": {
@@ -74663,28 +75164,29 @@
 "Malaga|Santander|2026-11-07": {
 "data": "2026-11-07",
 "casa": {
-"puga": {
-"nome": "Puga",
-"ruolo": "centrocampista",
-"importanza": "riserva",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-3
-],
-"fonte": "Puga no se recupera a tiempo y se cae de la convocatoria - FútbolFantasy",
-"visto": "2026-11-07"
-},
 "recio": {
 "nome": "Recio",
 "ruolo": "difensore",
 "importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
+"motivo": "altro",
+"certezza": "probabile",
 "titoli": [
 1
 ],
 "fonte": "El Málaga descansa este lunes pendiente del virus de Recio y los cinco lesionados - FútbolFantasy",
+"visto": "2026-11-07"
+},
+"puga": {
+"nome": "Puga",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+3,
+5
+],
+"fonte": "Puga se cae la convocatoria para el choque contra el Racing por molestias en la rodilla - 101TV",
 "visto": "2026-11-07"
 }
 },
