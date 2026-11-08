@@ -93,6 +93,11 @@ jobs:
         if: contains(github.event.head_commit.message, '[analisi-sport]')
         run: python experiments/analisi_sport.py
         continue-on-error: true
+      - name: Backtest bookmaker
+        if: contains(github.event.head_commit.message, '[bookmaker]')
+        working-directory: engine
+        run: python ../experiments/backtest_bookmaker.py
+        continue-on-error: true
       - name: Salva risultati
         run: |
           git config user.name "github-actions[bot]"
