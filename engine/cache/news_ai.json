@@ -57080,6 +57080,639 @@
 "n_titoli": 5
 }
 },
+"6572dad3adc4adb4f3b7bb5b14192282578641c5": {
+"data": "2026-11-08",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Formazione annunciata, nessun assente rilevante nei titoli."
+},
+"ospite": {
+"assenti": [],
+"turnover": "medio",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Watanabe torna titolare, Van Bronckhorst fa un solo cambio."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Feyenoord cerca vittoria dopo ko in Champions League."
+},
+"n_titoli": 40
+}
+},
+"4eae084bb217f077a68913448448bf208a018efc": {
+"data": "2026-11-08",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Di Lorenzo",
+"ruolo": "difensore",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+16
+],
+"fonte": "Napoli, il punto sugli infortunati: lungo stop per Di Lorenzo. Olivera recuperato - La Gazzetta dello Sport"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Tensione con De Laurentiis, rischio esonero per Allegri."
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Gattuso preoccupato per Tavares, ma convocato."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Sfida al Maradona, Napoli in difficoltà recente contro la Lazio."
+},
+"n_titoli": 50
+}
+},
+"9702308590bd047aab6aa673020ef1002e2675ed": {
+"data": "2026-11-08",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "positivo",
+"note": "Squadra non-league che si sente in grado di fare l'impresa."
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione specifica su assenze o turnover nei titoli."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "FA Cup, possibile sorpresa della non-league."
+},
+"n_titoli": 9
+}
+},
+"7e0963b8718bfd113c1258ef178c7dde071d0405": {
+"data": "2026-11-08",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "positivo",
+"note": "Vittoria in Champions League contro il PSV quattro giorni fa."
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Tre cambi rispetto alla partita contro il Salzburg, ma nessun assente nominato."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Derby belga; Brugge in forma dopo la vittoria in CL."
+},
+"n_titoli": 25
+}
+},
+"8d5eca4dfd66c1a82601f1abc5be93a0c7e9b798": {
+"data": "2026-11-08",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione specifica sugli assenti"
+},
+"ospite": {
+"assenti": [],
+"turnover": "medio",
+"nuovo_allenatore": true,
+"clima": "positivo",
+"note": "3 assenti non nominati; esordio di Belözoğlu"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Prima di Belözoğlu; Fenerbahce reduce da vittoria su Liverpool"
+},
+"n_titoli": 50
+}
+},
+"a3d2dd9e6df417183bd78a0d56eaf74ae8c4e536": {
+"data": "2026-11-08",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna assenza rilevante nei titoli."
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "positivo",
+"note": "Once de gala per tornare alla vittoria; Lo Celso escluso per scelta tecnica."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Si confrontano le rispettive strisce di risultati."
+},
+"n_titoli": 39
+}
+},
+"c6c8c1c5a158a02b90fb5815e749a7de159e2449": {
+"data": "2026-11-08",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Van den Brom",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+15
+],
+"fonte": "Vier afwezigen bij FC Twente tegen Pafos: Van den Brom baalt van herstel - Twente Insite"
+},
+{
+"nome": "Unnerstall",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+14
+],
+"fonte": "Vermoedelijke opstelling FC Twente: Drommel vervangt Unnerstall tegen Pafos - VoetbalNieuws.nl"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Twente affronta la partita con due difensori assenti."
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Amrabat",
+"ruolo": "difensore",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+23,
+25
+],
+"fonte": "Vermoedelijke opstelling Ajax: Míchel moet puzzelen door gemis Amrabat en Brandt - VoetbalPrimeur"
+},
+{
+"nome": "Brandt",
+"ruolo": "centrocampista",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+23,
+25
+],
+"fonte": "Vermoedelijke opstelling Ajax: Míchel moet puzzelen door gemis Amrabat en Brandt - VoetbalPrimeur"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Ajax manca due stelle difensive e di centrocampo."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita in stadio aperto, nessuna rotazione prevista."
+},
+"n_titoli": 41
+}
+},
+"c4b41e588c6eab86c90e822efa801a375ce77768": {
+"data": "2026-11-08",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Jean-Philippe Mateta",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "squalifica",
+"certezza": "certo",
+"titoli": [
+12,
+19
+],
+"fonte": "Crystal Palace vs Liverpool Predicted Lineups and Team News: Mateta Banned, Gravenberch Doubt - The False 9"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "positivo",
+"note": "Mateta squalificato per il rosso. Squadra motivata per un risultato importante."
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Jeremie Frimpong",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "in dubbio",
+"titoli": [
+28,
+35,
+42
+],
+"fonte": "Frimpong Injury Update and Return Date: Not Before the Break, Iraola Said - The False 9"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Gravenberch e Frimpong in dubbio per infortuni. Ekitike non citato come assente."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita di Premier League a Selhurst Park."
+},
+"n_titoli": 50
+}
+},
+"3ac5e6fc4e57b6c3c38f118e43a7c57a6ee7f539": {
+"data": "2026-11-08",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Pavlovic",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+5
+],
+"fonte": "Genoa-Milan, probabili formazioni e ultime notizie: Pavlovic out, Ramos guida l'attacco - Tribuna.com"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Pavlovic out, Ramos guida l'attacco"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Tornano i big dopo la disfatta in Europa League"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita degli ex: El Shaarawy e Messias"
+},
+"n_titoli": 50
+}
+},
+"7ca8bc79d58608630b4b2f593bbd1f33ea63bf2e": {
+"data": "2026-11-08",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Birindelli",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+6
+],
+"fonte": "Monza, Juric: \"Perdiamo Birindelli, rientrano Pessina e Ziolkowski\" - Fantacalcio"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Juric in difficoltà, panchina a rischio dopo risultati negativi"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Crisi profonda, dibattito su esonero Sarri, serve svolta"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Derby lombardo ad alta tensione, entrambe in crisi"
+},
+"n_titoli": 50
+}
+},
+"f4ce6e7c95b30d12ff557faaa4fd4a9583cafd5b": {
+"data": "2026-11-08",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Lacroix",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+8
+],
+"fonte": "Lacroix Injury Update and Return Date: Out Beyond the Break - The False 9"
+},
+{
+"nome": "Diarra",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "in dubbio",
+"titoli": [
+19
+],
+"fonte": "Le Bris provides Diarra injury update - Sunderland AFC"
+}
+],
+"turnover": "medio",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Sette cambi previsti nell'undici titolare rispetto alla gara precedente."
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Malo Gusto",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+35
+],
+"fonte": "Chelsea injury news: When will James, Fernandez, Lavia and Gusto return? - Pulse Nigeria"
+},
+{
+"nome": "João Pedro",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+37
+],
+"fonte": "Xabi Alonso confirms Joao Pedro injury latest - EPL Index"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Nove giocatori assenti, tra cui Caicedo e Martinez in dubbio."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Match di Premier League con diverse assenze per infortuni."
+},
+"n_titoli": 44
+}
+},
+"bc63c2943477a07b51b42174271535655cd3241b": {
+"data": "2026-11-08",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Due ko nelle ultime tre, cerca primo successo in casa"
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Nador",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+13,
+15,
+17
+],
+"fonte": "VIRTUS ENTELLA-MODENA, LE PROBABILI FORMAZIONI: ASSENTE NADOR, BELOTTI POTREBBE ANCHE NON PARTIRE DALL'INIZIO - Modena Sportiva"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "positivo",
+"note": "Nador out, Belotti potrebbe partire dalla panchina"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Precedenti in perfetto equilibrio a Chiavari"
+},
+"n_titoli": 36
+}
+},
+"e5026dcd67970b9d66da5f61ab038488e8d97820": {
+"data": "2026-11-08",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione rilevante nei titoli."
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione rilevante nei titoli."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "FA Cup, nessuna informazione specifica disponibile."
+},
+"n_titoli": 3
+}
+},
+"90786ae7002d4c00f851cdb3f1413389099dc29f": {
+"data": "2026-11-08",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione rilevante nei titoli."
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione rilevante nei titoli."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessuna informazione rilevante nei titoli."
+},
+"n_titoli": 7
+}
+},
+"283e892569c11151f6a6648e670a66d205c1a9db": {
+"data": "2026-11-08",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna assenza confermata per Wimborne Town."
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna assenza confermata per Crawley Town."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita in stadio aperto, nessuna informazione su chiusura."
+},
+"n_titoli": 13
+}
+},
+"efb3ab6b219902dd23dd28220cbf707b2091459f": {
+"data": "2026-11-08",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna assenza confermata per il Girona."
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna assenza confermata per l'Almeria."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita in stadio aperto, clima neutro."
+},
+"n_titoli": 12
+}
+},
+"c6b29849fc9c1ebfb2b57b5a187465bac148fb02": {
+"data": "2026-11-08",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Sarr",
+"ruolo": "centrocampista",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+4
+],
+"fonte": "Oyarzabal entra en la convocatoria; Sarr, baja confirmada - Jornada Perfecta"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Sarr out; Oyarzabal disponibile; un altro pilastro non recuperato in tempo"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessun assente specifico identificato nei titoli disponibili"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "La Liga, giornata 12"
+},
+"n_titoli": 16
+}
+},
+"b9b1a9c61cc18d1ebd28f9de2adef2c664617513": {
+"data": "2026-11-08",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 6
+}
+},
 "_ultima": {
 "Andorra|Burgos|2026-10-26": {
 "data": "2026-10-26",
@@ -71832,19 +72465,19 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna assenza segnalata"
+"note": "Formazione annunciata, nessun assente rilevante nei titoli."
 },
 "ospite": {
 "assenti": [],
-"turnover": "nessuno",
+"turnover": "medio",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna assenza segnalata"
+"note": "Watanabe torna titolare, Van Bronckhorst fa un solo cambio."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "partita regolare"
+"note": "Feyenoord cerca vittoria dopo ko in Champions League."
 },
 "n_titoli": 40
 }
@@ -71861,8 +72494,7 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-17,
-31
+16
 ],
 "fonte": "Napoli, il punto sugli infortunati: lungo stop per Di Lorenzo. Olivera recuperato - La Gazzetta dello Sport"
 },
@@ -71880,10 +72512,10 @@
 "memoria": true
 }
 ],
-"turnover": "medio",
+"turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "Numerosi assenti chiave"
+"note": "Tensione con De Laurentiis, rischio esonero per Allegri."
 },
 "ospite": {
 "assenti": [
@@ -71897,18 +72529,20 @@
 35,
 39
 ],
-"fonte": "Lazio, dopo il ko di Zaccagni anche Tavares preoccupa Gattuso - Corriere dello Sport"
+"fonte": "Lazio, dopo il ko di Zaccagni anche Tavares preoccupa Gattuso - Corriere dello Sport",
+"visto": "2026-11-08",
+"memoria": true
 }
 ],
-"turnover": "medio",
+"turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Solo un assente"
+"note": "Gattuso preoccupato per Tavares, ma convocato."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Partita regolare senza restrizioni"
+"note": "Sfida al Maradona, Napoli in difficoltà recente contro la Lazio."
 },
 "n_titoli": 50
 }
@@ -71920,22 +72554,22 @@
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": ""
+"clima": "positivo",
+"note": "Squadra non-league che si sente in grado di fare l'impresa."
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": ""
+"note": "Nessuna informazione specifica su assenze o turnover nei titoli."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": ""
+"note": "FA Cup, possibile sorpresa della non-league."
 },
-"n_titoli": 6
+"n_titoli": 9
 }
 },
 "Bochum|Karlsruhe|2026-11-08": {
@@ -71970,22 +72604,22 @@
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna informazione su assenti"
+"clima": "positivo",
+"note": "Vittoria in Champions League contro il PSV quattro giorni fa."
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione su assenti"
+"note": "Tre cambi rispetto alla partita contro il Salzburg, ma nessun assente nominato."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "nessuna informazione su porte chiuse"
+"note": "Derby belga; Brugge in forma dopo la vittoria in CL."
 },
-"n_titoli": 22
+"n_titoli": 25
 }
 },
 "Heidenheim|Hannover|2026-11-08": {
@@ -72046,19 +72680,19 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": ""
+"note": "Nessuna informazione specifica sugli assenti"
 },
 "ospite": {
 "assenti": [],
-"turnover": "nessuno",
+"turnover": "medio",
 "nuovo_allenatore": true,
-"clima": "negativo",
-"note": ""
+"clima": "positivo",
+"note": "3 assenti non nominati; esordio di Belözoğlu"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": ""
+"note": "Prima di Belözoğlu; Fenerbahce reduce da vittoria su Liverpool"
 },
 "n_titoli": 50
 }
@@ -72071,58 +72705,79 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna assenza segnalata"
+"note": "Nessuna assenza rilevante nei titoli."
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": "assenza confermata del centrocampista"
+"clima": "positivo",
+"note": "Once de gala per tornare alla vittoria; Lo Celso escluso per scelta tecnica."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "partita regolare"
+"note": "Si confrontano le rispettive strisce di risultati."
 },
-"n_titoli": 38
+"n_titoli": 39
 }
 },
 "Twente|Ajax|2026-11-08": {
 "data": "2026-11-08",
 "r": {
 "casa": {
-"assenti": [],
-"turnover": "medio",
+"assenti": [
+{
+"nome": "Van den Brom",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+15
+],
+"fonte": "Vier afwezigen bij FC Twente tegen Pafos: Van den Brom baalt van herstel - Twente Insite"
+},
+{
+"nome": "Unnerstall",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+14
+],
+"fonte": "Vermoedelijke opstelling FC Twente: Drommel vervangt Unnerstall tegen Pafos - VoetbalNieuws.nl"
+}
+],
+"turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "positivo",
-"note": "Vittoria in Conference League contro il Pafos, squadra in forma."
+"clima": "neutro",
+"note": "Twente affronta la partita con due difensori assenti."
 },
 "ospite": {
 "assenti": [
 {
 "nome": "Amrabat",
-"ruolo": "centrocampista",
-"importanza": "titolare",
+"ruolo": "difensore",
+"importanza": "stella",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
 23,
-25,
-29
+25
 ],
 "fonte": "Vermoedelijke opstelling Ajax: Míchel moet puzzelen door gemis Amrabat en Brandt - VoetbalPrimeur"
 },
 {
 "nome": "Brandt",
 "ruolo": "centrocampista",
-"importanza": "titolare",
+"importanza": "stella",
 "motivo": "infortunio",
-"certezza": "in dubbio",
+"certezza": "certo",
 "titoli": [
-1,
-16,
-23
+23,
+25
 ],
 "fonte": "Vermoedelijke opstelling Ajax: Míchel moet puzzelen door gemis Amrabat en Brandt - VoetbalPrimeur"
 },
@@ -72153,15 +72808,15 @@
 "memoria": true
 }
 ],
-"turnover": "medio",
+"turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Míchel deve risolvere il puzzle per le assenze e la forma."
+"note": "Ajax manca due stelle difensive e di centrocampo."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Topper dell'Eredivisie con Ajax in emergenza."
+"note": "Partita in stadio aperto, nessuna rotazione prevista."
 },
 "n_titoli": 41
 }
@@ -72235,7 +72890,7 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "positivo",
-"note": "Speranze di risultato importante contro il Liverpool."
+"note": "Mateta squalificato per il rosso. Squadra motivata per un risultato importante."
 },
 "ospite": {
 "assenti": [
@@ -72247,8 +72902,8 @@
 "certezza": "in dubbio",
 "titoli": [
 28,
-36,
-43
+35,
+42
 ],
 "fonte": "Frimpong Injury Update and Return Date: Not Before the Break, Iraola Said - The False 9"
 },
@@ -72263,7 +72918,9 @@
 35,
 42
 ],
-"fonte": "Gravenberch + Ekitike: Liverpool injury latest for FPL Gameweek 10 - www.fantasyfootballscout.co.uk"
+"fonte": "Gravenberch + Ekitike: Liverpool injury latest for FPL Gameweek 10 - www.fantasyfootballscout.co.uk",
+"visto": "2026-11-08",
+"memoria": true
 },
 {
 "nome": "Ryan Gravenberch",
@@ -72311,7 +72968,7 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Dubbii su Gravenberch, Frimpong ed Ekitike."
+"note": "Gravenberch e Frimpong in dubbio per infortuni. Ekitike non citato come assente."
 },
 "partita": {
 "porte_chiuse": false,
@@ -72333,7 +72990,7 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-4
+5
 ],
 "fonte": "Genoa-Milan, probabili formazioni e ultime notizie: Pavlovic out, Ramos guida l'attacco - Tribuna.com"
 }
@@ -72341,19 +72998,19 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Pavlovic out, Ramos guida l'attacco."
+"note": "Pavlovic out, Ramos guida l'attacco"
 },
 "ospite": {
 "assenti": [],
-"turnover": "medio",
+"turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "Amorim cambia 6 titolari dopo la disfatta in Europa League."
+"note": "Tornano i big dopo la disfatta in Europa League"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Partita degli ex: El Shaarawy e Messias."
+"note": "Partita degli ex: El Shaarawy e Messias"
 },
 "n_titoli": 50
 }
@@ -72415,19 +73072,19 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "Panchina di Juric a rischio, partita scacciacrisi"
+"note": "Juric in difficoltà, panchina a rischio dopo risultati negativi"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "Sarri sotto pressione, dibattito su possibile esonero"
+"note": "Crisi profonda, dibattito su esonero Sarri, serve svolta"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Derby lombardo, partita decisiva per entrambi gli allenatori"
+"note": "Derby lombardo ad alta tensione, entrambe in crisi"
 },
 "n_titoli": 50
 }
@@ -72548,28 +73205,28 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "Due ko nelle ultime tre, cerca primo successo casalingo"
+"note": "Due ko nelle ultime tre, cerca primo successo in casa"
 },
 "ospite": {
 "assenti": [
 {
 "nome": "Nador",
-"ruolo": "difensore",
+"ruolo": "centrocampista",
 "importanza": "titolare",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-1,
+13,
 15,
 17
 ],
-"fonte": "Modena FC - Resto del Carlino - Gialloblù sempre più contati, a Chiavari mancherà anche Nador - Parlandodisport.it"
+"fonte": "VIRTUS ENTELLA-MODENA, LE PROBABILI FORMAZIONI: ASSENTE NADOR, BELOTTI POTREBBE ANCHE NON PARTIRE DALL'INIZIO - Modena Sportiva"
 }
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "positivo",
-"note": "Galloppa fiducioso, Nador out, altro difensore assente"
+"note": "Nador out, Belotti potrebbe partire dalla panchina"
 },
 "partita": {
 "porte_chiuse": false,
@@ -72587,21 +73244,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": ""
+"note": "Nessuna informazione rilevante nei titoli."
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": ""
+"note": "Nessuna informazione rilevante nei titoli."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": ""
+"note": "FA Cup, nessuna informazione specifica disponibile."
 },
-"n_titoli": 1
+"n_titoli": 3
 }
 },
 "FC Koln|Leverkusen|2026-11-08": {
@@ -72612,19 +73269,19 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": ""
+"note": "Nessuna informazione rilevante nei titoli."
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": ""
+"note": "Nessuna informazione rilevante nei titoli."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": ""
+"note": "Nessuna informazione rilevante nei titoli."
 },
 "n_titoli": 7
 }
@@ -72745,22 +73402,22 @@
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "positivo",
-"note": "Atmosfera entusiasta, momento storico per il club"
+"clima": "neutro",
+"note": "Nessuna assenza confermata per Wimborne Town."
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Sills si aspetta formazione al completo"
+"note": "Nessuna assenza confermata per Crawley Town."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "FA Cup, Wimborne contro squadra di League Two"
+"note": "Partita in stadio aperto, nessuna informazione su chiusura."
 },
-"n_titoli": 14
+"n_titoli": 13
 }
 },
 "Girona|Almeria|2026-11-08": {
@@ -72771,19 +73428,19 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione su assenti"
+"note": "Nessuna assenza confermata per il Girona."
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione su assenti"
+"note": "Nessuna assenza confermata per l'Almeria."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "nessuna informazione su porte chiuse"
+"note": "Partita in stadio aperto, clima neutro."
 },
 "n_titoli": 12
 }
@@ -72794,20 +73451,9 @@
 "casa": {
 "assenti": [
 {
-"nome": "Matarazzo",
-"ruolo": "difensore",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-1
-],
-"fonte": "Matarazzo no recupera a un pilar a tiempo e incluye a Carrera en una convocatoria de 25 - Mundo Deportivo"
-},
-{
 "nome": "Sarr",
-"ruolo": "difensore",
-"importanza": "titolare",
+"ruolo": "centrocampista",
+"importanza": "stella",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
@@ -72818,22 +73464,22 @@
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Assenze di difensori chiave"
+"clima": "neutro",
+"note": "Sarr out; Oyarzabal disponibile; un altro pilastro non recuperato in tempo"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna assenza segnalata"
+"note": "Nessun assente specifico identificato nei titoli disponibili"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Partita regolare"
+"note": "La Liga, giornata 12"
 },
-"n_titoli": 17
+"n_titoli": 16
 }
 },
 "Alanyaspor|Trabzonspor|2026-11-08": {
@@ -72945,7 +73591,7 @@
 "campo_neutro": false,
 "note": ""
 },
-"n_titoli": 5
+"n_titoli": 6
 }
 },
 "AZ Alkmaar|Groningen|2026-11-08": {
@@ -80931,8 +81577,7 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-17,
-31
+16
 ],
 "fonte": "Napoli, il punto sugli infortunati: lungo stop per Di Lorenzo. Olivera recuperato - La Gazzetta dello Sport",
 "visto": "2026-11-08"
@@ -81003,18 +81648,42 @@
 },
 "Twente|Ajax|2026-11-08": {
 "data": "2026-11-08",
-"casa": {},
-"ospite": {
-"amrabat": {
-"nome": "Amrabat",
-"ruolo": "centrocampista",
+"casa": {
+"van den brom": {
+"nome": "Van den Brom",
+"ruolo": "difensore",
 "importanza": "titolare",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
+15
+],
+"fonte": "Vier afwezigen bij FC Twente tegen Pafos: Van den Brom baalt van herstel - Twente Insite",
+"visto": "2026-11-08"
+},
+"unnerstall": {
+"nome": "Unnerstall",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+14
+],
+"fonte": "Vermoedelijke opstelling FC Twente: Drommel vervangt Unnerstall tegen Pafos - VoetbalNieuws.nl",
+"visto": "2026-11-08"
+}
+},
+"ospite": {
+"amrabat": {
+"nome": "Amrabat",
+"ruolo": "difensore",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
 23,
-25,
-29
+25
 ],
 "fonte": "Vermoedelijke opstelling Ajax: Míchel moet puzzelen door gemis Amrabat en Brandt - VoetbalPrimeur",
 "visto": "2026-11-08"
@@ -81022,13 +81691,12 @@
 "brandt": {
 "nome": "Brandt",
 "ruolo": "centrocampista",
-"importanza": "titolare",
+"importanza": "stella",
 "motivo": "infortunio",
-"certezza": "in dubbio",
+"certezza": "certo",
 "titoli": [
-1,
-16,
-23
+23,
+25
 ],
 "fonte": "Vermoedelijke opstelling Ajax: Míchel moet puzzelen door gemis Amrabat en Brandt - VoetbalPrimeur",
 "visto": "2026-11-08"
@@ -81115,8 +81783,8 @@
 "certezza": "in dubbio",
 "titoli": [
 28,
-36,
-43
+35,
+42
 ],
 "fonte": "Frimpong Injury Update and Return Date: Not Before the Break, Iraola Said - The False 9",
 "visto": "2026-11-08"
@@ -81186,7 +81854,7 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-4
+5
 ],
 "fonte": "Genoa-Milan, probabili formazioni e ultime notizie: Pavlovic out, Ramos guida l'attacco - Tribuna.com",
 "visto": "2026-11-08"
@@ -81309,16 +81977,16 @@
 "ospite": {
 "nador": {
 "nome": "Nador",
-"ruolo": "difensore",
+"ruolo": "centrocampista",
 "importanza": "titolare",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-1,
+13,
 15,
 17
 ],
-"fonte": "Modena FC - Resto del Carlino - Gialloblù sempre più contati, a Chiavari mancherà anche Nador - Parlandodisport.it",
+"fonte": "VIRTUS ENTELLA-MODENA, LE PROBABILI FORMAZIONI: ASSENTE NADOR, BELOTTI POTREBBE ANCHE NON PARTIRE DALL'INIZIO - Modena Sportiva",
 "visto": "2026-11-08"
 }
 }
@@ -81398,22 +82066,10 @@
 "Sociedad|Vallecano|2026-11-08": {
 "data": "2026-11-08",
 "casa": {
-"matarazzo": {
-"nome": "Matarazzo",
-"ruolo": "difensore",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-1
-],
-"fonte": "Matarazzo no recupera a un pilar a tiempo e incluye a Carrera en una convocatoria de 25 - Mundo Deportivo",
-"visto": "2026-11-08"
-},
 "sarr": {
 "nome": "Sarr",
-"ruolo": "difensore",
-"importanza": "titolare",
+"ruolo": "centrocampista",
+"importanza": "stella",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
