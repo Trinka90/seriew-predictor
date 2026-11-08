@@ -21,9 +21,11 @@ MATCH_COLS = ["league", "season", "date", "home", "away", "fthg", "ftag", "hthg"
 STAT_MAP = {"fthg": "FTHG", "ftag": "FTAG", "hthg": "HTHG", "htag": "HTAG",
             "hs": "HS", "as_": "AS", "hst": "HST", "ast": "AST", "hc": "HC",
             "ac": "AC", "hy": "HY", "ay": "AY", "hr": "HR", "ar": "AR"}
+# Probabilità: 1X2 dalla media dei bookmaker, Over/Under 2.5 dalla quota migliore del mercato
+# (margine più basso: backtest_bookmaker.md, LogLoss 0,6799 -> 0,6779)
 ODDS = {"h": ["AvgH", "B365H", "PSH"], "d": ["AvgD", "B365D", "PSD"],
-        "a": ["AvgA", "B365A", "PSA"], "o25": ["Avg>2.5", "B365>2.5", "P>2.5"],
-        "u25": ["Avg<2.5", "B365<2.5", "P<2.5"]}
+        "a": ["AvgA", "B365A", "PSA"], "o25": ["Max>2.5", "Avg>2.5", "B365>2.5"],
+        "u25": ["Max<2.5", "Avg<2.5", "B365<2.5"]}
 BK = {"h": ["B365H"], "d": ["B365D"], "a": ["B365A"], "o25": ["B365>2.5"], "u25": ["B365<2.5"]}   # un solo bookmaker
 
 

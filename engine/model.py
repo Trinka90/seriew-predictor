@@ -106,14 +106,30 @@ def score_matrix(lam, mu, rho=0.0, maxg=C.MAX_GOALS):
     return M / M.sum()
 
 
+def devig(q):
+    """Toglie il margine con il metodo 'a potenza': p_i = q_i^k con somma 1.
+    Il bookmaker carica il margine soprattutto sugli sfavoriti: dividere tutto in proporzione (metodo
+    vecchio) sottostimava i favoriti di 2-4 punti. Backtest su 22.000 partite (backtest_bookmaker.md):
+    favorito al 64% -> esce 66,6% invece di 68,6%; LogLoss 1,0008 -> 0,9997."""
+    q = np.asarray(q, float)
+    s = q.sum()
+    if s <= 1.0001:
+        return q / s
+    lo, hi = 1.0, 3.0
+    for _ in range(60):
+        k = (lo + hi) / 2
+        lo, hi = (k, hi) if (q ** k).sum() > 1 else (lo, k)
+    p = q ** ((lo + hi) / 2)
+    return p / p.sum()
+
+
 def market_probs(oh, od, oa, oo=None, ou=None):
     """Probabilità implicite nelle quote, tolto il margine del bookmaker."""
     if not all(o and o > 1 and not np.isnan(o) for o in (oh, od, oa)):
         return None
-    q = np.array([1 / oh, 1 / od, 1 / oa])
-    out = {"1x2": q / q.sum()}
+    out = {"1x2": devig([1 / oh, 1 / od, 1 / oa])}
     if oo and ou and oo > 1 and ou > 1 and not (np.isnan(oo) or np.isnan(ou)):
-        out["over"] = (1 / oo) / (1 / oo + 1 / ou)
+        out["over"] = float(devig([1 / oo, 1 / ou])[0])
     return out
 
 
