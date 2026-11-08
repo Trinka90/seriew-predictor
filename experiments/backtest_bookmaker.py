@@ -131,6 +131,61 @@ for lo, hi in ((.4, .5), (.5, .6), (.6, .7), (.7, .8), (.8, 1.01)):
         row.append((int(k.sum()), pf[k].mean() if k.sum() else 0, (f[k] == y[te][k]).mean() if k.sum() else 0))
     rep.append(f"| {lo:.0%}-{min(hi,1):.0%} | {row[0][0]} | {row[0][1]:.1%} → {row[0][2]:.1%} | {row[1][1]:.1%} → {row[1][2]:.1%} |")
 
+# --- metodi per togliere il margine: proporzionale (oggi), potenza, Shin, additivo
+from scipy.optimize import brentq
+
+
+def m_prop(q):
+    return q / q.sum(1, keepdims=True)
+
+
+def m_power(q):
+    out = np.empty_like(q)
+    for i, r in enumerate(q):
+        k = brentq(lambda k: (r ** k).sum() - 1, 0.5, 3.0) if r.sum() > 1 else 1.0
+        out[i] = r ** k
+    return out / out.sum(1, keepdims=True)
+
+
+def m_shin(q):
+    out = np.empty_like(q)
+    for i, r in enumerate(q):
+        S = r.sum()
+        if S <= 1:
+            out[i] = r / S
+            continue
+        def tot(z):
+            return (np.sqrt(z * z + 4 * (1 - z) * r * r / S) - z).sum() / (2 * (1 - z)) - 1
+        try:
+            z = brentq(tot, 0.0, 0.4)
+        except Exception:
+            z = 0.0
+        out[i] = (np.sqrt(z * z + 4 * (1 - z) * r * r / S) - z) / (2 * (1 - z))
+    return out / out.sum(1, keepdims=True)
+
+
+def m_add(q):
+    p = q - (q.sum(1, keepdims=True) - 1) / q.shape[1]
+    p = np.clip(p, 1e-4, None)
+    return p / p.sum(1, keepdims=True)
+
+
+rep += ["", "## Come togliere il margine (giudizio 25-27, 1X2)", "",
+        "| Quote | Metodo | LogLoss | 60-70%: detto → uscito | 70-80%: detto → uscito | 80%+: detto → uscito |", "|---|---|---|---|---|---|"]
+yt = y[te]
+meth = {"proporzionale (oggi)": m_prop, "potenza": m_power, "Shin": m_shin, "additivo": m_add}
+for bk in ("Media", "Massimo", "Bet365"):
+    q = 1 / D[[f"{bk}_h", f"{bk}_d", f"{bk}_a"]].to_numpy(float)[te]
+    for mn, fn in meth.items():
+        p = fn(q)
+        cells = []
+        for lo, hi in ((.6, .7), (.7, .8), (.8, 1.01)):
+            f, pf = p.argmax(1), p.max(1)
+            k = (pf >= lo) & (pf < hi)
+            cells.append(f"{pf[k].mean():.1%} → {(f[k] == yt[k]).mean():.1%} ({int(k.sum())})" if k.sum() else "—")
+        out[f"{bk}_{mn}"] = ll(p, yt)
+        rep.append(f"| {bk} | {mn} | {ll(p, yt):.4f} | " + " | ".join(cells) + " |")
+
 # --- Over/Under 2.5
 oc = [n for n in OU if (_t[[f"{n}_o", f"{n}_u"]] > 1).all(1).mean() > 0.5]
 mo = data[[f"{n}_{k}" for n in oc for k in "ou"]].notna().all(1) & data["goals"].notna()
@@ -142,6 +197,9 @@ PO = {}
 for n in oc:
     q = 1 / O[[f"{n}_o", f"{n}_u"]].to_numpy(float)
     PO[n] = q[:, 0] / q.sum(1)
+    for mn, fn in (("potenza", m_power), ("Shin", m_shin)):
+        pp2 = np.clip(fn(q[teo])[:, 0], 1e-9, 1 - 1e-9)
+        rep.append(f"| {n} ({mn}) | {-np.mean(yo[teo]*np.log(pp2)+(1-yo[teo])*np.log(1-pp2)):.4f} | — |")
     pp = np.clip(PO[n][teo], 1e-9, 1 - 1e-9)
     rep.append(f"| {n} | {-np.mean(yo[teo]*np.log(pp)+(1-yo[teo])*np.log(1-pp)):.4f} | {(q.sum(1)-1).mean()*100:.1f}% |")
 
