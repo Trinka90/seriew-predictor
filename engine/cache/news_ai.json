@@ -57713,6 +57713,837 @@
 "n_titoli": 6
 }
 },
+"1ec5d90d5b161bd8ac2c5e516fa31e9816aa25b5": {
+"data": "2026-11-08",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna assenza segnalata"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna assenza segnalata"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "partita regolare"
+},
+"n_titoli": 41
+}
+},
+"a56277e50ebdb25a8ed6ee245ac0c76394ec61f1": {
+"data": "2026-11-08",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "medio",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Numerosi titolari indisponibili per infortunio"
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Sutalo",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+26,
+28,
+30
+],
+"fonte": "Napoli-Lazio 1-1, pagelle e tabellino: Frattesi stavolta non basta, autogol di Pedraza, Hojlund sbaglia troppo, Lucca entra male, infortuni per Sutalo e Nuno Tavares - Goal.com"
+},
+{
+"nome": "Nuno Tavares",
+"ruolo": "difensore",
+"importanza": "riserva",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+26
+],
+"fonte": "Napoli-Lazio 1-1, pagelle e tabellino: Frattesi stavolta non basta, autogol di Pedraza, Hojlund sbaglia troppo, Lucca entra male, infortuni per Sutalo e Nuno Tavares - Goal.com"
+}
+],
+"turnover": "medio",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Assenza difensiva per infortunio"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita con molte assenze in difesa"
+},
+"n_titoli": 50
+}
+},
+"2d3ff70deaba0c4023b04474c43242125d98e48c": {
+"data": "2026-11-08",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 5
+}
+},
+"7cd5b9506344e97dc1ddeb6feeb1efcc07e188c1": {
+"data": "2026-11-08",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Diakhon fuori, motivo non specificato"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessuna informazione su porte chiuse"
+},
+"n_titoli": 29
+}
+},
+"38af7eb54069357743516847b735465e8512324c": {
+"data": "2026-11-08",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 8
+}
+},
+"8168102b0b155dcf19ca17175ab2229c5943e21e": {
+"data": "2026-11-08",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 7
+}
+},
+"999db8ecc6e11d968d1229bf6511b8c43e3c8087": {
+"data": "2026-11-08",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "medio",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Incertezza su Kante, nessun altro assente"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Nessuna assenza confermata"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita regolare, senza restrizioni"
+},
+"n_titoli": 50
+}
+},
+"242a252407c743c36fa4fef69de83c165786ec0b": {
+"data": "2026-11-08",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Gonzalo Villar",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+1
+],
+"fonte": "Gonzalo Villar y Buba Sangaré, fuera de la convocatoria del Elche - Jornada Perfecta"
+},
+{
+"nome": "Buba Sangaré",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+1
+],
+"fonte": "Gonzalo Villar y Buba Sangaré, fuera de la convocatoria del Elche - Jornada Perfecta"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione aggiuntiva"
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Giovani Lo Celso",
+"ruolo": "centrocampista",
+"importanza": "stella",
+"motivo": "altro",
+"certezza": "certo",
+"titoli": [
+17
+],
+"fonte": "El motivo por el que Lo Celso se quedó fuera de la convocatoria del Betis - Jornada Perfecta"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione aggiuntiva"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione aggiuntiva"
+},
+"n_titoli": 41
+}
+},
+"dd0c076cbda0c406a84e32064a08a0d31c836312": {
+"data": "2026-11-08",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "medio",
+"nuovo_allenatore": false,
+"clima": "positivo",
+"note": "Vittoria in Conference League contro il Pafos, squadra in forma."
+},
+"ospite": {
+"assenti": [],
+"turnover": "medio",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Míchel deve gestire le assenze di Brandt e Amrabat."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Topper di Eredivisie, Twente aggancia il Feyenoord in vetta."
+},
+"n_titoli": 41
+}
+},
+"e922b3b67ef550e2a93c0c9cd6d222f3f85246e0": {
+"data": "2026-11-08",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "positivo",
+"note": "Secondi in classifica, striscia positiva, in corsa Champions"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Yarmoliuk torna disponibile, formazione 4-3-3 prevista"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Brighton in grande forma, secondi in classifica"
+},
+"n_titoli": 28
+}
+},
+"d75e0feffde9a816fbea869bda0e49ae4b26856f": {
+"data": "2026-11-08",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna assenza per il Crystal Palace."
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Gravenberch non parte per Liverpool."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita regolare senza chiusura stadio."
+},
+"n_titoli": 50
+}
+},
+"8353c4509d018948b587812311c20559de4425b0": {
+"data": "2026-11-08",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Pavlovic",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+7
+],
+"fonte": "Genoa-Milan, probabili formazioni e ultime notizie: Pavlovic out, Ramos guida l'attacco - Tribuna.com"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Dubbio a centrocampo, Marcandalli ammonito."
+},
+"ospite": {
+"assenti": [],
+"turnover": "medio",
+"nuovo_allenatore": false,
+"clima": "positivo",
+"note": "Amorim cambia 6 giocatori, torna Gila, Musah a sorpresa."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Milan vince 2-1, espulso il medico rossonero per proteste."
+},
+"n_titoli": 50
+}
+},
+"49dc3916484aad8fa4469b4c03674b4307d6769d": {
+"data": "2026-11-08",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Sasa Lukic",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "in dubbio",
+"titoli": [
+5
+],
+"fonte": "Sasa Lukic injury update ahead of Bournemouth home clash - https://www.kingsofanglia.com/"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Lukic infortunato, centrocampista in dubbio per la sfida."
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "positivo",
+"note": "Ottimo momento in Europa League, Kroupi rientro cauto."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Bournemouth in grande forma dopo quarto successo in Europa League."
+},
+"n_titoli": 19
+}
+},
+"6b185aea71c7ad034ac727920920cc5fe79996a8": {
+"data": "2026-11-08",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Birindelli",
+"ruolo": "centrocampista",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+4
+],
+"fonte": "Monza, Juric: \"Perdiamo Birindelli, rientrano Pessina e Ziolkowski\" - Fantacalcio"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Crisi nera, quarto ko di fila, Juric espulso in partita"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Dibattito su esonero Sarri, ma vittoria che rilancia"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Juric espulso durante la partita"
+},
+"n_titoli": 50
+}
+},
+"2f503912bb04f31bff964be21bc61359cc9e410b": {
+"data": "2026-11-08",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Rientro importante in gruppo per la sfida col LOSC."
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Olivier Létang",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "squalifica",
+"certezza": "certo",
+"titoli": [
+7,
+8
+],
+"fonte": "LOSC : Olivier Létang, mauvais joueur, suspendu quatre mois après son écart contre les arbitres lors de Lille-PSG - Entrevue.fr"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Squalifica di 4 mesi per Létang dopo episodio contro arbitri."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Lille sale al secondo posto dopo vittoria esterna."
+},
+"n_titoli": 10
+}
+},
+"d925366107d9d7e86c6858d20703aa7ff227e9dd": {
+"data": "2026-11-08",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Granit Xhaka",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+4,
+6,
+19
+],
+"fonte": "Granit Xhaka injury update as Regis Le Bris explains 'danger' sensed by Sunderland - The Northern Echo"
+},
+{
+"nome": "Mundle",
+"ruolo": "difensore",
+"importanza": "riserva",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+24
+],
+"fonte": "Le Bris on Mundle and Diarra injuries - Sunderland AFC"
+},
+{
+"nome": "Diarra",
+"ruolo": "centrocampista",
+"importanza": "riserva",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+24
+],
+"fonte": "Le Bris on Mundle and Diarra injuries - Sunderland AFC"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "positivo",
+"note": "Vittoria 1-0 su rigore di Le Fee, Xhaka infortunato dopo 3 minuti."
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Emiliano Martinez",
+"ruolo": "portiere",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+7,
+20,
+36
+],
+"fonte": "Chelsea injury update: Pedro, Martinez and Lacroix latest return dates - London Evening Standard"
+},
+{
+"nome": "Joao Pedro",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+36,
+37,
+39
+],
+"fonte": "Chelsea injury update: Pedro, Martinez and Lacroix latest return dates - London Evening Standard"
+},
+{
+"nome": "Lacroix",
+"ruolo": "difensore",
+"importanza": "riserva",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+36,
+37,
+43
+],
+"fonte": "Chelsea injury update: Pedro, Martinez and Lacroix latest return dates - London Evening Standard"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Sconfitta 0-1, Caicedo recuperato e capitano, diversi infortuni."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Sunderland vince 1-0 grazie al rigore di Enzo Le Fee."
+},
+"n_titoli": 49
+}
+},
+"c9a1d51cee33711df9bbbd7e9caa4fac76f54cc6": {
+"data": "2026-11-08",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Sconfitta 0-2, espulsi Chiappella e Tiritiello."
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Nador",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+28,
+34,
+38
+],
+"fonte": "Modena FC - Resto del Carlino - Gialloblù sempre più contati, a Chiavari mancherà anche Nador - Parlandodisport.it"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "positivo",
+"note": "Vittoria 0-2, doppietta di Montevago, secondo posto."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Modena vince 2-0, Montevago autore della doppietta."
+},
+"n_titoli": 44
+}
+},
+"59d19e9494383672142ccf3dee7cb6452810fa76": {
+"data": "2026-11-08",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione rilevante sui titolari o assenti."
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "positivo",
+"note": "Buona forma, torna alla vittoria dopo il pareggio con il Marsiglia."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessuna informazione particolare sulla partita."
+},
+"n_titoli": 13
+}
+},
+"11f2caa0f6aeb047301c0150cf1ed16dd7cd4797": {
+"data": "2026-11-08",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione su assenti o clima specifico."
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione su assenti o clima specifico."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita in Super League Grecia, nessun dettaglio su chiusura stadio."
+},
+"n_titoli": 20
+}
+},
+"31909c01d3ecea61cf0b45da0d67c03e84fa78d0": {
+"data": "2026-11-08",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione di assenza."
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione di assenza."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita in programma senza indicazioni speciali."
+},
+"n_titoli": 1
+}
+},
+"f1deda82262ead2f732b03a3cdb37635c5f1e164": {
+"data": "2026-11-08",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Jack Campbell",
+"ruolo": "difensore",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+11
+],
+"fonte": "Lions defense playing with heavy hearts after Jack Campbell injury - SideLion Report"
+},
+{
+"nome": "Stephen Kingsley",
+"ruolo": "difensore",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+15
+],
+"fonte": "Hearts explain Stephen Kingsley's injury and answer defensive questions - Matthew Gillies decision for Sunday - Edinburgh News"
+},
+{
+"nome": "Calvin Miller",
+"ruolo": "difensore",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+22
+],
+"fonte": "Hearts lose Miller for two months as injuries mount - BBC"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Infortuni chiave per Hearts, squadra in difficoltà."
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione su assenti per Falkirk."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita in stadio aperto, clima neutro."
+},
+"n_titoli": 27
+}
+},
+"e79cef94488908ffdbe09c773f256d3735cdf8ad": {
+"data": "2026-11-08",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna assenza confermata."
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna assenza confermata."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita in stadio aperto."
+},
+"n_titoli": 11
+}
+},
+"8c9705b224979a7395cecc0d6118d9f558e9d92f": {
+"data": "2026-11-08",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Oyarzabal",
+"ruolo": "attaccante",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "probabile",
+"titoli": [
+1
+],
+"fonte": "Oyarzabal se queda fuera de la convocatoria por anginas - Jornada Perfecta"
+},
+{
+"nome": "Sarr",
+"ruolo": "centrocampista",
+"importanza": "riserva",
+"motivo": "infortunio",
+"certezza": "probabile",
+"titoli": [
+6
+],
+"fonte": "Oyarzabal entra en la convocatoria; Sarr, baja confirmada - Jornada Perfecta"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Oyarzabal out per angina, Sarr out confermato"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna assenza nota dai titoli"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "12ª giornata Liga, match regolare"
+},
+"n_titoli": 19
+}
+},
 "_ultima": {
 "Andorra|Burgos|2026-10-26": {
 "data": "2026-10-26",
@@ -72465,21 +73296,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Formazione annunciata, nessun assente rilevante nei titoli."
+"note": "nessuna assenza segnalata"
 },
 "ospite": {
 "assenti": [],
-"turnover": "medio",
+"turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Watanabe torna titolare, Van Bronckhorst fa un solo cambio."
+"note": "nessuna assenza segnalata"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Feyenoord cerca vittoria dopo ko in Champions League."
+"note": "partita regolare"
 },
-"n_titoli": 40
+"n_titoli": 41
 }
 },
 "Napoli|Lazio|2026-11-08": {
@@ -72487,17 +73318,6 @@
 "r": {
 "casa": {
 "assenti": [
-{
-"nome": "Di Lorenzo",
-"ruolo": "difensore",
-"importanza": "stella",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-16
-],
-"fonte": "Napoli, il punto sugli infortunati: lungo stop per Di Lorenzo. Olivera recuperato - La Gazzetta dello Sport"
-},
 {
 "nome": "Politano",
 "ruolo": "centrocampista",
@@ -72512,13 +73332,37 @@
 "memoria": true
 }
 ],
-"turnover": "nessuno",
+"turnover": "medio",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "Tensione con De Laurentiis, rischio esonero per Allegri."
+"note": "Numerosi titolari indisponibili per infortunio"
 },
 "ospite": {
 "assenti": [
+{
+"nome": "Sutalo",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+26,
+28,
+30
+],
+"fonte": "Napoli-Lazio 1-1, pagelle e tabellino: Frattesi stavolta non basta, autogol di Pedraza, Hojlund sbaglia troppo, Lucca entra male, infortuni per Sutalo e Nuno Tavares - Goal.com"
+},
+{
+"nome": "Nuno Tavares",
+"ruolo": "difensore",
+"importanza": "riserva",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+26
+],
+"fonte": "Napoli-Lazio 1-1, pagelle e tabellino: Frattesi stavolta non basta, autogol di Pedraza, Hojlund sbaglia troppo, Lucca entra male, infortuni per Sutalo e Nuno Tavares - Goal.com"
+},
 {
 "nome": "Zaccagni",
 "ruolo": "attaccante",
@@ -72534,15 +73378,15 @@
 "memoria": true
 }
 ],
-"turnover": "nessuno",
+"turnover": "medio",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Gattuso preoccupato per Tavares, ma convocato."
+"note": "Assenza difensiva per infortunio"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Sfida al Maradona, Napoli in difficoltà recente contro la Lazio."
+"note": "Partita con molte assenze in difesa"
 },
 "n_titoli": 50
 }
@@ -72580,21 +73424,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna informazione rilevante"
+"note": ""
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna informazione rilevante"
+"note": ""
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Nessun dato su assenze o chiusura"
+"note": ""
 },
-"n_titoli": 3
+"n_titoli": 5
 }
 },
 "Club Brugge|Anderlecht|2026-11-08": {
@@ -72604,22 +73448,22 @@
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "positivo",
-"note": "Vittoria in Champions League contro il PSV quattro giorni fa."
+"clima": "neutro",
+"note": "Diakhon fuori, motivo non specificato"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Tre cambi rispetto alla partita contro il Salzburg, ma nessun assente nominato."
+"note": ""
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Derby belga; Brugge in forma dopo la vittoria in CL."
+"note": "Nessuna informazione su porte chiuse"
 },
-"n_titoli": 25
+"n_titoli": 29
 }
 },
 "Heidenheim|Hannover|2026-11-08": {
@@ -72630,21 +73474,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione rilevante"
+"note": ""
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione rilevante"
+"note": ""
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "nessuna informazione su porte chiuse"
+"note": ""
 },
-"n_titoli": 6
+"n_titoli": 8
 }
 },
 "Magdeburg|St Pauli|2026-11-08": {
@@ -72655,21 +73499,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione rilevante"
+"note": ""
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione rilevante"
+"note": ""
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "nessuna informazione rilevante"
+"note": ""
 },
-"n_titoli": 4
+"n_titoli": 7
 }
 },
 "Corum|Fenerbahce|2026-11-08": {
@@ -72677,22 +73521,22 @@
 "r": {
 "casa": {
 "assenti": [],
-"turnover": "nessuno",
+"turnover": "medio",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Nessuna informazione specifica sugli assenti"
+"clima": "negativo",
+"note": "Incertezza su Kante, nessun altro assente"
 },
 "ospite": {
 "assenti": [],
-"turnover": "medio",
-"nuovo_allenatore": true,
-"clima": "positivo",
-"note": "3 assenti non nominati; esordio di Belözoğlu"
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Nessuna assenza confermata"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Prima di Belözoğlu; Fenerbahce reduce da vittoria su Liverpool"
+"note": "Partita regolare, senza restrizioni"
 },
 "n_titoli": 50
 }
@@ -72701,25 +73545,60 @@
 "data": "2026-11-08",
 "r": {
 "casa": {
-"assenti": [],
+"assenti": [
+{
+"nome": "Gonzalo Villar",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+1
+],
+"fonte": "Gonzalo Villar y Buba Sangaré, fuera de la convocatoria del Elche - Jornada Perfecta"
+},
+{
+"nome": "Buba Sangaré",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+1
+],
+"fonte": "Gonzalo Villar y Buba Sangaré, fuera de la convocatoria del Elche - Jornada Perfecta"
+}
+],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna assenza rilevante nei titoli."
+"note": "nessuna informazione aggiuntiva"
 },
 "ospite": {
-"assenti": [],
+"assenti": [
+{
+"nome": "Giovani Lo Celso",
+"ruolo": "centrocampista",
+"importanza": "stella",
+"motivo": "altro",
+"certezza": "certo",
+"titoli": [
+17
+],
+"fonte": "El motivo por el que Lo Celso se quedó fuera de la convocatoria del Betis - Jornada Perfecta"
+}
+],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "positivo",
-"note": "Once de gala per tornare alla vittoria; Lo Celso escluso per scelta tecnica."
+"clima": "neutro",
+"note": "nessuna informazione aggiuntiva"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Si confrontano le rispettive strisce di risultati."
+"note": "nessuna informazione aggiuntiva"
 },
-"n_titoli": 39
+"n_titoli": 41
 }
 },
 "Twente|Ajax|2026-11-08": {
@@ -72736,7 +73615,9 @@
 "titoli": [
 15
 ],
-"fonte": "Vier afwezigen bij FC Twente tegen Pafos: Van den Brom baalt van herstel - Twente Insite"
+"fonte": "Vier afwezigen bij FC Twente tegen Pafos: Van den Brom baalt van herstel - Twente Insite",
+"visto": "2026-11-08",
+"memoria": true
 },
 {
 "nome": "Unnerstall",
@@ -72747,13 +73628,15 @@
 "titoli": [
 14
 ],
-"fonte": "Vermoedelijke opstelling FC Twente: Drommel vervangt Unnerstall tegen Pafos - VoetbalNieuws.nl"
+"fonte": "Vermoedelijke opstelling FC Twente: Drommel vervangt Unnerstall tegen Pafos - VoetbalNieuws.nl",
+"visto": "2026-11-08",
+"memoria": true
 }
 ],
-"turnover": "nessuno",
+"turnover": "medio",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Twente affronta la partita con due difensori assenti."
+"clima": "positivo",
+"note": "Vittoria in Conference League contro il Pafos, squadra in forma."
 },
 "ospite": {
 "assenti": [
@@ -72767,7 +73650,9 @@
 23,
 25
 ],
-"fonte": "Vermoedelijke opstelling Ajax: Míchel moet puzzelen door gemis Amrabat en Brandt - VoetbalPrimeur"
+"fonte": "Vermoedelijke opstelling Ajax: Míchel moet puzzelen door gemis Amrabat en Brandt - VoetbalPrimeur",
+"visto": "2026-11-08",
+"memoria": true
 },
 {
 "nome": "Brandt",
@@ -72779,7 +73664,9 @@
 23,
 25
 ],
-"fonte": "Vermoedelijke opstelling Ajax: Míchel moet puzzelen door gemis Amrabat en Brandt - VoetbalPrimeur"
+"fonte": "Vermoedelijke opstelling Ajax: Míchel moet puzzelen door gemis Amrabat en Brandt - VoetbalPrimeur",
+"visto": "2026-11-08",
+"memoria": true
 },
 {
 "nome": "Hakim Amrabat",
@@ -72808,15 +73695,15 @@
 "memoria": true
 }
 ],
-"turnover": "nessuno",
+"turnover": "medio",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Ajax manca due stelle difensive e di centrocampo."
+"note": "Míchel deve gestire le assenze di Brandt e Amrabat."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Partita in stadio aperto, nessuna rotazione prevista."
+"note": "Topper di Eredivisie, Twente aggancia il Feyenoord in vetta."
 },
 "n_titoli": 41
 }
@@ -72835,7 +73722,9 @@
 "titoli": [
 21
 ],
-"fonte": "Kadioglu, Azeez, Struijk - Brighton injury update and expected return dates - SussexWorld"
+"fonte": "Kadioglu, Azeez, Struijk - Brighton injury update and expected return dates - SussexWorld",
+"visto": "2026-11-08",
+"memoria": true
 },
 {
 "nome": "Struijk",
@@ -72846,27 +73735,29 @@
 "titoli": [
 21
 ],
-"fonte": "Kadioglu, Azeez, Struijk - Brighton injury update and expected return dates - SussexWorld"
+"fonte": "Kadioglu, Azeez, Struijk - Brighton injury update and expected return dates - SussexWorld",
+"visto": "2026-11-08",
+"memoria": true
 }
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Kadioglu torna disponibile; Azeez e Struijk infortunati con rientro da monitorare."
+"clima": "positivo",
+"note": "Secondi in classifica, striscia positiva, in corsa Champions"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": ""
+"note": "Yarmoliuk torna disponibile, formazione 4-3-3 prevista"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": ""
+"note": "Brighton in grande forma, secondi in classifica"
 },
-"n_titoli": 23
+"n_titoli": 28
 }
 },
 "Crystal Palace|Liverpool|2026-11-08": {
@@ -72884,13 +73775,15 @@
 12,
 19
 ],
-"fonte": "Crystal Palace vs Liverpool Predicted Lineups and Team News: Mateta Banned, Gravenberch Doubt - The False 9"
+"fonte": "Crystal Palace vs Liverpool Predicted Lineups and Team News: Mateta Banned, Gravenberch Doubt - The False 9",
+"visto": "2026-11-08",
+"memoria": true
 }
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "positivo",
-"note": "Mateta squalificato per il rosso. Squadra motivata per un risultato importante."
+"clima": "neutro",
+"note": "Nessuna assenza per il Crystal Palace."
 },
 "ospite": {
 "assenti": [
@@ -72905,7 +73798,9 @@
 35,
 42
 ],
-"fonte": "Frimpong Injury Update and Return Date: Not Before the Break, Iraola Said - The False 9"
+"fonte": "Frimpong Injury Update and Return Date: Not Before the Break, Iraola Said - The False 9",
+"visto": "2026-11-08",
+"memoria": true
 },
 {
 "nome": "Hugo Ekitike",
@@ -72968,12 +73863,12 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Gravenberch e Frimpong in dubbio per infortuni. Ekitike non citato come assente."
+"note": "Gravenberch non parte per Liverpool."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Partita di Premier League a Selhurst Park."
+"note": "Partita regolare senza chiusura stadio."
 },
 "n_titoli": 50
 }
@@ -72990,7 +73885,7 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-5
+7
 ],
 "fonte": "Genoa-Milan, probabili formazioni e ultime notizie: Pavlovic out, Ramos guida l'attacco - Tribuna.com"
 }
@@ -72998,19 +73893,19 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Pavlovic out, Ramos guida l'attacco"
+"note": "Dubbio a centrocampo, Marcandalli ammonito."
 },
 "ospite": {
 "assenti": [],
-"turnover": "nessuno",
+"turnover": "medio",
 "nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Tornano i big dopo la disfatta in Europa League"
+"clima": "positivo",
+"note": "Amorim cambia 6 giocatori, torna Gila, Musah a sorpresa."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Partita degli ex: El Shaarawy e Messias"
+"note": "Milan vince 2-1, espulso il medico rossonero per proteste."
 },
 "n_titoli": 50
 }
@@ -73025,9 +73920,9 @@
 "ruolo": "centrocampista",
 "importanza": "titolare",
 "motivo": "infortunio",
-"certezza": "certo",
+"certezza": "in dubbio",
 "titoli": [
-2
+5
 ],
 "fonte": "Sasa Lukic injury update ahead of Bournemouth home clash - https://www.kingsofanglia.com/"
 }
@@ -73035,21 +73930,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Lukic fuori per infortunio, resto squadra stabile"
+"note": "Lukic infortunato, centrocampista in dubbio per la sfida."
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Nessuna assenza segnalata per Bournemouth"
+"clima": "positivo",
+"note": "Ottimo momento in Europa League, Kroupi rientro cauto."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Partita regolare senza restrizioni"
+"note": "Bournemouth in grande forma dopo quarto successo in Europa League."
 },
-"n_titoli": 17
+"n_titoli": 19
 }
 },
 "Monza|Atalanta|2026-11-08": {
@@ -73060,11 +73955,11 @@
 {
 "nome": "Birindelli",
 "ruolo": "centrocampista",
-"importanza": "titolare",
+"importanza": "stella",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-6
+4
 ],
 "fonte": "Monza, Juric: \"Perdiamo Birindelli, rientrano Pessina e Ziolkowski\" - Fantacalcio"
 }
@@ -73072,19 +73967,19 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "Juric in difficoltà, panchina a rischio dopo risultati negativi"
+"note": "Crisi nera, quarto ko di fila, Juric espulso in partita"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Crisi profonda, dibattito su esonero Sarri, serve svolta"
+"clima": "neutro",
+"note": "Dibattito su esonero Sarri, ma vittoria che rilancia"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Derby lombardo ad alta tensione, entrambe in crisi"
+"note": "Juric espulso durante la partita"
 },
 "n_titoli": 50
 }
@@ -73096,19 +73991,20 @@
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "positivo",
-"note": "Rientro importante in vista della sfida col Lille"
+"clima": "neutro",
+"note": "Rientro importante in gruppo per la sfida col LOSC."
 },
 "ospite": {
 "assenti": [
 {
 "nome": "Olivier Létang",
-"ruolo": "difensore",
+"ruolo": "centrocampista",
 "importanza": "titolare",
 "motivo": "squalifica",
 "certezza": "certo",
 "titoli": [
-6
+7,
+8
 ],
 "fonte": "LOSC : Olivier Létang, mauvais joueur, suspendu quatre mois après son écart contre les arbitres lors de Lille-PSG - Entrevue.fr"
 }
@@ -73116,14 +74012,14 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "Sanzione pesante annunciata per il club, Létang squalificato 4 mesi"
+"note": "Squalifica di 4 mesi per Létang dopo episodio contro arbitri."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Sanzione per il LOSC, dettagli non espliciti nei titoli"
+"note": "Lille sale al secondo posto dopo vittoria esterna."
 },
-"n_titoli": 7
+"n_titoli": 10
 }
 },
 "Sunderland|Chelsea|2026-11-08": {
@@ -73131,6 +74027,41 @@
 "r": {
 "casa": {
 "assenti": [
+{
+"nome": "Granit Xhaka",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+4,
+6,
+19
+],
+"fonte": "Granit Xhaka injury update as Regis Le Bris explains 'danger' sensed by Sunderland - The Northern Echo"
+},
+{
+"nome": "Mundle",
+"ruolo": "difensore",
+"importanza": "riserva",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+24
+],
+"fonte": "Le Bris on Mundle and Diarra injuries - Sunderland AFC"
+},
+{
+"nome": "Diarra",
+"ruolo": "centrocampista",
+"importanza": "riserva",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+24
+],
+"fonte": "Le Bris on Mundle and Diarra injuries - Sunderland AFC"
+},
 {
 "nome": "Lacroix",
 "ruolo": "difensore",
@@ -73140,27 +74071,57 @@
 "titoli": [
 8
 ],
-"fonte": "Lacroix Injury Update and Return Date: Out Beyond the Break - The False 9"
-},
-{
-"nome": "Diarra",
-"ruolo": "centrocampista",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "in dubbio",
-"titoli": [
-19
-],
-"fonte": "Le Bris provides Diarra injury update - Sunderland AFC"
+"fonte": "Lacroix Injury Update and Return Date: Out Beyond the Break - The False 9",
+"visto": "2026-11-08",
+"memoria": true
 }
 ],
-"turnover": "medio",
+"turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Sette cambi previsti nell'undici titolare rispetto alla gara precedente."
+"clima": "positivo",
+"note": "Vittoria 1-0 su rigore di Le Fee, Xhaka infortunato dopo 3 minuti."
 },
 "ospite": {
 "assenti": [
+{
+"nome": "Emiliano Martinez",
+"ruolo": "portiere",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+7,
+20,
+36
+],
+"fonte": "Chelsea injury update: Pedro, Martinez and Lacroix latest return dates - London Evening Standard"
+},
+{
+"nome": "Joao Pedro",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+36,
+37,
+39
+],
+"fonte": "Chelsea injury update: Pedro, Martinez and Lacroix latest return dates - London Evening Standard"
+},
+{
+"nome": "Lacroix",
+"ruolo": "difensore",
+"importanza": "riserva",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+36,
+37,
+43
+],
+"fonte": "Chelsea injury update: Pedro, Martinez and Lacroix latest return dates - London Evening Standard"
+},
 {
 "nome": "Malo Gusto",
 "ruolo": "difensore",
@@ -73170,7 +74131,9 @@
 "titoli": [
 35
 ],
-"fonte": "Chelsea injury news: When will James, Fernandez, Lavia and Gusto return? - Pulse Nigeria"
+"fonte": "Chelsea injury news: When will James, Fernandez, Lavia and Gusto return? - Pulse Nigeria",
+"visto": "2026-11-08",
+"memoria": true
 },
 {
 "nome": "João Pedro",
@@ -73181,20 +74144,22 @@
 "titoli": [
 37
 ],
-"fonte": "Xabi Alonso confirms Joao Pedro injury latest - EPL Index"
+"fonte": "Xabi Alonso confirms Joao Pedro injury latest - EPL Index",
+"visto": "2026-11-08",
+"memoria": true
 }
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "Nove giocatori assenti, tra cui Caicedo e Martinez in dubbio."
+"note": "Sconfitta 0-1, Caicedo recuperato e capitano, diversi infortuni."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Match di Premier League con diverse assenze per infortuni."
+"note": "Sunderland vince 1-0 grazie al rigore di Enzo Le Fee."
 },
-"n_titoli": 44
+"n_titoli": 49
 }
 },
 "Virtus Entella|Modena|2026-11-08": {
@@ -73205,35 +74170,35 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "Due ko nelle ultime tre, cerca primo successo in casa"
+"note": "Sconfitta 0-2, espulsi Chiappella e Tiritiello."
 },
 "ospite": {
 "assenti": [
 {
 "nome": "Nador",
-"ruolo": "centrocampista",
+"ruolo": "difensore",
 "importanza": "titolare",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-13,
-15,
-17
+28,
+34,
+38
 ],
-"fonte": "VIRTUS ENTELLA-MODENA, LE PROBABILI FORMAZIONI: ASSENTE NADOR, BELOTTI POTREBBE ANCHE NON PARTIRE DALL'INIZIO - Modena Sportiva"
+"fonte": "Modena FC - Resto del Carlino - Gialloblù sempre più contati, a Chiavari mancherà anche Nador - Parlandodisport.it"
 }
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "positivo",
-"note": "Nador out, Belotti potrebbe partire dalla panchina"
+"note": "Vittoria 0-2, doppietta di Montevago, secondo posto."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Precedenti in perfetto equilibrio a Chiavari"
+"note": "Modena vince 2-0, Montevago autore della doppietta."
 },
-"n_titoli": 36
+"n_titoli": 44
 }
 },
 "Cray Wanderers|Stockport County|2026-11-08": {
@@ -73269,21 +74234,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna informazione rilevante nei titoli."
+"note": "Nessuna informazione rilevante sui titolari o assenti."
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Nessuna informazione rilevante nei titoli."
+"clima": "positivo",
+"note": "Buona forma, torna alla vittoria dopo il pareggio con il Marsiglia."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Nessuna informazione rilevante nei titoli."
+"note": "Nessuna informazione particolare sulla partita."
 },
-"n_titoli": 7
+"n_titoli": 13
 }
 },
 "AEK|Levadeiakos|2026-11-08": {
@@ -73294,21 +74259,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione su assenti"
+"note": "Nessuna informazione su assenti o clima specifico."
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione su assenti"
+"note": "Nessuna informazione su assenti o clima specifico."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "nessuna informazione su porte chiuse"
+"note": "Partita in Super League Grecia, nessun dettaglio su chiusura stadio."
 },
-"n_titoli": 18
+"n_titoli": 20
 }
 },
 "Asteras Tripolis|Kalamata|2026-11-08": {
@@ -73343,54 +74308,54 @@
 "assenti": [
 {
 "nome": "Jack Campbell",
-"ruolo": "portiere",
-"importanza": "titolare",
+"ruolo": "difensore",
+"importanza": "stella",
 "motivo": "infortunio",
-"certezza": "probabile",
+"certezza": "certo",
 "titoli": [
 11
 ],
 "fonte": "Lions defense playing with heavy hearts after Jack Campbell injury - SideLion Report"
 },
 {
+"nome": "Stephen Kingsley",
+"ruolo": "difensore",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+15
+],
+"fonte": "Hearts explain Stephen Kingsley's injury and answer defensive questions - Matthew Gillies decision for Sunday - Edinburgh News"
+},
+{
 "nome": "Calvin Miller",
 "ruolo": "difensore",
-"importanza": "titolare",
+"importanza": "stella",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
 22
 ],
 "fonte": "Hearts lose Miller for two months as injuries mount - BBC"
-},
-{
-"nome": "Stephen Kingsley",
-"ruolo": "difensore",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "probabile",
-"titoli": [
-15
-],
-"fonte": "Hearts explain Stephen Kingsley's injury and answer defensive questions - Matthew Gillies decision for Sunday - Edinburgh News"
 }
 ],
-"turnover": "alto",
+"turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Numerosi infortuni chiave"
+"clima": "neutro",
+"note": "Infortuni chiave per Hearts, squadra in difficoltà."
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna novità infortuni"
+"note": "Nessuna informazione su assenti per Falkirk."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Partita con molte assenze per Hearts"
+"note": "Partita in stadio aperto, clima neutro."
 },
 "n_titoli": 27
 }
@@ -73428,21 +74393,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna assenza confermata per il Girona."
+"note": "Nessuna assenza confermata."
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna assenza confermata per l'Almeria."
+"note": "Nessuna assenza confermata."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Partita in stadio aperto, clima neutro."
+"note": "Partita in stadio aperto."
 },
-"n_titoli": 12
+"n_titoli": 11
 }
 },
 "Sociedad|Vallecano|2026-11-08": {
@@ -73451,35 +74416,46 @@
 "casa": {
 "assenti": [
 {
-"nome": "Sarr",
-"ruolo": "centrocampista",
+"nome": "Oyarzabal",
+"ruolo": "attaccante",
 "importanza": "stella",
 "motivo": "infortunio",
-"certezza": "certo",
+"certezza": "probabile",
 "titoli": [
-4
+1
+],
+"fonte": "Oyarzabal se queda fuera de la convocatoria por anginas - Jornada Perfecta"
+},
+{
+"nome": "Sarr",
+"ruolo": "centrocampista",
+"importanza": "riserva",
+"motivo": "infortunio",
+"certezza": "probabile",
+"titoli": [
+6
 ],
 "fonte": "Oyarzabal entra en la convocatoria; Sarr, baja confirmada - Jornada Perfecta"
 }
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Sarr out; Oyarzabal disponibile; un altro pilastro non recuperato in tempo"
+"clima": "negativo",
+"note": "Oyarzabal out per angina, Sarr out confermato"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessun assente specifico identificato nei titoli disponibili"
+"note": "Nessuna assenza nota dai titoli"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "La Liga, giornata 12"
+"note": "12ª giornata Liga, match regolare"
 },
-"n_titoli": 16
+"n_titoli": 19
 }
 },
 "Alanyaspor|Trabzonspor|2026-11-08": {
@@ -74362,6 +75338,31 @@
 "note": "nessuna informazione su assenze per l'OM"
 },
 "n_titoli": 27
+}
+},
+"Gent|Kortrijk|2026-11-08": {
+"data": "2026-11-08",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione di assenza."
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione di assenza."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita in programma senza indicazioni speciali."
+},
+"n_titoli": 1
 }
 }
 },
@@ -81570,18 +82571,6 @@
 "Napoli|Lazio|2026-11-08": {
 "data": "2026-11-08",
 "casa": {
-"di lorenzo": {
-"nome": "Di Lorenzo",
-"ruolo": "difensore",
-"importanza": "stella",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-16
-],
-"fonte": "Napoli, il punto sugli infortunati: lungo stop per Di Lorenzo. Olivera recuperato - La Gazzetta dello Sport",
-"visto": "2026-11-08"
-},
 "politano": {
 "nome": "Politano",
 "ruolo": "centrocampista",
@@ -81596,6 +82585,32 @@
 }
 },
 "ospite": {
+"sutalo": {
+"nome": "Sutalo",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+26,
+28,
+30
+],
+"fonte": "Napoli-Lazio 1-1, pagelle e tabellino: Frattesi stavolta non basta, autogol di Pedraza, Hojlund sbaglia troppo, Lucca entra male, infortuni per Sutalo e Nuno Tavares - Goal.com",
+"visto": "2026-11-08"
+},
+"nuno tavares": {
+"nome": "Nuno Tavares",
+"ruolo": "difensore",
+"importanza": "riserva",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+26
+],
+"fonte": "Napoli-Lazio 1-1, pagelle e tabellino: Frattesi stavolta non basta, autogol di Pedraza, Hojlund sbaglia troppo, Lucca entra male, infortuni per Sutalo e Nuno Tavares - Goal.com",
+"visto": "2026-11-08"
+},
 "zaccagni": {
 "nome": "Zaccagni",
 "ruolo": "attaccante",
@@ -81643,8 +82658,46 @@
 },
 "Elche|Betis|2026-11-08": {
 "data": "2026-11-08",
-"casa": {},
-"ospite": {}
+"casa": {
+"gonzalo villar": {
+"nome": "Gonzalo Villar",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+1
+],
+"fonte": "Gonzalo Villar y Buba Sangaré, fuera de la convocatoria del Elche - Jornada Perfecta",
+"visto": "2026-11-08"
+},
+"buba sangaré": {
+"nome": "Buba Sangaré",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+1
+],
+"fonte": "Gonzalo Villar y Buba Sangaré, fuera de la convocatoria del Elche - Jornada Perfecta",
+"visto": "2026-11-08"
+}
+},
+"ospite": {
+"giovani lo celso": {
+"nome": "Giovani Lo Celso",
+"ruolo": "centrocampista",
+"importanza": "stella",
+"motivo": "altro",
+"certezza": "certo",
+"titoli": [
+17
+],
+"fonte": "El motivo por el que Lo Celso se quedó fuera de la convocatoria del Betis - Jornada Perfecta",
+"visto": "2026-11-08"
+}
+}
 },
 "Twente|Ajax|2026-11-08": {
 "data": "2026-11-08",
@@ -81854,7 +82907,7 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-5
+7
 ],
 "fonte": "Genoa-Milan, probabili formazioni e ultime notizie: Pavlovic out, Ramos guida l'attacco - Tribuna.com",
 "visto": "2026-11-08"
@@ -81870,9 +82923,9 @@
 "ruolo": "centrocampista",
 "importanza": "titolare",
 "motivo": "infortunio",
-"certezza": "certo",
+"certezza": "in dubbio",
 "titoli": [
-2
+5
 ],
 "fonte": "Sasa Lukic injury update ahead of Bournemouth home clash - https://www.kingsofanglia.com/",
 "visto": "2026-11-08"
@@ -81886,11 +82939,11 @@
 "birindelli": {
 "nome": "Birindelli",
 "ruolo": "centrocampista",
-"importanza": "titolare",
+"importanza": "stella",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-6
+4
 ],
 "fonte": "Monza, Juric: \"Perdiamo Birindelli, rientrano Pessina e Ziolkowski\" - Fantacalcio",
 "visto": "2026-11-08"
@@ -81904,12 +82957,13 @@
 "ospite": {
 "olivier létang": {
 "nome": "Olivier Létang",
-"ruolo": "difensore",
+"ruolo": "centrocampista",
 "importanza": "titolare",
 "motivo": "squalifica",
 "certezza": "certo",
 "titoli": [
-6
+7,
+8
 ],
 "fonte": "LOSC : Olivier Létang, mauvais joueur, suspendu quatre mois après son écart contre les arbitres lors de Lille-PSG - Entrevue.fr",
 "visto": "2026-11-08"
@@ -81919,6 +82973,44 @@
 "Sunderland|Chelsea|2026-11-08": {
 "data": "2026-11-08",
 "casa": {
+"granit xhaka": {
+"nome": "Granit Xhaka",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+4,
+6,
+19
+],
+"fonte": "Granit Xhaka injury update as Regis Le Bris explains 'danger' sensed by Sunderland - The Northern Echo",
+"visto": "2026-11-08"
+},
+"mundle": {
+"nome": "Mundle",
+"ruolo": "difensore",
+"importanza": "riserva",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+24
+],
+"fonte": "Le Bris on Mundle and Diarra injuries - Sunderland AFC",
+"visto": "2026-11-08"
+},
+"diarra": {
+"nome": "Diarra",
+"ruolo": "centrocampista",
+"importanza": "riserva",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+24
+],
+"fonte": "Le Bris on Mundle and Diarra injuries - Sunderland AFC",
+"visto": "2026-11-08"
+},
 "lacroix": {
 "nome": "Lacroix",
 "ruolo": "difensore",
@@ -81930,21 +83022,51 @@
 ],
 "fonte": "Lacroix Injury Update and Return Date: Out Beyond the Break - The False 9",
 "visto": "2026-11-08"
-},
-"diarra": {
-"nome": "Diarra",
-"ruolo": "centrocampista",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "in dubbio",
-"titoli": [
-19
-],
-"fonte": "Le Bris provides Diarra injury update - Sunderland AFC",
-"visto": "2026-11-08"
 }
 },
 "ospite": {
+"emiliano martinez": {
+"nome": "Emiliano Martinez",
+"ruolo": "portiere",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+7,
+20,
+36
+],
+"fonte": "Chelsea injury update: Pedro, Martinez and Lacroix latest return dates - London Evening Standard",
+"visto": "2026-11-08"
+},
+"joao pedro": {
+"nome": "Joao Pedro",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+36,
+37,
+39
+],
+"fonte": "Chelsea injury update: Pedro, Martinez and Lacroix latest return dates - London Evening Standard",
+"visto": "2026-11-08"
+},
+"lacroix": {
+"nome": "Lacroix",
+"ruolo": "difensore",
+"importanza": "riserva",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+36,
+37,
+43
+],
+"fonte": "Chelsea injury update: Pedro, Martinez and Lacroix latest return dates - London Evening Standard",
+"visto": "2026-11-08"
+},
 "malo gusto": {
 "nome": "Malo Gusto",
 "ruolo": "difensore",
@@ -81977,16 +83099,16 @@
 "ospite": {
 "nador": {
 "nome": "Nador",
-"ruolo": "centrocampista",
+"ruolo": "difensore",
 "importanza": "titolare",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-13,
-15,
-17
+28,
+34,
+38
 ],
-"fonte": "VIRTUS ENTELLA-MODENA, LE PROBABILI FORMAZIONI: ASSENTE NADOR, BELOTTI POTREBBE ANCHE NON PARTIRE DALL'INIZIO - Modena Sportiva",
+"fonte": "Modena FC - Resto del Carlino - Gialloblù sempre più contati, a Chiavari mancherà anche Nador - Parlandodisport.it",
 "visto": "2026-11-08"
 }
 }
@@ -82016,38 +83138,38 @@
 "casa": {
 "jack campbell": {
 "nome": "Jack Campbell",
-"ruolo": "portiere",
-"importanza": "titolare",
+"ruolo": "difensore",
+"importanza": "stella",
 "motivo": "infortunio",
-"certezza": "probabile",
+"certezza": "certo",
 "titoli": [
 11
 ],
 "fonte": "Lions defense playing with heavy hearts after Jack Campbell injury - SideLion Report",
 "visto": "2026-11-08"
 },
+"stephen kingsley": {
+"nome": "Stephen Kingsley",
+"ruolo": "difensore",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+15
+],
+"fonte": "Hearts explain Stephen Kingsley's injury and answer defensive questions - Matthew Gillies decision for Sunday - Edinburgh News",
+"visto": "2026-11-08"
+},
 "calvin miller": {
 "nome": "Calvin Miller",
 "ruolo": "difensore",
-"importanza": "titolare",
+"importanza": "stella",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
 22
 ],
 "fonte": "Hearts lose Miller for two months as injuries mount - BBC",
-"visto": "2026-11-08"
-},
-"stephen kingsley": {
-"nome": "Stephen Kingsley",
-"ruolo": "difensore",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "probabile",
-"titoli": [
-15
-],
-"fonte": "Hearts explain Stephen Kingsley's injury and answer defensive questions - Matthew Gillies decision for Sunday - Edinburgh News",
 "visto": "2026-11-08"
 }
 },
@@ -82066,14 +83188,26 @@
 "Sociedad|Vallecano|2026-11-08": {
 "data": "2026-11-08",
 "casa": {
+"oyarzabal": {
+"nome": "Oyarzabal",
+"ruolo": "attaccante",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "probabile",
+"titoli": [
+1
+],
+"fonte": "Oyarzabal se queda fuera de la convocatoria por anginas - Jornada Perfecta",
+"visto": "2026-11-08"
+},
 "sarr": {
 "nome": "Sarr",
 "ruolo": "centrocampista",
-"importanza": "stella",
+"importanza": "riserva",
 "motivo": "infortunio",
-"certezza": "certo",
+"certezza": "probabile",
 "titoli": [
-4
+6
 ],
 "fonte": "Oyarzabal entra en la convocatoria; Sarr, baja confirmada - Jornada Perfecta",
 "visto": "2026-11-08"
@@ -82350,6 +83484,11 @@
 "visto": "2026-11-08"
 }
 },
+"ospite": {}
+},
+"Gent|Kortrijk|2026-11-08": {
+"data": "2026-11-08",
+"casa": {},
 "ospite": {}
 }
 }
