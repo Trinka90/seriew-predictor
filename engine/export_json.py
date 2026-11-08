@@ -289,6 +289,20 @@ def export(con, days=10, status=None):
     order = list(C.COPPE) + list(C.LEAGUES) + ["ATP", "WTA", "NBA"]
     matches.sort(key=lambda x: (x["data"], x["ora"] or "99", order.index(x["lega"]) if x["lega"] in order else 99))
     now = dt.datetime.now(dt.timezone.utc).astimezone().isoformat(timespec="minutes")
+    try:   # taratura automatica dalla pagella: corregge le percentuali solo se i risultati veri lo chiedono
+        import pagella
+        cal = pagella.calibration()
+        for m in matches:
+            a = (cal.get(m.get("sport", "calcio")) or {}).get("a", 1.0)
+            if a != 1.0:
+                m["taratura"] = a
+                m["mercati"] = {k: (pagella.calibrate(v, a) if isinstance(v, float) and 0 < v < 1 and "attesi" not in k else v)
+                                for k, v in m["mercati"].items()}
+        if cal:
+            print(f"  taratura automatica: {cal}")
+    except Exception as e:
+        traceback.print_exc()
+        errori["taratura"] = str(e)[:200]
     _write("predictions.json", {"aggiornato": now, "leghe": leghe, "partite": matches})
     try:   # pagella: pronostici consigliati e come sono andati (mai bloccante)
         import pagella

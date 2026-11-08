@@ -75,7 +75,8 @@ rep = ["# Quali bookmaker sono più precisi?", "",
        "LogLoss = quanto sono giuste le probabilità (più basso = meglio). Margine = guadagno del bookmaker.", ""]
 out = {}
 # --- 1X2: tutti i bookmaker sulle stesse partite
-cols = [n for n in BOOKS if data[[f"{n}_h", f"{n}_d", f"{n}_a"]].notna().all(1).mean() > 0.5]
+_t = data[data["season"].isin(TEST)]
+cols = [n for n in BOOKS if _t[[f"{n}_h", f"{n}_d", f"{n}_a"]].notna().all(1).mean() > 0.5]   # ancora presenti oggi
 m = data[[f"{n}_{k}" for n in cols for k in "hda"]].notna().all(1) & (data[[f"{n}_{k}" for n in cols for k in "hda"]] > 1).all(1)
 D = data[m].reset_index(drop=True)
 y = D["res"].to_numpy(int)
@@ -88,7 +89,7 @@ for n in cols:
     P[n], mg = probs(D, n)
     rep.append(f"| {n} | {ll(P[n][tr], y[tr]):.4f} | {ll(P[n][te], y[te]):.4f} | {mg.mean()*100:.1f}% |")
     out[n] = ll(P[n][te], y[te])
-books = [n for n in cols if n not in ("Media", "Massimo")]
+books = [n for n in cols if n != "Media"]   # il massimo è un "bookmaker" a sé: la quota migliore sul mercato
 # mediana e media semplice dei bookmaker veri
 med = np.median(np.stack([P[n] for n in books]), 0)
 med /= med.sum(1, keepdims=True)
@@ -131,7 +132,7 @@ for lo, hi in ((.4, .5), (.5, .6), (.6, .7), (.7, .8), (.8, 1.01)):
     rep.append(f"| {lo:.0%}-{min(hi,1):.0%} | {row[0][0]} | {row[0][1]:.1%} → {row[0][2]:.1%} | {row[1][1]:.1%} → {row[1][2]:.1%} |")
 
 # --- Over/Under 2.5
-oc = [n for n in OU if data[[f"{n}_o", f"{n}_u"]].notna().all(1).mean() > 0.5]
+oc = [n for n in OU if (_t[[f"{n}_o", f"{n}_u"]] > 1).all(1).mean() > 0.5]
 mo = data[[f"{n}_{k}" for n in oc for k in "ou"]].notna().all(1) & data["goals"].notna()
 O = data[mo].reset_index(drop=True)
 yo = (O["goals"] > 2.5).to_numpy(int)

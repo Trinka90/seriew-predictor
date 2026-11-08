@@ -8,6 +8,7 @@ Stato in engine/cache/pagella.json, riepilogo per l'app in docs/data/pagella.jso
 """
 import datetime as dt
 import json
+import math
 import re
 from zoneinfo import ZoneInfo
 
@@ -161,6 +162,47 @@ def _settle(p, res):
     return _nba_ok(p["k"], h, a)
 
 
+# ------------------------------------------------------------------ taratura automatica
+CAL_MIN = 300      # pronostici chiusi minimi per sport prima di correggere qualcosa
+CAL_PRIOR = 30     # prudenza: con pochi dati la correzione resta vicina a zero
+CAL_BOUNDS = (0.8, 1.25)
+
+
+def _logit(p):
+    p = min(max(p, 1e-4), 1 - 1e-4)
+    return math.log(p / (1 - p))
+
+
+def calibrate(p, a):
+    """p' = sigmoide(a * logit p): a > 1 l'app era troppo prudente, a < 1 troppo sicura.
+    Senza termine costante, così pronostici opposti (Over/Under, 1/2 nel tennis) restano coerenti."""
+    return 1 / (1 + math.exp(-a * _logit(p))) if 0 < p < 1 else p
+
+
+def calibration(st=None):
+    """Fattore di taratura per sport, stimato sui pronostici della pagella (ultimi 120 giorni).
+    Usa le probabilità ORIGINALI (p0), così le correzioni non si sommano giro dopo giro."""
+    from scipy.optimize import minimize_scalar
+    st = st or _load()
+    out = {}
+    for sp in ("calcio", "tennis", "basket"):
+        rows = [r for r in st["pronostici"].values() if r.get("sport") == sp and r.get("esito") in ("vinto", "perso")]
+        if len(rows) < CAL_MIN:
+            continue
+        lg = [_logit(r.get("p0", r["p"])) for r in rows]
+        y = [1.0 if r["esito"] == "vinto" else 0.0 for r in rows]
+
+        def f(a):
+            s = 0.0
+            for x, yy in zip(lg, y):
+                z = a * x
+                s += math.log1p(math.exp(-z)) if yy else math.log1p(math.exp(z))
+            return s + CAL_PRIOR * (a - 1) ** 2
+        a = minimize_scalar(f, bounds=CAL_BOUNDS, method="bounded").x
+        out[sp] = {"a": round(float(a), 3), "n": len(rows)}
+    return out
+
+
 # ------------------------------------------------------------------ aggiornamento
 def _load():
     try:
@@ -170,9 +212,11 @@ def _load():
 
 
 def _snap(m, x):
+    a = m.get("taratura") or 1.0
+    p0 = 1 / (1 + math.exp(-_logit(x["p"]) / a)) if a != 1.0 else x["p"]   # probabilità prima della taratura
     return {"sport": m.get("sport", "calcio"), "lega": m.get("lega"), "id": m.get("id"),
             "data": m["data"], "ora": m.get("ora", ""), "casa": m["casa"], "ospite": m["ospite"],
-            "k": x["k"], "p": round(x["p"], 4), "q": x["q"], "est": x["est"], "bk": x["bk"],
+            "k": x["k"], "p": round(x["p"], 4), "p0": round(p0, 4), "q": x["q"], "est": x["est"], "bk": x["bk"],
             "semaforo": (m.get("semaforo") or {}).get("livello", "verde")}
 
 
@@ -299,6 +343,7 @@ def summary(st, now):
     recenti = sorted([r for r in rows if r["esito"] in ("vinto", "perso") and r["data"] >= (today - dt.timedelta(days=3)).isoformat()],
                      key=lambda r: (r["data"], r.get("ora") or ""), reverse=True)[:60]
     return {"aggiornato": now.isoformat(timespec="minutes"), "dal": st.get("dal"), "periodi": periodi,
+            "taratura": calibration(st), "taratura_min": CAL_MIN,
             "giorni": giorni, "recenti": recenti, "in_attesa": sum(r["esito"] == "attesa" for r in rows)}
 
 

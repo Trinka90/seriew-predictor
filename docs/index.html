@@ -708,6 +708,10 @@ function viewPagella() {
       ${open ? `<div style="padding:0 14px 8px">${s ? `<div class="sec">Schedina del giorno · ${pc(s.prob)} · quota ${s.quota.reale ? esc(bkShort(s.quota.bk)) + " " : "giusta "}${s.quota.quota}</div>${s.pronostici.map(pgRow).join("")}` : ""}
         ${picks.length ? `<div class="sec">Pronostici consigliati</div>${picks.map(pgRow).join("")}` : g.n ? `<div class="small mut">Dettaglio disponibile per gli ultimi 3 giorni.</div>` : ""}</div>` : ""}`;
   }).join("")}</div>` : ""}
+  <p class="small mut">🎯 <b>Taratura automatica:</b> ${(() => { const T = P.taratura || {}, nm = {calcio: "calcio", tennis: "tennis", basket: "NBA"};
+    const on = Object.entries(T).map(([s, t]) => `${nm[s]} ${t.a > 1 ? "+" : ""}${Math.round((t.a - 1) * 100)}% di fiducia (su ${t.n} pronostici)`);
+    return (on.length ? "attiva per " + on.join(", ") + ". " : "non ancora attiva. ") +
+      `Quando uno sport ha almeno ${P.taratura_min || 300} risultati veri, l'app corregge da sola le percentuali se si rivelano troppo prudenti o troppo sicure.`; })()}</p>
   <p class="small mut">Per ogni partita conta il pronostico consigliato prima del fischio d'inizio (il più probabile con quota almeno 1,20). Risultati: calcio da ESPN e football-data, tennis e NBA da ESPN. Partite rinviate = annullate.</p>`;
 }
 
