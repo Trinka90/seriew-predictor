@@ -1,16 +1,13 @@
 {
- "Bet365": NaN,
- "Betway": NaN,
- "Pinnacle": NaN,
- "William Hill": NaN,
- "Media": NaN,
- "Massimo": NaN,
- "pesata": NaN,
+ "Bet365": 1.0006372468616735,
+ "Betway": 1.0015933831861945,
+ "Media": 1.0008462455254223,
+ "Massimo": 1.0002673998809104,
+ "pesata": 1.0002673998809102,
  "pesi": {
   "Bet365": 0.0,
   "Betway": 0.0,
-  "Pinnacle": 1.0,
-  "William Hill": 0.0
+  "Massimo": 1.0
  },
  "copertura_calendario": {
   "Bet365": 1.0,
