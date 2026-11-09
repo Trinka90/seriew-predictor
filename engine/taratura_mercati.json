@@ -1,0 +1,16 @@
+{
+ "rho": -0.08,
+ "famiglie": {
+  "GG": {
+   "a": 0.84,
+   "b": 0.071,
+   "guadagno_logloss": 0.00072
+  },
+  "GG + Over 2.5": {
+   "a": 0.8788,
+   "b": 0.0052,
+   "guadagno_logloss": 0.00053
+  }
+ },
+ "note": "vedi experiments/taratura_mercati.md"
+}
