@@ -59215,6 +59215,56 @@
 "n_titoli": 20
 }
 },
+"ac9832f523c36f6a60a570f1c712a57828742c09": {
+"data": "2026-11-09",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 2
+}
+},
+"3b6cdc288af963ef3eee85d25b4fbae8ddd9a474": {
+"data": "2026-11-09",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "medio",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione aggiuntiva"
+},
+"n_titoli": 6
+}
+},
 "_ultima": {
 "Andorra|Burgos|2026-10-26": {
 "data": "2026-10-26",
@@ -76047,6 +76097,56 @@
 },
 "n_titoli": 2
 }
+},
+"Plymouth Parkway|Berkhamsted|2026-11-09": {
+"data": "2026-11-09",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 2
+}
+},
+"Sabadell|Sociedad B|2026-11-09": {
+"data": "2026-11-09",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "medio",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione aggiuntiva"
+},
+"n_titoli": 6
+}
 }
 },
 "_assenti": {
@@ -84171,6 +84271,16 @@
 },
 "Gent|Kortrijk|2026-11-08": {
 "data": "2026-11-08",
+"casa": {},
+"ospite": {}
+},
+"Plymouth Parkway|Berkhamsted|2026-11-09": {
+"data": "2026-11-09",
+"casa": {},
+"ospite": {}
+},
+"Sabadell|Sociedad B|2026-11-09": {
+"data": "2026-11-09",
 "casa": {},
 "ospite": {}
 }
