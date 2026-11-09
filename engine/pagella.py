@@ -343,8 +343,32 @@ def summary(st, now):
     recenti = sorted([r for r in rows if r["esito"] in ("vinto", "perso") and r["data"] >= (today - dt.timedelta(days=3)).isoformat()],
                      key=lambda r: (r["data"], r.get("ora") or ""), reverse=True)[:60]
     return {"aggiornato": now.isoformat(timespec="minutes"), "dal": st.get("dal"), "periodi": periodi,
-            "taratura": calibration(st), "taratura_min": CAL_MIN,
+            "taratura": calibration(st), "taratura_min": CAL_MIN, "allarmi": alarms(rows, today),
             "giorni": giorni, "recenti": recenti, "in_attesa": sum(r["esito"] == "attesa" for r in rows)}
+
+
+ALARM_DAYS, ALARM_MIN = 21, 150
+
+
+def alarms(rows, today):
+    """Avviso se nelle ultime 3 settimane uno sport esce chiaramente meno di quanto l'app dice.
+    'Chiaramente' = oltre 4 punti E oltre 2 volte l'errore statistico (con 150 pronostici ~7 punti):
+    così non scatta per la normale sfortuna di qualche giorno."""
+    lo = (today - dt.timedelta(days=ALARM_DAYS)).isoformat()
+    out = []
+    for sp, nm in (("calcio", "calcio"), ("tennis", "tennis"), ("basket", "NBA")):
+        rr = [r for r in rows if r.get("sport") == sp and r["data"] >= lo and r["esito"] in ("vinto", "perso")]
+        n = len(rr)
+        if n < ALARM_MIN:
+            continue
+        real = sum(r["esito"] == "vinto" for r in rr) / n
+        exp = sum(r["p"] for r in rr) / n
+        se = math.sqrt(sum(r["p"] * (1 - r["p"]) for r in rr)) / n
+        if exp - real > max(0.04, 2 * se):
+            out.append({"sport": sp, "testo": f"{nm}: nelle ultime 3 settimane escono il {real:.0%} dei pronostici "
+                        f"contro il {exp:.0%} indicato ({n} pronostici). Meglio andarci piano finché non rientra.",
+                        "n": n, "reale": round(real, 3), "atteso": round(exp, 3)})
+    return out
 
 
 def _slip_p(s):

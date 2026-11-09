@@ -430,7 +430,8 @@ function viewInfo() {
 
 function updBanner() {
   const failed = S.meta?.stato === "errore" ? `<div class="banner" style="background:#3a3212;border-color:var(--y)">⚠️ L'ultimo aggiornamento non è riuscito (${esc(S.meta.errore || "")}). Stai vedendo i dati precedenti, che restano validi; si riprova da solo al prossimo giro.</div>` : "";
-  return failed + (S.appUpdate ? `<div class="banner">Nuova versione dell'app disponibile. <a href="${esc(S.appUpdate.url)}">Scarica</a></div>` : "");
+  const al = (S.pag?.allarmi || []).map(x => `<div class="banner" style="background:#3a1a1a;border-color:var(--r)">📉 ${esc(x.testo)}</div>`).join("");
+  return failed + al + (S.appUpdate ? `<div class="banner">Nuova versione dell'app disponibile. <a href="${esc(S.appUpdate.url)}">Scarica</a></div>` : "");
 }
 async function checkApp() {
   if (!window.Android?.versionCode || S.appUpdate) return;
@@ -706,7 +707,7 @@ function viewPagella() {
       `<tr><td></td><td>${names[k] || esc(k)}</td><td>${a.n}</td><td><b>${pgPct(a)}</b></td><td>${Math.round(100 * a.attesi / a.n)}%</td></tr>`).join("")}</table>` : "";
   };
   const giorni = (P.giorni || []).filter(g => g.n || g.schedina);
-  return `<div class="card">
+  return updBanner() + `<div class="card">
     <div class="seg">${Object.keys(lab).map(k => `<button class="${S.pagPer === k ? "on" : ""}" onclick="S.pagPer='${k}';store('pagPer','${k}');render()">${lab[k]}</button>`).join("")}</div>
     ${t.n ? `<div class="sum" style="margin-top:12px"><div><div class="small mut">Pronostici consigliati indovinati</div><div class="big">${t.vinti} su ${t.n}</div></div>
       <div class="r"><div class="small mut">reale · atteso</div><div class="big">${pgPct(t)} <span class="mut" style="font-size:18px">· ${Math.round(100 * t.attesi / t.n)}%</span></div></div></div>
@@ -721,6 +722,7 @@ function viewPagella() {
   ${t.n ? `<div class="card">${tab("Per sport", per.sport, {calcio: "⚽ Calcio", tennis: "🎾 Tennis", basket: "🏀 NBA"})}
     ${tab("Per sicurezza indicata", per.fasce, {})}
     ${tab("Per semaforo", per.semaforo, {verde: "🟢 normali", giallo: "⚠️ situazione particolare"})}
+    <p class="small mut">📉 Se in uno sport, nelle ultime 3 settimane, i pronostici escono chiaramente meno di quanto indicato (oltre 4 punti e oltre la normale sfortuna), in cima all'app compare un avviso rosso.</p>
     <p class="small mut">"Attesi" è la probabilità media indicata dall'app: se il reale è vicino, le percentuali sono affidabili.</p></div>` : ""}
   ${giorni.length ? `<h2 style="margin:16px 0 8px">Giorno per giorno</h2><div class="card grp">${giorni.map(g => {
     const open = S.pagOpen[g.data], s = g.schedina, ic = s ? {vinta: "✅", persa: "❌", "in corso": "⏳", annullata: "➖"}[s.stato] : "";

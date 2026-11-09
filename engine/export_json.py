@@ -291,6 +291,24 @@ def export(con, days=10, status=None):
     now = dt.datetime.now(dt.timezone.utc).astimezone().isoformat(timespec="minutes")
     try:   # taratura automatica dalla pagella: corregge le percentuali solo se i risultati veri lo chiedono
         import pagella
+        # 1) correzioni per singolo mercato verificate sullo storico (experiments/taratura_mercati.md)
+        try:
+            fam = json.loads((C.BASE_DIR / "taratura_mercati.json").read_text(encoding="utf-8")).get("famiglie", {})
+        except Exception:
+            fam = {}
+        COMPL = {"GG": "NG", "Over 1.5": "Under 1.5", "Over 2.5": "Under 2.5", "Over 3.5": "Under 3.5"}
+        for m in matches:
+            if m.get("sport", "calcio") != "calcio":
+                continue
+            mk = m["mercati"]
+            for k, c in fam.items():
+                v = mk.get(k)
+                if isinstance(v, float) and 0 < v < 1:
+                    z = math.log(v / (1 - v))
+                    mk[k] = 1 / (1 + math.exp(-(c["a"] * z + c["b"])))
+                    if k in COMPL and COMPL[k] in mk:
+                        mk[COMPL[k]] = 1 - mk[k]
+        # 2) taratura per sport dai risultati veri della pagella
         cal = pagella.calibration()
         for m in matches:
             a = (cal.get(m.get("sport", "calcio")) or {}).get("a", 1.0)
