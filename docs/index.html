@@ -325,8 +325,8 @@ function story(m) {
     .filter(([a]) => a.importanza === "stella" || a.importanza === "titolare");
   if (big.length) out.push(`🚑 Pesano le assenze di ${big.slice(0, 4).map(([a, t]) => `<b>${esc(a.nome)}</b> (${esc(t)}${a.importanza === "stella" ? ", giocatore chiave" : ""}${a.certezza && a.certezza !== "certo" ? ", " + esc(a.certezza) : ""})`).join(", ")}.`);
   const ev = m.eventi || {};
-  if (ev.porte_chiuse) out.push(`🔒 Si gioca a <b>porte chiuse</b>: meno vantaggio per chi gioca in casa.`);
-  if (ev.campo_neutro) out.push(`🏟️ Si gioca in <b>campo neutro</b>: niente vantaggio casa.`);
+  if (ev.porte_chiuse) out.push(m.coppa ? `🔒 Porte chiuse segnalate dalle notizie; nessuna correzione aggiuntiva alle quote.` : `🔒 Si gioca a <b>porte chiuse</b>: meno vantaggio per chi gioca in casa.`);
+  if (ev.campo_neutro && !m.coppa) out.push(`🏟️ Si gioca in <b>campo neutro</b>: niente vantaggio casa.`);
   for (const [k, t] of [["casa", m.casa], ["ospite", m.ospite]]) {
     const e = ev[k] || {};
     if (e.turnover && e.turnover !== "nessuno") out.push(`🔄 ${esc(t)}: previsto turnover ${esc(e.turnover)}.`);
@@ -335,7 +335,7 @@ function story(m) {
   const d = (m.gol_casa_notizie ?? m.gol_casa_base) + (m.gol_ospite_notizie ?? m.gol_ospite_base) - m.gol_casa_base - m.gol_ospite_base;
   if (Math.abs((m.gol_casa_notizie ?? m.gol_casa_base) - m.gol_casa_base) > .03 || Math.abs((m.gol_ospite_notizie ?? m.gol_ospite_base) - m.gol_ospite_base) > .03)
     out.push(`📰 Le notizie hanno cambiato i gol attesi: ${esc(m.casa)} ${m.gol_casa_base.toFixed(2)}→${m.gol_casa_notizie.toFixed(2)}, ${esc(m.ospite)} ${m.gol_ospite_base.toFixed(2)}→${m.gol_ospite_notizie.toFixed(2)}.`);
-  if (m.coppa) out.push(`🏆 Coppa: le probabilità vengono dalle quote del bookmaker (il modello non confronta squadre di campionati diversi), corrette con assenti e turnover. Le partite compaiono quando escono le quote, di solito 2-4 giorni prima.`);
+  if (m.coppa) out.push(`🏆 Coppa: probabilità ricavate dalle quote e corrette con assenti e turnover. Fase, aggregato e campo neutro sono mostrati come contesto: non applichiamo ulteriori correzioni, perché le quote possono già tenerne conto.`);
   else if (m.con_mercato) out.push(`📈 Pronostico combinato con le quote${m.fonte_quote ? ` (${esc(m.fonte_quote)})` : " dei bookmaker"}.`);
   if (!ev.n_titoli) {
     const hot = [...m.news_casa, ...m.news_ospite].filter(n => /infortunio|squalifica|allenatore/.test(n.tag || "")).length;
@@ -485,7 +485,7 @@ const dotc = p => p >= .8 ? "d3" : p >= .7 ? "d2" : "d1";
 function pkRow(x, i, right) {
   return `<div class="pk" onclick="openMatch(${x.mi})">
     ${i != null ? `<span class="n">${i + 1}</span>` : ""}
-    <div class="main"><div class="what"><span class="code">${esc(codeOf(x.k, x.m))}</span><span class="expl">${esc(label(x.k, x.m))}</span></div>
+    <div class="main"><div class="what"><span class="code">${esc(codeOf(x.k, x.m))}</span><span class="expl">${esc(label(x.k, x.m))}${x.m.coppa ? ' · tempi regolamentari' : ''}</span></div>
       <div class="who"><span class="dot ${dotc(x.p)}"></span>${LEGHE()[x.m.lega]?.flag || ""} ${esc(x.m.casa)} – ${esc(x.m.ospite)} · ${S.allDays ? dayShort(x.m.data) + " " : ""}${x.m.ora ? esc(x.m.ora) : "ora da definire"}${warn(x.m)}</div></div>
     <div class="num"><b>${pc(x.p)}</b><span>${x.q ? esc(bkShort(x.bk)) + " " + (x.est ? "≈" : "") + x.q.toFixed(2) : "giusta " + fair(x.p)}</span></div>
     ${right || ""}</div>`;
@@ -550,7 +550,7 @@ function matchRow(m) {
   const M = m.mercati, bp = bestPick(m);
   const pr = M.X != null ? `${pc(M["1"])} · ${pc(M.X)} · ${pc(M["2"])}` : `${pc(M["1"])} · ${pc(M["2"])}`;
   return `<div class="mr" onclick="openMatch(${m._mi})"><div class="t">${m.ora ? esc(m.ora) : `<span class="small">ora da<br>definire</span>`}${warn(m)}</div>
-    <div class="tm"><div>${esc(m.casa)}</div><div>${esc(m.ospite)}</div><div class="pb">${pr}</div></div>
+    <div class="tm"><div>${esc(m.casa)}</div><div>${esc(m.ospite)}</div><div class="pb">${pr}${m.coppa ? ' · 90 min' : ''}</div></div>
     <div class="bp"><span class="code" style="margin:0">${esc(codeOf(bp.k, m))}</span><div><b>${pc(bp.p)}</b></div></div></div>`;
 }
 
@@ -565,6 +565,28 @@ function openMatch(mi) {
 function closeMatch() { if ($("#det").classList.contains("on")) history.back(); }
 window.addEventListener("popstate", () => $("#det").classList.remove("on"));
 
+function cupContext(m) {
+  if (!m.coppa) return "";
+  const c = m.contesto_coppa || {}, lines = [];
+  const stage = [c.fase || "Fase non disponibile", c.gara === 1 ? "Andata" : c.gara === 2 ? "Ritorno" : ""].filter(Boolean).join(" · ");
+  lines.push(stage);
+  lines.push(c.campo_neutro === true ? "Campo neutro: casa e ospite sono etichette della partita." : c.campo_neutro === false ? "Campo non neutro secondo la fonte." : "Campo neutro: dato non disponibile.");
+  const a = c.aggregato_prepartita;
+  if (c.gara === 2 && a && Number.isInteger(a.casa) && Number.isInteger(a.ospite)) {
+    lines.push(`Aggregato prima della partita: ${m.casa} ${a.casa} – ${a.ospite} ${m.ospite}.`);
+    lines.push(a.casa === a.ospite ? "La sfida parte in parità nell’aggregato." : `${a.casa < a.ospite ? m.casa : m.ospite} parte in svantaggio nell’aggregato.`);
+  } else if (c.gara === 2) lines.push("Risultato dell’andata non disponibile: situazione dell’aggregato non verificata.");
+  else if ((c.dati_mancanti || []).includes("andata_ritorno") || !m.contesto_coppa) lines.push("Gara unica o andata/ritorno: dato non disponibile.");
+  return `<div class="card cup-context" style="margin:12px 0" aria-label="Contesto della coppa">
+    <b>🏆 Coppa · pronostici nei 90 minuti</b>
+    <p class="small">1X2, gol e risultati esatti riguardano i tempi regolamentari, recupero incluso. Supplementari e rigori esclusi. I mercati del primo tempo restano riferiti al primo tempo.</p>
+    <p class="small"><b>${c.fase === "Finale" ? "Vincente del trofeo" : "Qualificazione"}: probabilità non calcolata.</b></p>
+    ${lines.map(x => `<div class="small">${esc(x)}</div>`).join("")}
+    ${c.descrizione_fonte ? `<div class="small mut" style="margin-top:8px">Indicazione della fonte: ${esc(c.descrizione_fonte)}</div>` : ""}
+    ${c.rilevato_il ? `<div class="small mut">Fonte ${esc(c.fonte || "ESPN")} · rilevato ${esc(c.rilevato_il)}</div>` : ""}
+  </div>`;
+}
+
 function detail(m) {
   const M = m.mercati, bp = bestPick(m), [cc, ct] = conf(bp.p), calcio = sportOf(m) === "calcio";
   const says = calcio ? story(m) : storySport(m);
@@ -574,7 +596,7 @@ function detail(m) {
   const sec = (t, keys) => { const r = rows(m, keys); return r ? `<div class="sec">${t}</div>${r}` : ""; };
   const pf = Object.keys(M).filter(k => k.startsWith("PF ")).sort((a, b) => M[b] - M[a]).slice(0, 4);
   const altri = calcio ? `
-      ${sec("Chi vince", ["1", "X", "2", "1X", "X2", "12", "Handicap 1 (-1)", "Handicap 2 (-1)"])}
+      ${sec(m.coppa ? "Esito nei 90 minuti" : "Chi vince", ["1", "X", "2", "1X", "X2", "12", "Handicap 1 (-1)", "Handicap 2 (-1)"])}
       ${sec("Quanti gol", ["Over 1.5", "Over 2.5", "Over 3.5", "Under 2.5", "Under 3.5", "Multigol 1-3", "Multigol 2-4", "Multigol 3-5"])}
       ${sec("Chi segna", ["GG", "NG", "Casa Over 0.5", "Ospite Over 0.5", "Casa Over 1.5", "Ospite Over 1.5"])}
       ${sec("Combinati", ["1 + Over 1.5", "2 + Over 1.5", "1 + GG", "2 + GG", "GG + Over 2.5", "1X + Under 3.5", "X2 + Under 3.5"])}
@@ -586,6 +608,7 @@ function detail(m) {
   <main>
     <div class="teams">${esc(m.casa)} – ${esc(m.ospite)}</div>
     <div class="sub">${calcio && !m.coppa ? `${pos(m.classifica_casa)} ${form(m.forma_casa)} · ${pos(m.classifica_ospite)} ${form(m.forma_ospite)}` : `${form(m.forma_casa)} · ${form(m.forma_ospite)}`}</div>
+    ${cupContext(m)}
     <div class="bar">${bar}</div>
     <div class="barlab"><span>vince ${esc(m.casa)}</span>${calcio ? "<span>pareggio</span>" : ""}<span>vince ${esc(m.ospite)}</span></div>
     <div class="pick"><div><div class="small mut">Pronostico consigliato (il più probabile${S.f.qmin > 1 ? " con quota ≥ " + S.f.qmin.toFixed(2) : ""})</div>
@@ -766,3 +789,4 @@ load();
 </script>
 </body>
 </html>
+

@@ -14,6 +14,7 @@ import requests
 
 import config as C
 import context as X
+import cup_context as CC
 from data_sources import _am, _known
 from markets import goal_markets, top_scores
 from model import ht_ft, implied_lambdas, market_probs, score_matrix
@@ -78,11 +79,12 @@ def _domestic(name, known_by_lg):
 
 def update(con, budget_s=180):
     """Scarica le partite di coppa da ESPN: in programma -> calendario, finite -> risultati (pagella)."""
+    con.executescript(CC.SCHEMA)
     stop = time.time() + budget_s
     known_by_lg = {lg: _known(con, lg) for lg in C.LEAGUES}
     known_by_lg = {k: v for k, v in known_by_lg.items() if v}
     today = dt.date.today()
-    now = dt.datetime.now().isoformat(timespec="minutes")
+    now = dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes")
     n = nq = 0
     for code, cfg in C.COPPE.items():
         for dd in range(DAYS[0], DAYS[1] + 1):
@@ -119,11 +121,12 @@ def update(con, budget_s=180):
                             hs = as_ = -1        # finita ai supplementari/rigori: l'1X2 vale sui 90', non verificabile
                         else:
                             hs, as_ = int(float(cs["home"]["score"])), int(float(cs["away"]["score"]))
-                    fase = ((c.get("series") or {}).get("summary") or (ev.get("season") or {}).get("slug") or "")
+                    context = CC.extract(ev, c, now)
                     row = (code, ts.strftime("%Y-%m-%d"), ts.strftime("%H:%M"), h, a, st.get("state"), hs, as_,
                            g("home"), g("draw"), g("away"), o25, u25, g("home", "open"), g("draw", "open"),
                            g("away", "open"), (o.get("provider") or {}).get("name"), now)
                     con.execute("INSERT OR REPLACE INTO espn_soccer VALUES(" + ",".join("?" * len(row)) + ")", row)
+                    CC.save(con, code, ts.strftime("%Y-%m-%d"), h, a, context)
                     n += 1
                     if st.get("state") == "pre" and ts.date() >= today:
                         con.execute("INSERT OR REPLACE INTO fixtures(league,date,time,home,away) VALUES(?,?,?,?,?)",
@@ -140,6 +143,7 @@ def update(con, budget_s=180):
 def export(con, df_all, days=10):
     """Pronostici delle partite di coppa in programma che hanno già le quote."""
     from export_json import _abs, _news, _ok, _semaforo
+    con.executescript(CC.SCHEMA)
     manual = X.load_manual()
     today = dt.date.today().isoformat()
     horizon = (dt.date.today() + dt.timedelta(days=days)).isoformat()
@@ -188,6 +192,8 @@ def export(con, df_all, days=10):
         news_h, news_a = X.news_for(con, e.home), X.news_for(con, e.away)
         out.append({
             "sport": "calcio", "lega": e.league, "coppa": True, "data": e.date, "ora": e.time,
+            "contesto_coppa": CC.load(con, e.league, e.date, e.home, e.away),
+            "ambito_pronostico": "90_minuti", "probabilita_qualificazione": None,
             "casa": e.home, "ospite": e.away, "fonte_quote": "quote del bookmaker, aggiornate fino al fischio",
             "gol_casa": lam, "gol_ospite": mu, "gol_casa_base": lb, "gol_ospite_base": mb,
             "gol_casa_notizie": lam, "gol_ospite_notizie": mu,
@@ -202,3 +208,4 @@ def export(con, df_all, days=10):
             "semaforo": _semaforo(info, e.home, e.away, None, None, drift),
         })
     return out
+
