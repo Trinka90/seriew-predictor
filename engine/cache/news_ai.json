@@ -59315,6 +59315,31 @@
 "n_titoli": 6
 }
 },
+"c3381f8139c99e4d901280ae61cf17747cb4616d": {
+"data": "2026-11-09",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 5
+}
+},
 "_ultima": {
 "Andorra|Burgos|2026-10-26": {
 "data": "2026-10-26",
@@ -76195,7 +76220,7 @@
 "campo_neutro": false,
 "note": ""
 },
-"n_titoli": 6
+"n_titoli": 5
 }
 }
 },
