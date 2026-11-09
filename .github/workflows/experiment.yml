@@ -98,11 +98,16 @@ jobs:
         working-directory: engine
         run: python ../experiments/backtest_bookmaker.py
         continue-on-error: true
+      - name: Taratura per mercato
+        if: contains(github.event.head_commit.message, '[mercati]')
+        working-directory: engine
+        run: python ../experiments/taratura_mercati.py
+        continue-on-error: true
       - name: Salva risultati
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add experiments
+          git add experiments engine/taratura_mercati.json 2>/dev/null || git add experiments
           git commit -m "Risultati esperimento modello" || exit 0
           git reset -q --hard HEAD && git clean -fdq   # via i file di lavoro rimasti (cache, database)
           B="${{ github.ref_name }}"
