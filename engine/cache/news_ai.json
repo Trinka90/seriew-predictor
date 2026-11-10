@@ -57551,6 +57551,31 @@
 "n_titoli": 15
 }
 },
+"6ae1c4c8f93d50641a288082076f702385f23a7c": {
+"data": "2026-11-13",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Appin assente per convocazione"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione aggiuntiva"
+},
+"n_titoli": 13
+}
+},
 "_ultima": {
 "Roma|Cagliari|2026-10-27": {
 "data": "2026-10-27",
@@ -74217,21 +74242,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna novità rilevante"
+"note": "nessuna informazione su assenti"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "negativo",
+"clima": "neutro",
 "note": "Appin assente per convocazione"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "partita regolare"
+"note": "nessuna informazione aggiuntiva"
 },
-"n_titoli": 15
+"n_titoli": 13
 }
 }
 },
