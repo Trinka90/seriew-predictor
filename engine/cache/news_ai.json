@@ -1,148 +1,4 @@
 {
-"c231596ed3a1a63508ad079586c519964f833522": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [
-{
-"nome": "Svilar",
-"ruolo": "portiere",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "in dubbio",
-"titoli": [
-23
-],
-"fonte": "Roma, infortunio Svilar: giovedi gli esami per il rientro - Fantacalcio"
-}
-],
-"turnover": "medio",
-"nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Controversie con Allegri, rotazioni in corso"
-},
-"ospite": {
-"assenti": [
-{
-"nome": "Winks",
-"ruolo": "attaccante",
-"importanza": "titolare",
-"motivo": "altro",
-"certezza": "certo",
-"titoli": [
-47
-],
-"fonte": "All news | L'AVVERSARIA - CAGLIARI Conferenza stampa, Pisacane: \"Winks non sarà a disposizione per la partita contro la Roma\" - TuttoASRoma.it"
-},
-{
-"nome": "Bracaglia",
-"ruolo": "difensore",
-"importanza": "titolare",
-"motivo": "squalifica",
-"certezza": "certo",
-"titoli": [
-42
-],
-"fonte": "Serie A, ecco i giocatori diffidati dopo l'8ª giornata: in lista Bracaglia e Deiola - La Gazzetta dello Sport"
-},
-{
-"nome": "Deiola",
-"ruolo": "centrocampista",
-"importanza": "titolare",
-"motivo": "squalifica",
-"certezza": "certo",
-"titoli": [
-42
-],
-"fonte": "Serie A, ecco i giocatori diffidati dopo l'8ª giornata: in lista Bracaglia e Deiola - La Gazzetta dello Sport"
-}
-],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Difesa crollata, alcuni titolari indisponibili"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "Partita importante, nessuna restrizione"
-},
-"n_titoli": 50
-}
-},
-"0ff251c8c2a67d55d065314e61182580f3f759e2": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [
-{
-"nome": "Idzes",
-"ruolo": "difensore",
-"importanza": "titolare",
-"motivo": "altro",
-"certezza": "certo",
-"titoli": [
-1
-],
-"fonte": "Il Sassuolo si è spento e la difesa è in difficoltà: senza Idzes e Leysen è crisi - La Gazzetta dello Sport"
-},
-{
-"nome": "Leysen",
-"ruolo": "difensore",
-"importanza": "titolare",
-"motivo": "altro",
-"certezza": "certo",
-"titoli": [
-1
-],
-"fonte": "Il Sassuolo si è spento e la difesa è in difficoltà: senza Idzes e Leysen è crisi - La Gazzetta dello Sport"
-}
-],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Difesa in crisi, morale basso"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "positivo",
-"note": "Atmosfera di rinascita sotto Gattuso"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "Partita di Serie A regolare"
-},
-"n_titoli": 50
-}
-},
-"4ddf07aaa5b579dfdf62a3589ff9865d2d6c4834": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "positivo",
-"note": "Titoli positivi, recenti vittorie"
-},
-"ospite": {
-"assenti": [],
-"turnover": "alto",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Rinnovo Douvikas, talk turnover"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "Nessuna informazione su chiusura"
-},
-"n_titoli": 50
-}
-},
 "c7cb126d96a981cc112cdcefe878cc756641a92f": {
 "data": "2026-10-28",
 "r": {
@@ -390,104 +246,6 @@
 "porte_chiuse": false,
 "campo_neutro": false,
 "note": "Sfida importante per entrambe"
-},
-"n_titoli": 50
-}
-},
-"ef0c5af325c4aff5ff25869dcc64470fee843208": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "medio",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Nessun giocatore confermato assente"
-},
-"ospite": {
-"assenti": [],
-"turnover": "medio",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Nessun giocatore confermato assente"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "Partita regolare senza restrizioni"
-},
-"n_titoli": 50
-}
-},
-"58014fc6d0043fac0ec761cccf3d11b063ed608d": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [
-{
-"nome": "Idzes",
-"ruolo": "difensore",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-1
-],
-"fonte": "Il Sassuolo si è spento e la difesa è in difficoltà: senza Idzes e Leysen è crisi - La Gazzetta dello Sport"
-},
-{
-"nome": "Leysen",
-"ruolo": "difensore",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-1
-],
-"fonte": "Il Sassuolo si è spento e la difesa è in difficoltà: senza Idzes e Leysen è crisi - La Gazzetta dello Sport"
-}
-],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Difesa in crisi per assenze di Idzes e Leysen"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Nessuna assenza segnalata"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "Partita regolare senza restrizioni"
-},
-"n_titoli": 50
-}
-},
-"e06c3167cc9b2e4235b7a982f9988b9d04f301a1": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Nessuna assenza segnalata"
-},
-"ospite": {
-"assenti": [],
-"turnover": "alto",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Nessuna assenza segnalata"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "Partita regolare"
 },
 "n_titoli": 50
 }
@@ -741,117 +499,6 @@
 "n_titoli": 50
 }
 },
-"bb830822a6fcd375000a9477906d8e15eaff9950": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "medio",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessun assente segnalato"
-},
-"ospite": {
-"assenti": [
-{
-"nome": "Winks",
-"ruolo": "attaccante",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-46,
-44
-],
-"fonte": "Conferenza stampa Pisacane: «Winks non è convocato, ha un problema di lombalgia. Trepy ci sarà contro la Roma. Fazzini? Non esiste nessun caso» - Cagliari News 24"
-}
-],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Winks fuori per lombalgia"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "partita regolare"
-},
-"n_titoli": 50
-}
-},
-"4ed4275abbd56f11816d921f6753c90d2e643220": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [
-{
-"nome": "Idzes",
-"ruolo": "difensore",
-"importanza": "titolare",
-"motivo": "altro",
-"certezza": "certo",
-"titoli": [
-1
-],
-"fonte": "Il Sassuolo si è spento e la difesa è in difficoltà: senza Idzes e Leysen è crisi - La Gazzetta dello Sport"
-},
-{
-"nome": "Leysen",
-"ruolo": "difensore",
-"importanza": "titolare",
-"motivo": "altro",
-"certezza": "certo",
-"titoli": [
-1
-],
-"fonte": "Il Sassuolo si è spento e la difesa è in difficoltà: senza Idzes e Leysen è crisi - La Gazzetta dello Sport"
-}
-],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "negativo",
-"note": "difesa in crisi, recenti sconfitte"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "positivo",
-"note": "ambiente positivo sotto Gattuso"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "partita regolare senza restrizioni"
-},
-"n_titoli": 50
-}
-},
-"52276e2fd6bb8c5cf88d3afe83328027a245f0e5": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": ""
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": ""
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": ""
-},
-"n_titoli": 50
-}
-},
 "4993c35183e13fd7f41c4ed536b0fd93c8ffd710": {
 "data": "2026-10-28",
 "r": {
@@ -1072,157 +719,6 @@
 "porte_chiuse": false,
 "campo_neutro": false,
 "note": "Partita regolare, senza restrizioni"
-},
-"n_titoli": 50
-}
-},
-"2ca13db3c85222f7dfdef5076ccf9c05bd06551c": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [
-{
-"nome": "Dybala",
-"ruolo": "attaccante",
-"importanza": "stella",
-"motivo": "infortunio",
-"certezza": "probabile",
-"titoli": [
-5,
-11,
-18
-],
-"fonte": "Roma, le ultime sui tempi di recupero di Dybala, Koné e Svilar - La Gazzetta dello Sport"
-},
-{
-"nome": "Koné",
-"ruolo": "difensore",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "probabile",
-"titoli": [
-5,
-11,
-18
-],
-"fonte": "Roma, le ultime sui tempi di recupero di Dybala, Koné e Svilar - La Gazzetta dello Sport"
-},
-{
-"nome": "Svilar",
-"ruolo": "portiere",
-"importanza": "riserva",
-"motivo": "infortunio",
-"certezza": "probabile",
-"titoli": [
-5,
-11,
-18
-],
-"fonte": "Roma, le ultime sui tempi di recupero di Dybala, Koné e Svilar - La Gazzetta dello Sport"
-}
-],
-"turnover": "medio",
-"nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Infortuni di Dybala, Koné e Svilar"
-},
-"ospite": {
-"assenti": [
-{
-"nome": "Winks",
-"ruolo": "attaccante",
-"importanza": "titolare",
-"motivo": "altro",
-"certezza": "certo",
-"titoli": [
-44,
-48
-],
-"fonte": "Roma-Cagliari, Pisacane: \"Insieme per ritrovare il sorriso. Winks out, torna Trepy\" - Cagliaripad.it"
-}
-],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Winks fuori, indebolisce l'attacco"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "Partita importante, entrambe le squadre con assenze"
-},
-"n_titoli": 50
-}
-},
-"69ba169a426b6dc523a76f374e6a585504f8fe2c": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [
-{
-"nome": "Idzes",
-"ruolo": "difensore",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-2
-],
-"fonte": "Il Sassuolo si è spento e la difesa è in difficoltà: senza Idzes e Leysen è crisi - La Gazzetta dello Sport"
-},
-{
-"nome": "Leysen",
-"ruolo": "difensore",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-2
-],
-"fonte": "Il Sassuolo si è spento e la difesa è in difficoltà: senza Idzes e Leysen è crisi - La Gazzetta dello Sport"
-}
-],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": ""
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": ""
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "Nessuna informazione su squalifiche o porte chiuse"
-},
-"n_titoli": 50
-}
-},
-"df61d8cfaa0daccf568e7622b185fc8790c63971": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": ""
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": ""
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": ""
 },
 "n_titoli": 50
 }
@@ -1458,145 +954,6 @@
 "porte_chiuse": false,
 "campo_neutro": false,
 "note": "Partita regolare senza restrizioni"
-},
-"n_titoli": 50
-}
-},
-"2a1fc506d6dea12f2f50f5a9029e244009aeabed": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [
-{
-"nome": "Svilar",
-"ruolo": "portiere",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-5,
-13,
-18
-],
-"fonte": "Roma, le ultime sui tempi di recupero di Dybala, Koné e Svilar - La Gazzetta dello Sport"
-},
-{
-"nome": "Koné",
-"ruolo": "centrocampista",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-5,
-13,
-18
-],
-"fonte": "Roma, le ultime sui tempi di recupero di Dybala, Koné e Svilar - La Gazzetta dello Sport"
-}
-],
-"turnover": "medio",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Dybala disponibile in panchina, Svilar e Koné out per infortunio"
-},
-"ospite": {
-"assenti": [
-{
-"nome": "Winks",
-"ruolo": "centrocampista",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-40,
-45,
-49
-],
-"fonte": "Roma-Cagliari, Pisacane: \"Insieme per ritrovare il sorriso. Winks out, torna Trepy\" - Cagliaripad.it"
-}
-],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Miglior difesa d'Europa in crisi, assenza di Winks pesantissima"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "Roma cerca vittoria dopo pareggio con Genoa, Cagliari in difficoltà"
-},
-"n_titoli": 50
-}
-},
-"26bcf7f1aa2e2096128c0afa5c0b45e5607a376c": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [
-{
-"nome": "Idzes",
-"ruolo": "difensore",
-"importanza": "titolare",
-"motivo": "altro",
-"certezza": "probabile",
-"titoli": [
-3
-],
-"fonte": "Il Sassuolo si è spento e la difesa è in difficoltà: senza Idzes e Leysen è crisi - La Gazzetta dello Sport"
-},
-{
-"nome": "Leysen",
-"ruolo": "difensore",
-"importanza": "titolare",
-"motivo": "altro",
-"certezza": "probabile",
-"titoli": [
-3
-],
-"fonte": "Il Sassuolo si è spento e la difesa è in difficoltà: senza Idzes e Leysen è crisi - La Gazzetta dello Sport"
-}
-],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Partita in programma, nessun cambiamento significativo."
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Partita prevista, nessuna assenza segnalata."
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "Nessuna informazione su chiusura stadio."
-},
-"n_titoli": 50
-}
-},
-"20ce56e724ebb7bec3a6839a91dddb32e5c44cd2": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "positivo",
-"note": "Tre vittorie consecutive, Bragança in dubbio per il ruolo di titolare."
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "positivo",
-"note": "Douvikas rinnovato fino al 2031, Kean in fase di rientro con test in corso."
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "Collu designato arbitro della partita."
 },
 "n_titoli": 50
 }
@@ -1841,104 +1198,6 @@
 "n_titoli": 50
 }
 },
-"9e0b1cd244863239ce905f08addb6ffa0db2bc79": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Nessuna assenza confermata per la Roma."
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Nessuna assenza confermata per il Cagliari."
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "Partita prevista senza indicazioni di porte chiuse."
-},
-"n_titoli": 50
-}
-},
-"6eb924d8c8948d86ad5b0879478dd4923c7c8018": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [
-{
-"nome": "Idzes",
-"ruolo": "centrocampista",
-"importanza": "titolare",
-"motivo": "altro",
-"certezza": "certo",
-"titoli": [
-4
-],
-"fonte": "Il Sassuolo si è spento e la difesa è in difficoltà: senza Idzes e Leysen è crisi - La Gazzetta dello Sport"
-},
-{
-"nome": "Leysen",
-"ruolo": "difensore",
-"importanza": "titolare",
-"motivo": "altro",
-"certezza": "certo",
-"titoli": [
-4
-],
-"fonte": "Il Sassuolo si è spento e la difesa è in difficoltà: senza Idzes e Leysen è crisi - La Gazzetta dello Sport"
-}
-],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Crisi difensiva, partenza peggiore in campionato"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "positivo",
-"note": "In vetta, difesa solida, Noslin confermato titolare"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "Turno infrasettimanale, arbitro Zufferli"
-},
-"n_titoli": 50
-}
-},
-"c5d54fd4fe67e0e58d39bf6477296729d20832df": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Partita senza assenze note."
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Nessuna assenza confermata."
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "Match in stadio aperto, giornata normale."
-},
-"n_titoli": 50
-}
-},
 "756e443c2a2532f8a1625e50ba0b2dab015f97c5": {
 "data": "2026-10-28",
 "r": {
@@ -2175,143 +1434,6 @@
 "n_titoli": 50
 }
 },
-"d1845c3aa1b14403c45c674631e1d3808c5acb51": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [
-{
-"nome": "Svilar",
-"ruolo": "portiere",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "probabile",
-"titoli": [
-5,
-8,
-15
-],
-"fonte": "Roma, le ultime sui tempi di recupero di Dybala, Koné e Svilar - La Gazzetta dello Sport"
-},
-{
-"nome": "Koné",
-"ruolo": "centrocampista",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "probabile",
-"titoli": [
-5,
-8,
-15
-],
-"fonte": "Roma, le ultime sui tempi di recupero di Dybala, Koné e Svilar - La Gazzetta dello Sport"
-}
-],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "positivo",
-"note": "Dybala verso la convocazione, fase offensiva in grande crescita."
-},
-"ospite": {
-"assenti": [
-{
-"nome": "Winks",
-"ruolo": "centrocampista",
-"importanza": "titolare",
-"motivo": "altro",
-"certezza": "certo",
-"titoli": [
-48
-],
-"fonte": "Roma-Cagliari, Pisacane: \"Insieme per ritrovare il sorriso. Winks out, torna Trepy\" - Cagliaripad.it"
-}
-],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Difesa crollata, calendario fa paura, Pisacane in difficoltà."
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "Turno infrasettimanale, arbitra Feliciani."
-},
-"n_titoli": 50
-}
-},
-"c4014d11fbf0c08085f3601ca1d26b254dde8625": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [
-{
-"nome": "Idzes",
-"ruolo": "centrocampista",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-3
-],
-"fonte": "Il Sassuolo si è spento e la difesa è in difficoltà: senza Idzes e Leysen è crisi - La Gazzetta dello Sport"
-},
-{
-"nome": "Leysen",
-"ruolo": "difensore",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-3
-],
-"fonte": "Il Sassuolo si è spento e la difesa è in difficoltà: senza Idzes e Leysen è crisi - La Gazzetta dello Sport"
-}
-],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Crisi di forma, difesa in difficoltà senza Idzes e Leysen"
-},
-"ospite": {
-"assenti": [],
-"turnover": "medio",
-"nuovo_allenatore": false,
-"clima": "positivo",
-"note": "In vetta con l'Inter, Gattuso valuta diverse staffette"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "Turno infrasettimanale, Lazio in vetta a braccetto con l'Inter"
-},
-"n_titoli": 50
-}
-},
-"93c6a54644b43dcfe9b56134042770e159308333": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "positivo",
-"note": "Tre vittorie consecutive, clima positivo in vista del match."
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "positivo",
-"note": "Douvikas rinnova fino al 2031, momento d'oro per il Como."
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "Collu designato come arbitro della partita."
-},
-"n_titoli": 50
-}
-},
 "1cb9f64ff37811ba00e9661e8e37331ff2dca452": {
 "data": "2026-10-28",
 "r": {
@@ -2523,175 +1645,6 @@
 "porte_chiuse": false,
 "campo_neutro": false,
 "note": "Dirige La Penna"
-},
-"n_titoli": 50
-}
-},
-"26b91800f9d1d4258e5653d09576a760ebdf0fc6": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [
-{
-"nome": "Dybala",
-"ruolo": "attaccante",
-"importanza": "stella",
-"motivo": "infortunio",
-"certezza": "probabile",
-"titoli": [
-13
-],
-"fonte": "\"Dybala può andare in panchina, tempistiche diverse per Svilar e Konè\": le parole di Gasperini sugli infortunati della Roma - Goal.com"
-},
-{
-"nome": "Koné",
-"ruolo": "difensore",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "probabile",
-"titoli": [
-13
-],
-"fonte": "\"Dybala può andare in panchina, tempistiche diverse per Svilar e Konè\": le parole di Gasperini sugli infortunati della Roma - Goal.com"
-},
-{
-"nome": "Svilar",
-"ruolo": "portiere",
-"importanza": "riserva",
-"motivo": "infortunio",
-"certezza": "probabile",
-"titoli": [
-13
-],
-"fonte": "\"Dybala può andare in panchina, tempistiche diverse per Svilar e Konè\": le parole di Gasperini sugli infortunati della Roma - Goal.com"
-}
-],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Nessuna informazione su porte chiuse"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Nessuna informazione su porte chiuse"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "Nessuna indicazione di chiusura stadio"
-},
-"n_titoli": 50
-}
-},
-"557189b44e4e95c011c914d8924e50593da63fa4": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [
-{
-"nome": "Idzes",
-"ruolo": "difensore",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-3
-],
-"fonte": "Il Sassuolo si è spento e la difesa è in difficoltà: senza Idzes e Leysen è crisi - La Gazzetta dello Sport"
-},
-{
-"nome": "Leysen",
-"ruolo": "difensore",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-3
-],
-"fonte": "Il Sassuolo si è spento e la difesa è in difficoltà: senza Idzes e Leysen è crisi - La Gazzetta dello Sport"
-}
-],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Difesa in difficoltà, due titolari assenti"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Nessuna novità rilevante"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "Partita regolare senza restrizioni"
-},
-"n_titoli": 50
-}
-},
-"857462c090942542919c38512ba3d5d78c33863e": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [
-{
-"nome": "Mandragora",
-"ruolo": "centrocampista",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-1
-],
-"fonte": "Torino, le ultime dall'infermeria: niente Mandragora. Su Ilkhan... - Toro News"
-}
-],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "positivo",
-"note": "Tre vittorie consecutive, Mandragora assente per infortunio"
-},
-"ospite": {
-"assenti": [
-{
-"nome": "Kean",
-"ruolo": "attaccante",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-18,
-48
-],
-"fonte": "Como, i convocati in vista del Torino: ancora fuori Kean e Liberali - La Gazzetta dello Sport"
-},
-{
-"nome": "Liberali",
-"ruolo": "difensore",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-18,
-48
-],
-"fonte": "Como, i convocati in vista del Torino: ancora fuori Kean e Liberali - La Gazzetta dello Sport"
-}
-],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Kean e Liberali ancora fuori, Fabregas chiede massima concentrazione"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "Nona giornata di Serie A, calcio d'inizio ore 20:45"
 },
 "n_titoli": 50
 }
@@ -2931,127 +1884,6 @@
 "porte_chiuse": false,
 "campo_neutro": false,
 "note": "Nessuna informazione specifica su porte chiuse o campo neutro nei titoli."
-},
-"n_titoli": 50
-}
-},
-"1ff3e54544686add18de8ef3c2c633bd368e4cd3": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [
-{
-"nome": "Dybala",
-"ruolo": "attaccante",
-"importanza": "stella",
-"motivo": "infortunio",
-"certezza": "probabile",
-"titoli": [
-25
-],
-"fonte": "Roma, le ultime sui tempi di recupero di Dybala, Koné e Svilar - La Gazzetta dello Sport"
-},
-{
-"nome": "Koné",
-"ruolo": "difensore",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "probabile",
-"titoli": [
-25
-],
-"fonte": "Roma, le ultime sui tempi di recupero di Dybala, Koné e Svilar - La Gazzetta dello Sport"
-},
-{
-"nome": "Svilar",
-"ruolo": "portiere",
-"importanza": "riserva",
-"motivo": "infortunio",
-"certezza": "probabile",
-"titoli": [
-25
-],
-"fonte": "Roma, le ultime sui tempi di recupero di Dybala, Koné e Svilar - La Gazzetta dello Sport"
-}
-],
-"turnover": "medio",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Nessuna notizia di squalifiche o porte chiuse"
-},
-"ospite": {
-"assenti": [],
-"turnover": "medio",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Nessuna assenza segnalata"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "Partita regolare a porte aperte"
-},
-"n_titoli": 50
-}
-},
-"ec7f494da8c97ff08b72c8c56607b4a93049f26c": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Difesa in crisi, attaccante incerto"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "positivo",
-"note": "Ambiente ottimista, squadra in volo"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "Nessuna restrizione di pubblico"
-},
-"n_titoli": 50
-}
-},
-"86a7859439738022b4db4087d1c1c0a0ef96d3d2": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [
-{
-"nome": "Mandragora",
-"ruolo": "centrocampista",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-25
-],
-"fonte": "Torino, le ultime dall'infermeria: niente Mandragora. Su Ilkhan... - Toro News"
-}
-],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Nessuna altra assenza segnalata"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Nessuna assenza segnalata"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "Partita regolare senza restrizioni"
 },
 "n_titoli": 50
 }
@@ -3463,93 +2295,6 @@
 "note": "nessuna informazione su chiusura stadio"
 },
 "n_titoli": 31
-}
-},
-"3c0d60b37f318be82006c5f23d41529f747faa6e": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Nessuna assenza segnalata"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Nessuna assenza segnalata"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "Partita regolare senza restrizioni"
-},
-"n_titoli": 50
-}
-},
-"d946443e683c21d670fc4ee3454ab98b009d12a0": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Difesa in crisi, attaccante incerto"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "positivo",
-"note": "Atmosfera ottimista, scudetto in vista"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "Nessuna restrizione di pubblico"
-},
-"n_titoli": 50
-}
-},
-"6076feaafbf6cac3f7f67ae6a33d026eda71e060": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [
-{
-"nome": "Mandragora",
-"ruolo": "centrocampista",
-"importanza": "titolare",
-"motivo": "altro",
-"certezza": "certo",
-"titoli": [
-16
-],
-"fonte": "Corriere Torino: \"Altro giro, altra formazione: Mandragora non ce la fa\" - Toro News"
-}
-],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": ""
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": ""
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "Nessuna informazione su assenze o porte chiuse"
-},
-"n_titoli": 50
 }
 },
 "dbf99566b8b1c09d94b79cb06ccc2ee24acdb063": {
@@ -3969,116 +2714,6 @@
 "note": "nessuna informazione su porte chiuse"
 },
 "n_titoli": 20
-}
-},
-"9651e03da65dd1e7081d58f2f6946969c4b197a4": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna informazione su assenti"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna informazione su assenti"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "partita regolare senza restrizioni"
-},
-"n_titoli": 50
-}
-},
-"479fac022cc524cac363516e48720192a9c7cb18": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [
-{
-"nome": "Idzes",
-"ruolo": "difensore",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-14
-],
-"fonte": "Il Sassuolo si è spento e la difesa è in difficoltà: senza Idzes e Leysen è crisi - La Gazzetta dello Sport"
-},
-{
-"nome": "Leysen",
-"ruolo": "difensore",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-14
-],
-"fonte": "Il Sassuolo si è spento e la difesa è in difficoltà: senza Idzes e Leysen è crisi - La Gazzetta dello Sport"
-}
-],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "assenze difensiva per infortuni"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna assenza segnalata"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "partita regolare"
-},
-"n_titoli": 50
-}
-},
-"57fa5cfd9b35cf95054fb2b55a139f52d2c283c3": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [
-{
-"nome": "Mandragora",
-"ruolo": "centrocampista",
-"importanza": "titolare",
-"motivo": "altro",
-"certezza": "probabile",
-"titoli": [
-13
-],
-"fonte": "Corriere Torino: \"Altro giro, altra formazione: Mandragora non ce la fa\" - Toro News"
-}
-],
-"turnover": "medio",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Nessuna assenza confermata, rotazione media"
-},
-"ospite": {
-"assenti": [],
-"turnover": "medio",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Nessuna notizia di assenze"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "Nessuna informazione su chiusura stadio"
-},
-"n_titoli": 50
 }
 },
 "a83cb99a59bb0dbd573aa4aa1e2e4ee7af57430c": {
@@ -4508,116 +3143,6 @@
 "note": "Nessuna informazione specifica nei titoli."
 },
 "n_titoli": 28
-}
-},
-"f0059bab1ed4866d95b79fde30ee0620cd0b76c5": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Gasperini risponde ad Allegri; Dybala verso la convocazione"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Pisacane carica i suoi, riconosce forza Roma ma vede punti deboli"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "Oltre 60mila tifosi allo Stadio Olimpico"
-},
-"n_titoli": 50
-}
-},
-"fa3f98b85e36b49e563a4d90063b34a62456cd02": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [
-{
-"nome": "Idzes",
-"ruolo": "centrocampista",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-13
-],
-"fonte": "Il Sassuolo si è spento e la difesa è in difficoltà: senza Idzes e Leysen è crisi - La Gazzetta dello Sport"
-},
-{
-"nome": "Leysen",
-"ruolo": "difensore",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-13
-],
-"fonte": "Il Sassuolo si è spento e la difesa è in difficoltà: senza Idzes e Leysen è crisi - La Gazzetta dello Sport"
-}
-],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Crisi difensiva e forma in calo dopo sconfitta col Como."
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "positivo",
-"note": "In vetta alla classifica, Gattuso punta sui fedelissimi."
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "Ingresso libero per Primavera, ma partita Serie A regolare."
-},
-"n_titoli": 50
-}
-},
-"aba6282140ceced933ffcb60cb9b102a062d45c1": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [
-{
-"nome": "Mandragora",
-"ruolo": "centrocampista",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-15
-],
-"fonte": "Corriere Torino: \"Altro giro, altra formazione: Mandragora non ce la fa\" - Toro News"
-}
-],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Mandragora out, Bragança può tornare titolare"
-},
-"ospite": {
-"assenti": [],
-"turnover": "medio",
-"nuovo_allenatore": false,
-"clima": "positivo",
-"note": "Quarta gara in dieci giorni, Douvikas in grande forma"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "Como in striscia positiva, Torino senza Mandragora"
-},
-"n_titoli": 50
 }
 },
 "1ef68aa3958b2a77a168e63e52cd5eb8e5cebf0d": {
@@ -5050,116 +3575,6 @@
 "n_titoli": 22
 }
 },
-"485c0fbdf333ec79c396dc9e58a06312dd46288e": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "positivo",
-"note": "Dybala recuperato, oltre 60mila tifosi attesi all'Olimpico"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Trepy torna tra i convocati, Pisacane carica i suoi"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "Turno infrasettimanale, Roma favorita per il riscatto"
-},
-"n_titoli": 50
-}
-},
-"044b7beaf61329f23f9c10600d196e6cf1de26c2": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [
-{
-"nome": "Idzes",
-"ruolo": "centrocampista",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-18
-],
-"fonte": "Il Sassuolo si è spento e la difesa è in difficoltà: senza Idzes e Leysen è crisi - La Gazzetta dello Sport"
-},
-{
-"nome": "Leysen",
-"ruolo": "difensore",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-18
-],
-"fonte": "Il Sassuolo si è spento e la difesa è in difficoltà: senza Idzes e Leysen è crisi - La Gazzetta dello Sport"
-}
-],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Crisi difensiva e squadra in calo secondo la stampa."
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "positivo",
-"note": "Lazio in vetta, Gattuso punta sui fedelissimi."
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "Ingresso libero per i tifosi della Lazio a Reggio Emilia."
-},
-"n_titoli": 50
-}
-},
-"de663399bbeb7d5873121017916afeb602de834c": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [
-{
-"nome": "Mandragora",
-"ruolo": "centrocampista",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-19
-],
-"fonte": "Corriere Torino: \"Altro giro, altra formazione: Mandragora non ce la fa\" - Toro News"
-}
-],
-"turnover": "medio",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Mandragora out, ballottaggi in difesa tra Gineitis e Bragança"
-},
-"ospite": {
-"assenti": [],
-"turnover": "medio",
-"nuovo_allenatore": false,
-"clima": "positivo",
-"note": "Quarta gara in dieci giorni, squadra concentrata"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "Nona giornata di Serie A"
-},
-"n_titoli": 50
-}
-},
 "a9adb76b5033e5cfbb7899452bd3e3bfe7c77ade": {
 "data": "2026-10-28",
 "r": {
@@ -5544,814 +3959,6 @@
 "note": "Match valido per Championship"
 },
 "n_titoli": 21
-}
-},
-"f800d6c4fef412b2cd1ed932777ac0aa4a7f797f": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Nessuna informazione su assenti"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Nessuna informazione su assenti"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "Nessuna informazione su porte chiuse"
-},
-"n_titoli": 6
-}
-},
-"f87e74484575b18c8bfcd3f8d906f5fe6324f434": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Nessuna novità rilevante"
-},
-"ospite": {
-"assenti": [
-{
-"nome": "Depaoli",
-"ruolo": "centrocampista",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-22,
-43
-],
-"fonte": "Infortunio Depaoli: gli aggiornamenti sulle condizioni della spalla - U.C. Sampdoria"
-}
-],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Sampdoria in crisi, due assenti"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "Partita regolare senza restrizioni"
-},
-"n_titoli": 50
-}
-},
-"b61f374c1bce09ab253c66d2816008be78671cd7": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [
-{
-"nome": "Romani Creque",
-"ruolo": "difensore",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-11
-],
-"fonte": "Romani Creque of Barnet FC Suffers Horrific Facial Injury During Match - SSBCrack"
-}
-],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Infortunio serio di Creque"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Ristolainen fuori, altri tornano"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "Nessuna restrizione di pubblico"
-},
-"n_titoli": 24
-}
-},
-"7c0c09a2a00c0c236509e7644850398c1f0afeed": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [
-{
-"nome": "Arditi",
-"ruolo": "attaccante",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-1,
-22
-],
-"fonte": "Arditi sbatte la testa in panchina: medici in campo, Benevento-Catanzaro posticipata di 13' - La Gazzetta dello Sport"
-}
-],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Nessuna altra assenza segnalata"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": true,
-"clima": "neutro",
-"note": "Nessuna assenza segnalata"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "Partita regolare senza restrizioni"
-},
-"n_titoli": 50
-}
-},
-"895c0c08706e3c3fc53decc4bb32740b6fdb200e": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna informazione su assenti"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna informazione su assenti"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "nessuna informazione su porte chiuse"
-},
-"n_titoli": 8
-}
-},
-"b1e0a1649a7eefa61d8d323f100f16c751ec9830": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna informazione su assenze"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna informazione su assenze"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "partita senza indicazioni di chiusura"
-},
-"n_titoli": 50
-}
-},
-"5f826c286b2fe18f8c7b1e1890a3b7eafc1fb690": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": ""
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": ""
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": ""
-},
-"n_titoli": 8
-}
-},
-"94d59d6ef12cf4d8dbd17ab9f5c50ac3ff042bcb": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": ""
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": ""
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": ""
-},
-"n_titoli": 17
-}
-},
-"ff619ffda4eddb799a9229fde6de9a0541b6835f": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Nessuna informazione su assenze"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Nessuna informazione su assenze"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "Nessuna informazione su porte chiuse"
-},
-"n_titoli": 8
-}
-},
-"9b5e42842d517e8d9083c015d36e138d39bf3cd8": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna novità sugli assenti"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna novità sugli assenti"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "partita regolare senza restrizioni"
-},
-"n_titoli": 13
-}
-},
-"7fdcfa12afb23a5bd2ab9ebce14187a65dc97b28": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": ""
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": ""
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": ""
-},
-"n_titoli": 19
-}
-},
-"1e4587e6ce9d9a4ec1b0a160411b414878f23262": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna assenza segnalata"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna assenza segnalata"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "derby di Serie B"
-},
-"n_titoli": 50
-}
-},
-"01ff5b88517ac3427d0f5d4def92ee30a26e75bb": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna assenza segnalata"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna assenza segnalata"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "partita regolare"
-},
-"n_titoli": 11
-}
-},
-"1b0885572d9efa3c4a057adddb5af66c87929517": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna informazione su assenti"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna informazione su assenti"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "nessuna informazione su porte chiuse"
-},
-"n_titoli": 23
-}
-},
-"822b0e44a46331507c2825a363a48d8772c71b8a": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "medio",
-"nuovo_allenatore": false,
-"clima": "positivo",
-"note": "Entusiasmo per il ritorno in Serie B"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Nessuna informazione su assenze"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "Partita di Serie B senza restrizioni"
-},
-"n_titoli": 50
-}
-},
-"96afe6eff6d0b88a5da003db41a83106f7e786e8": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [
-{
-"nome": "Dybala",
-"ruolo": "attaccante",
-"importanza": "stella",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-22
-],
-"fonte": "Dybala non recupera per Roma-Cagliari, c'è il giovane Camara - ANSA"
-}
-],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Dybala fuori per infortunio"
-},
-"ospite": {
-"assenti": [
-{
-"nome": "Malen",
-"ruolo": "attaccante",
-"importanza": "titolare",
-"motivo": "altro",
-"certezza": "certo",
-"titoli": [
-26
-],
-"fonte": "LIVE Alle 20.45 Roma-Cagliari, le ufficiali: riposa Malen, c'è Castro. Pisacane sceglie Sugawara - La Gazzetta dello Sport"
-}
-],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Malen riposa, fuori titolare"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "Nessuna informazione su porte chiuse"
-},
-"n_titoli": 50
-}
-},
-"519a0fa026615a252e1f52d9c410ac0420a5ddc8": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Nessuna informazione disponibile"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Nessuna informazione disponibile"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "Nessuna informazione disponibile"
-},
-"n_titoli": 3
-}
-},
-"a24f18a9335153333e711899dddd65124e17881e": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Sassuolo subisce pesante sconfitta, tono negativo"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "positivo",
-"note": "Lazio trionfa, tono entusiasta"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "Nessuna informazione su porte chiuse"
-},
-"n_titoli": 50
-}
-},
-"ed0022471bc66ef5520c17d84836d679bcab643c": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna novità rilevante"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna novità rilevante"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "partita regolare senza restrizioni"
-},
-"n_titoli": 19
-}
-},
-"45fb60af03db8c3b4ec32a2fee534ea3cfab14eb": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna informazione su assenti"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "star infortunata, possibile assenza"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "nessuna indicazione di chiusura"
-},
-"n_titoli": 13
-}
-},
-"6452eabcc364db3d7e3c41b7e586f8026b929ec0": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": ""
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": ""
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": ""
-},
-"n_titoli": 6
-}
-},
-"3fdc5287d37bd9aad42c453a9241d29eb6d48a16": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [
-{
-"nome": "Mandragora",
-"ruolo": "centrocampista",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-12
-],
-"fonte": "Squalificati e indisponibili Torino 2026/27: infortunati e tempi di recupero, out Mandragora - DAZN"
-}
-],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna informazione rilevante"
-},
-"ospite": {
-"assenti": [
-{
-"nome": "Chalobah",
-"ruolo": "difensore",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-29
-],
-"fonte": "Squalificati e indisponibili Como 2026/27: infortunati Chalobah, Diao e Kean - DAZN"
-},
-{
-"nome": "Diao",
-"ruolo": "difensore",
-"importanza": "riserva",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-29
-],
-"fonte": "Squalificati e indisponibili Como 2026/27: infortunati Chalobah, Diao e Kean - DAZN"
-},
-{
-"nome": "Kean",
-"ruolo": "attaccante",
-"importanza": "stella",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-29
-],
-"fonte": "Squalificati e indisponibili Como 2026/27: infortunati Chalobah, Diao e Kean - DAZN"
-}
-],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna informazione rilevante"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "partita regolare"
-},
-"n_titoli": 50
-}
-},
-"d5fddf380b7a21124a8ce59f126ee0061a0e1fa9": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "medio",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Nessuna assenza segnalata"
-},
-"ospite": {
-"assenti": [
-{
-"nome": "Tonoli",
-"ruolo": "portiere",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-4,
-33
-],
-"fonte": "Modena FC - Gazzetta di Modena - C'è Zampano al posto di Tonoli. In attacco Caso, Olzer e Ambrosino - Parlandodisport.it"
-}
-],
-"turnover": "medio",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Assenza confermata del portiere Tonoli"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "Stadio sold out ma aperto al pubblico"
-},
-"n_titoli": 50
-}
-},
-"6ddee6e00b793df91f47a6558c32f51554bbdaeb": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "alto",
-"nuovo_allenatore": false,
-"clima": "positivo",
-"note": "Entella cerca riscatto, turnover alto"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Avellino in cerca di risultato"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "Partita regolare"
-},
-"n_titoli": 50
-}
-},
-"522b6159db39d25bcac100aa1e5cb7959d270da1": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Nessuna informazione su assenze"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Nessuna informazione su assenze"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "Nessuna informazione su porte chiuse"
-},
-"n_titoli": 3
-}
-},
-"2165739c91960a9aaa3af1f1bf52b5cab612ff6e": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": ""
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": ""
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": ""
-},
-"n_titoli": 4
-}
-},
-"bd638e6b9be1eb4b95ceb7d1d2d18fdbb3e8fe1b": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna novità"
-},
-"ospite": {
-"assenti": [
-{
-"nome": "Cannon",
-"ruolo": "attaccante",
-"importanza": "titolare",
-"motivo": "squalifica",
-"certezza": "certo",
-"titoli": [
-5
-],
-"fonte": "Cannon suspended for Southend trip - FansNetwork.co.uk"
-}
-],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "assenza per sospensione"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "partita regolare"
-},
-"n_titoli": 6
 }
 },
 "271b142e9b1a1a5152eb0910fea161b91afe867a": {
@@ -57576,98 +55183,521 @@
 "n_titoli": 13
 }
 },
-"_ultima": {
-"Roma|Cagliari|2026-10-27": {
-"data": "2026-10-27",
+"08e25e7f8a1218f112939ab869220fad234648ea": {
+"data": "2026-11-13",
 "r": {
 "casa": {
-"assenti": [
-{
-"nome": "Dybala",
-"ruolo": "attaccante",
-"importanza": "stella",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-22
-],
-"fonte": "Dybala non recupera per Roma-Cagliari, c'è il giovane Camara - ANSA"
-}
-],
+"assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Dybala fuori per infortunio"
+"clima": "neutro",
+"note": "nessuna informazione rilevante"
 },
 "ospite": {
-"assenti": [
-{
-"nome": "Malen",
-"ruolo": "attaccante",
-"importanza": "titolare",
-"motivo": "altro",
-"certezza": "certo",
-"titoli": [
-26
-],
-"fonte": "LIVE Alle 20.45 Roma-Cagliari, le ufficiali: riposa Malen, c'è Castro. Pisacane sceglie Sugawara - La Gazzetta dello Sport"
-}
-],
+"assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Malen riposa, fuori titolare"
+"clima": "neutro",
+"note": "nessuna informazione rilevante"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Nessuna informazione su porte chiuse"
+"note": "nessuna informazione rilevante"
 },
-"n_titoli": 50
+"n_titoli": 10
 }
 },
-"Sassuolo|Lazio|2026-10-27": {
-"data": "2026-10-27",
+"afd66982a711c4b021372011f806be1ec6d7cbea": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 6
+}
+},
+"7e7a957f4980a8f177583d888266c2be80be566a": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione su porte chiuse"
+},
+"n_titoli": 11
+}
+},
+"1991dd00f6db9b2e510882962d49ed3d6c8c5a07": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 2
+}
+},
+"83d57cd9fecafce3f25d709779422ff9803ab9bd": {
+"data": "2026-11-14",
 "r": {
 "casa": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "Sassuolo subisce pesante sconfitta, tono negativo"
+"note": "assenza importante per la difesa"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "positivo",
-"note": "Lazio trionfa, tono entusiasta"
+"clima": "neutro",
+"note": "nessuna novità"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Nessuna informazione su porte chiuse"
+"note": "partita senza restrizioni"
 },
-"n_titoli": 50
+"n_titoli": 2
 }
 },
-"Torino|Como|2026-10-27": {
-"data": "2026-10-27",
+"23044a8371d58840e642c0b7f59e4ed28887633b": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 7
+}
+},
+"3dc5ae6a431c2a5877f61f8b9de3951ae110760c": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna info rilevante"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna info rilevante"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione su porte chiuse"
+},
+"n_titoli": 8
+}
+},
+"1262583833bbc28458194bae54ed625fc7020189": {
+"data": "2026-11-14",
 "r": {
 "casa": {
 "assenti": [
 {
-"nome": "Mandragora",
+"nome": "Leon Chiwome",
 "ruolo": "centrocampista",
 "importanza": "titolare",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-12
+3
 ],
-"fonte": "Squalificati e indisponibili Torino 2026/27: infortunati e tempi di recupero, out Mandragora - DAZN"
+"fonte": "Danny Cowley rues cruel timing of Leon Chiwome setback for Colchester United - Colchester Gazette"
 }
 ],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "assenza per infortunio"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 3
+}
+},
+"bb6e17f8fd75ce45e3dea2894036966e85c6551d": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione sugli assenti"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione sugli assenti"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione aggiuntiva"
+},
+"n_titoli": 1
+}
+},
+"47bb09ae539b8aca8ee49bc38b8d3734e112ebe0": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 2
+}
+},
+"8b79ed4135fcb13c90450b9466e4c8861d2a6347": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione rilevante"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione rilevante"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione su porte chiuse"
+},
+"n_titoli": 1
+}
+},
+"3ffe63d3c0d75eb15a4ab71a6f9bdaf8f233bfbf": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione su assenze"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione su assenze"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessun dato su chiusura stadio"
+},
+"n_titoli": 2
+}
+},
+"2953404a2f8d6dcf86b78601a6c56cb9876c855d": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione su porte chiuse"
+},
+"n_titoli": 2
+}
+},
+"869fe838203dc61f12b50734cc95f133a68cfcfa": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione rilevante"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione rilevante"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione rilevante"
+},
+"n_titoli": 3
+}
+},
+"6db6b1494e329e9b88c177e98ce0e35272dae09b": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 4
+}
+},
+"5a88cd9338272d9e9abea79262b0d6feb24d7360": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione su assenti"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione su assenti"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessun dato su chiusura stadio"
+},
+"n_titoli": 4
+}
+},
+"05294c3ece60071a7fb4cd64a257a2a6b06453fd": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione sugli assenti"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione sugli assenti"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione su porte chiuse"
+},
+"n_titoli": 11
+}
+},
+"495a523bcdb2403ee7441cde9736870c370e5f8d": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione rilevante"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione rilevante"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessuna informazione disponibile"
+},
+"n_titoli": 4
+}
+},
+"208bf091cf9677061df64d09644177062b6bf901": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Hume",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "squalifica",
+"certezza": "certo",
+"titoli": [
+2
+],
+"fonte": "Hume and Sadiki suspended for Port Vale clash - Sunderland AFC"
+},
+{
+"nome": "Sadiki",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "squalifica",
+"certezza": "certo",
+"titoli": [
+2
+],
+"fonte": "Hume and Sadiki suspended for Port Vale clash - Sunderland AFC"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Due squalificati e un attaccante incerto"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna novità"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita regolare"
+},
+"n_titoli": 5
+}
+},
+"478c9f9bd374315ca50b15d6268524d2e39fd370": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
@@ -57676,52 +55706,405 @@
 "ospite": {
 "assenti": [
 {
-"nome": "Chalobah",
+"nome": "Morgan Williams",
 "ruolo": "difensore",
 "importanza": "titolare",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-29
+13
 ],
-"fonte": "Squalificati e indisponibili Como 2026/27: infortunati Chalobah, Diao e Kean - DAZN"
-},
-{
-"nome": "Diao",
-"ruolo": "difensore",
-"importanza": "riserva",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-29
-],
-"fonte": "Squalificati e indisponibili Como 2026/27: infortunati Chalobah, Diao e Kean - DAZN"
-},
-{
-"nome": "Kean",
-"ruolo": "attaccante",
-"importanza": "stella",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-29
-],
-"fonte": "Squalificati e indisponibili Como 2026/27: infortunati Chalobah, Diao e Kean - DAZN"
+"fonte": "'Not good news' - York City consider surgery on injured Morgan Williams - The York Press"
 }
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione rilevante"
+"note": "nessuna altra novità"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione su chiusura"
+},
+"n_titoli": 13
+}
+},
+"5441fdd6b5230796b5290ff3e6d851bfdab6531d": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna novità rilevante"
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Jeacock",
+"ruolo": "portiere",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+5
+],
+"fonte": "Cobblers face goalkeeping headache after Jeacock injury - Northampton Chronicle and Echo"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "goalkeeping injury problem"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
 "note": "partita regolare"
 },
-"n_titoli": 50
+"n_titoli": 8
 }
 },
+"b066bc9c1b881967679af14975d286fe505f52ef": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Infortuni recenti, nessuna novità"
+},
+"ospite": {
+"assenti": [],
+"turnover": "medio",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Assenze per infortuni e riposo"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessuna restrizione di pubblico"
+},
+"n_titoli": 15
+}
+},
+"a17fec7a3fa8f10a8f632420361f00621c4605e4": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione su assenti"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione su assenti"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessun dato su chiusura stadio"
+},
+"n_titoli": 3
+}
+},
+"7ff113fd59b0745c13c950c82f5319c8b4c8c821": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 3
+}
+},
+"9d37f4de0f8c17903dc762d60eb647774b0cf01c": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna novità rilevante"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna novità rilevante"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "partita senza info su assenze"
+},
+"n_titoli": 18
+}
+},
+"eccd3e00f998b5421b6b18eb91a1263c8408c602": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Portiere incerto per la partita"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessuna informazione aggiuntiva"
+},
+"n_titoli": 6
+}
+},
+"579d531a67519573a9f27e2bb1f3a40481db14b9": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 3
+}
+},
+"b721ef90a9b8f5c555afec31f0ac739c653fbac9": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Joseph Hungbo",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+4
+],
+"fonte": "Anthony Munda returns for Swindon Town at MK Dons but Joseph Hungbo out after pulling up in training - CounterPress Media"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione aggiuntiva"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione aggiuntiva"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione aggiuntiva"
+},
+"n_titoli": 5
+}
+},
+"f5832425e53558badc712b24df3d4da2922e5220": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 4
+}
+},
+"b6c5692a15610c6dc2616799e81dfb40f7af75e9": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 6
+}
+},
+"618433a54639408754ce988b3f38e830d1944dce": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 18
+}
+},
+"a7e318e657ad219ce482187469de4aa8ca0c6420": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 8
+}
+},
+"fa1f2de975b4abd5fa65128d777c663b0e5983ce": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione rilevante"
+},
+"n_titoli": 27
+}
+},
+"8956ea48022e2cd8f2db21a276d2b92d8acbdc7b": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione su assenti"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione su assenti"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessun dato su chiusura o condizioni"
+},
+"n_titoli": 14
+}
+},
+"_ultima": {
 "Genoa|Juventus|2026-10-28": {
 "data": "2026-10-28",
 "r": {
@@ -58397,669 +56780,6 @@
 "note": "Nessuna informazione su porte chiuse"
 },
 "n_titoli": 20
-}
-},
-"Altrincham|Kidderminster|2026-10-27": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Nessuna informazione su assenti"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Nessuna informazione su assenti"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "Nessuna informazione su porte chiuse"
-},
-"n_titoli": 6
-}
-},
-"Ascoli|Sampdoria|2026-10-27": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Nessuna novità rilevante"
-},
-"ospite": {
-"assenti": [
-{
-"nome": "Depaoli",
-"ruolo": "centrocampista",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-22,
-43
-],
-"fonte": "Infortunio Depaoli: gli aggiornamenti sulle condizioni della spalla - U.C. Sampdoria"
-}
-],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Sampdoria in crisi, due assenti"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "Partita regolare senza restrizioni"
-},
-"n_titoli": 50
-}
-},
-"Barnet|York|2026-10-27": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [
-{
-"nome": "Romani Creque",
-"ruolo": "difensore",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-11
-],
-"fonte": "Romani Creque of Barnet FC Suffers Horrific Facial Injury During Match - SSBCrack"
-}
-],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Infortunio serio di Creque"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Ristolainen fuori, altri tornano"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "Nessuna restrizione di pubblico"
-},
-"n_titoli": 24
-}
-},
-"Benevento|Catanzaro|2026-10-27": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [
-{
-"nome": "Arditi",
-"ruolo": "attaccante",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-1,
-22
-],
-"fonte": "Arditi sbatte la testa in panchina: medici in campo, Benevento-Catanzaro posticipata di 13' - La Gazzetta dello Sport"
-}
-],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Nessuna altra assenza segnalata"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": true,
-"clima": "neutro",
-"note": "Nessuna assenza segnalata"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "Partita regolare senza restrizioni"
-},
-"n_titoli": 50
-}
-},
-"Boston Utd|Gateshead|2026-10-27": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna informazione su assenti"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna informazione su assenti"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "nessuna informazione su porte chiuse"
-},
-"n_titoli": 8
-}
-},
-"Cesena|Empoli|2026-10-27": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna informazione su assenze"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna informazione su assenze"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "partita senza indicazioni di chiusura"
-},
-"n_titoli": 50
-}
-},
-"Fylde|Hartlepool|2026-10-27": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": ""
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": ""
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": ""
-},
-"n_titoli": 8
-}
-},
-"Halifax|Barrow|2026-10-27": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": ""
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": ""
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": ""
-},
-"n_titoli": 17
-}
-},
-"Hornchurch|Yeovil|2026-10-27": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Nessuna informazione su assenze"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Nessuna informazione su assenze"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "Nessuna informazione su porte chiuse"
-},
-"n_titoli": 8
-}
-},
-"Leicester|Wigan|2026-10-27": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna novità sugli assenti"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna novità sugli assenti"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "partita regolare senza restrizioni"
-},
-"n_titoli": 13
-}
-},
-"Luton|Doncaster|2026-10-27": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": ""
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": ""
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": ""
-},
-"n_titoli": 19
-}
-},
-"Mantova|Cremonese|2026-10-27": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna assenza segnalata"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna assenza segnalata"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "derby di Serie B"
-},
-"n_titoli": 50
-}
-},
-"Milton Keynes Dons|Bromley|2026-10-27": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna assenza segnalata"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna assenza segnalata"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "partita regolare"
-},
-"n_titoli": 11
-}
-},
-"Oxford|Stockport|2026-10-27": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna informazione su assenti"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna informazione su assenti"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "nessuna informazione su porte chiuse"
-},
-"n_titoli": 23
-}
-},
-"Padova|Sudtirol|2026-10-27": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "medio",
-"nuovo_allenatore": false,
-"clima": "positivo",
-"note": "Entusiasmo per il ritorno in Serie B"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Nessuna informazione su assenze"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "Partita di Serie B senza restrizioni"
-},
-"n_titoli": 50
-}
-},
-"Ross County|Hamilton|2026-10-27": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Nessuna informazione disponibile"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Nessuna informazione disponibile"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "Nessuna informazione disponibile"
-},
-"n_titoli": 3
-}
-},
-"Sheffield Weds|Cambridge|2026-10-27": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna novità rilevante"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna novità rilevante"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "partita regolare senza restrizioni"
-},
-"n_titoli": 19
-}
-},
-"Stenhousemuir|Dunfermline|2026-10-27": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna informazione su assenti"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "star infortunata, possibile assenza"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "nessuna indicazione di chiusura"
-},
-"n_titoli": 13
-}
-},
-"Tamworth|Scunthorpe|2026-10-27": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": ""
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": ""
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": ""
-},
-"n_titoli": 6
-}
-},
-"Vicenza|Modena|2026-10-27": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "medio",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Nessuna assenza segnalata"
-},
-"ospite": {
-"assenti": [
-{
-"nome": "Tonoli",
-"ruolo": "portiere",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-4,
-33
-],
-"fonte": "Modena FC - Gazzetta di Modena - C'è Zampano al posto di Tonoli. In attacco Caso, Olzer e Ambrosino - Parlandodisport.it"
-}
-],
-"turnover": "medio",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Assenza confermata del portiere Tonoli"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "Stadio sold out ma aperto al pubblico"
-},
-"n_titoli": 50
-}
-},
-"Virtus Entella|Avellino|2026-10-27": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "alto",
-"nuovo_allenatore": false,
-"clima": "positivo",
-"note": "Entella cerca riscatto, turnover alto"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Avellino in cerca di risultato"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "Partita regolare"
-},
-"n_titoli": 50
-}
-},
-"Wealdstone|Solihull|2026-10-27": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Nessuna informazione su assenze"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Nessuna informazione su assenze"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "Nessuna informazione su porte chiuse"
-},
-"n_titoli": 3
-}
-},
-"Woking|Boreham Wood|2026-10-27": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": ""
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": ""
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": ""
-},
-"n_titoli": 4
-}
-},
-"Worthing|Southend|2026-10-27": {
-"data": "2026-10-27",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna novità"
-},
-"ospite": {
-"assenti": [
-{
-"nome": "Cannon",
-"ruolo": "attaccante",
-"importanza": "titolare",
-"motivo": "squalifica",
-"certezza": "certo",
-"titoli": [
-5
-],
-"fonte": "Cannon suspended for Southend trip - FansNetwork.co.uk"
-}
-],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "assenza per sospensione"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "partita regolare"
-},
-"n_titoli": 6
 }
 },
 "Aberdeen|Falkirk|2026-10-28": {
@@ -74242,6 +71962,56 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
+"note": "nessuna informazione rilevante"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione rilevante"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione rilevante"
+},
+"n_titoli": 10
+}
+},
+"Exeter|Cheltenham|2026-11-14": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 6
+}
+},
+"Valladolid|Castellon|2026-11-14": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
 "note": "nessuna informazione su assenti"
 },
 "ospite": {
@@ -74249,14 +72019,860 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Appin assente per convocazione"
+"note": "nessuna informazione su assenti"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione su porte chiuse"
+},
+"n_titoli": 11
+}
+},
+"AFC Wimbledon|Blackpool|2026-11-14": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 2
+}
+},
+"Ayr|Raith Rvs|2026-11-14": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "assenza importante per la difesa"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna novità"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "partita senza restrizioni"
+},
+"n_titoli": 2
+}
+},
+"Bristol Rvs|Chesterfield|2026-11-14": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 7
+}
+},
+"Carlisle|Boston Utd|2026-11-14": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna info rilevante"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna info rilevante"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione su porte chiuse"
+},
+"n_titoli": 8
+}
+},
+"Colchester|Gillingham|2026-11-14": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Leon Chiwome",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+3
+],
+"fonte": "Danny Cowley rues cruel timing of Leon Chiwome setback for Colchester United - Colchester Gazette"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "assenza per infortunio"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 3
+}
+},
+"Crewe|Newport County|2026-11-14": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione sugli assenti"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione sugli assenti"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
 "note": "nessuna informazione aggiuntiva"
 },
+"n_titoli": 1
+}
+},
+"Eastleigh|Fylde|2026-11-14": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 2
+}
+},
+"Gateshead|Barrow|2026-11-14": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione rilevante"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione rilevante"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione su porte chiuse"
+},
+"n_titoli": 1
+}
+},
+"Harrogate|Altrincham|2026-11-14": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione su assenze"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione su assenze"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessun dato su chiusura stadio"
+},
+"n_titoli": 2
+}
+},
+"Hartlepool|Wealdstone|2026-11-14": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione su porte chiuse"
+},
+"n_titoli": 2
+}
+},
+"Hornchurch|Tamworth|2026-11-14": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione rilevante"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione rilevante"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione rilevante"
+},
+"n_titoli": 3
+}
+},
+"Kidderminster|Halifax|2026-11-14": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 4
+}
+},
+"Livingston|Morton|2026-11-14": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione su assenti"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione su assenti"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessun dato su chiusura stadio"
+},
+"n_titoli": 4
+}
+},
+"Milton Keynes Dons|Burton|2026-11-14": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione sugli assenti"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione sugli assenti"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione su porte chiuse"
+},
+"n_titoli": 11
+}
+},
+"Partick|Inverness C|2026-11-14": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione rilevante"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione rilevante"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessuna informazione disponibile"
+},
+"n_titoli": 4
+}
+},
+"Port Vale|Accrington|2026-11-14": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Hume",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "squalifica",
+"certezza": "certo",
+"titoli": [
+2
+],
+"fonte": "Hume and Sadiki suspended for Port Vale clash - Sunderland AFC"
+},
+{
+"nome": "Sadiki",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "squalifica",
+"certezza": "certo",
+"titoli": [
+2
+],
+"fonte": "Hume and Sadiki suspended for Port Vale clash - Sunderland AFC"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Due squalificati e un attaccante incerto"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna novità"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita regolare"
+},
+"n_titoli": 5
+}
+},
+"Rochdale|York|2026-11-14": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione rilevante"
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Morgan Williams",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+13
+],
+"fonte": "'Not good news' - York City consider surgery on injured Morgan Williams - The York Press"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna altra novità"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione su chiusura"
+},
 "n_titoli": 13
+}
+},
+"Salford|Northampton|2026-11-14": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna novità rilevante"
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Jeacock",
+"ruolo": "portiere",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+5
+],
+"fonte": "Cobblers face goalkeeping headache after Jeacock injury - Northampton Chronicle and Echo"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "goalkeeping injury problem"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "partita regolare"
+},
+"n_titoli": 8
+}
+},
+"Sheffield Weds|Plymouth|2026-11-14": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Infortuni recenti, nessuna novità"
+},
+"ospite": {
+"assenti": [],
+"turnover": "medio",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Assenze per infortuni e riposo"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessuna restrizione di pubblico"
+},
+"n_titoli": 15
+}
+},
+"Shrewsbury|Oldham|2026-11-14": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione su assenti"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione su assenti"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessun dato su chiusura stadio"
+},
+"n_titoli": 3
+}
+},
+"Southend|Aldershot|2026-11-14": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 3
+}
+},
+"Stenhousemuir|Queens Park|2026-11-14": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna novità rilevante"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna novità rilevante"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "partita senza info su assenze"
+},
+"n_titoli": 18
+}
+},
+"Stockport|Reading|2026-11-14": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Portiere incerto per la partita"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessuna informazione aggiuntiva"
+},
+"n_titoli": 6
+}
+},
+"Sutton|Solihull|2026-11-14": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 3
+}
+},
+"Swindon|Grimsby|2026-11-14": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Joseph Hungbo",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+4
+],
+"fonte": "Anthony Munda returns for Swindon Town at MK Dons but Joseph Hungbo out after pulling up in training - CounterPress Media"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione aggiuntiva"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione aggiuntiva"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione aggiuntiva"
+},
+"n_titoli": 5
+}
+},
+"Wigan|Barnsley|2026-11-14": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 4
+}
+},
+"Yeovil|Boreham Wood|2026-11-14": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 6
+}
+},
+"Almeria|Andorra|2026-11-14": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 18
+}
+},
+"Fleetwood Town|Tranmere|2026-11-14": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 8
+}
+},
+"Mallorca|Cordoba|2026-11-14": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione rilevante"
+},
+"n_titoli": 27
+}
+},
+"Oviedo|Girona|2026-11-14": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione su assenti"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione su assenti"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessun dato su chiusura o condizioni"
+},
+"n_titoli": 14
 }
 }
 },
@@ -82397,6 +81013,248 @@
 },
 "Leganes|Burgos|2026-11-13": {
 "data": "2026-11-13",
+"casa": {},
+"ospite": {}
+},
+"Exeter|Cheltenham|2026-11-14": {
+"data": "2026-11-14",
+"casa": {},
+"ospite": {}
+},
+"Valladolid|Castellon|2026-11-14": {
+"data": "2026-11-14",
+"casa": {},
+"ospite": {}
+},
+"AFC Wimbledon|Blackpool|2026-11-14": {
+"data": "2026-11-14",
+"casa": {},
+"ospite": {}
+},
+"Ayr|Raith Rvs|2026-11-14": {
+"data": "2026-11-14",
+"casa": {},
+"ospite": {}
+},
+"Bristol Rvs|Chesterfield|2026-11-14": {
+"data": "2026-11-14",
+"casa": {},
+"ospite": {}
+},
+"Carlisle|Boston Utd|2026-11-14": {
+"data": "2026-11-14",
+"casa": {},
+"ospite": {}
+},
+"Colchester|Gillingham|2026-11-14": {
+"data": "2026-11-14",
+"casa": {
+"leon chiwome": {
+"nome": "Leon Chiwome",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+3
+],
+"fonte": "Danny Cowley rues cruel timing of Leon Chiwome setback for Colchester United - Colchester Gazette",
+"visto": "2026-11-11"
+}
+},
+"ospite": {}
+},
+"Crewe|Newport County|2026-11-14": {
+"data": "2026-11-14",
+"casa": {},
+"ospite": {}
+},
+"Eastleigh|Fylde|2026-11-14": {
+"data": "2026-11-14",
+"casa": {},
+"ospite": {}
+},
+"Gateshead|Barrow|2026-11-14": {
+"data": "2026-11-14",
+"casa": {},
+"ospite": {}
+},
+"Harrogate|Altrincham|2026-11-14": {
+"data": "2026-11-14",
+"casa": {},
+"ospite": {}
+},
+"Hartlepool|Wealdstone|2026-11-14": {
+"data": "2026-11-14",
+"casa": {},
+"ospite": {}
+},
+"Hornchurch|Tamworth|2026-11-14": {
+"data": "2026-11-14",
+"casa": {},
+"ospite": {}
+},
+"Kidderminster|Halifax|2026-11-14": {
+"data": "2026-11-14",
+"casa": {},
+"ospite": {}
+},
+"Livingston|Morton|2026-11-14": {
+"data": "2026-11-14",
+"casa": {},
+"ospite": {}
+},
+"Milton Keynes Dons|Burton|2026-11-14": {
+"data": "2026-11-14",
+"casa": {},
+"ospite": {}
+},
+"Partick|Inverness C|2026-11-14": {
+"data": "2026-11-14",
+"casa": {},
+"ospite": {}
+},
+"Port Vale|Accrington|2026-11-14": {
+"data": "2026-11-14",
+"casa": {
+"hume": {
+"nome": "Hume",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "squalifica",
+"certezza": "certo",
+"titoli": [
+2
+],
+"fonte": "Hume and Sadiki suspended for Port Vale clash - Sunderland AFC",
+"visto": "2026-11-11"
+},
+"sadiki": {
+"nome": "Sadiki",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "squalifica",
+"certezza": "certo",
+"titoli": [
+2
+],
+"fonte": "Hume and Sadiki suspended for Port Vale clash - Sunderland AFC",
+"visto": "2026-11-11"
+}
+},
+"ospite": {}
+},
+"Rochdale|York|2026-11-14": {
+"data": "2026-11-14",
+"casa": {},
+"ospite": {
+"morgan williams": {
+"nome": "Morgan Williams",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+13
+],
+"fonte": "'Not good news' - York City consider surgery on injured Morgan Williams - The York Press",
+"visto": "2026-11-11"
+}
+}
+},
+"Salford|Northampton|2026-11-14": {
+"data": "2026-11-14",
+"casa": {},
+"ospite": {
+"jeacock": {
+"nome": "Jeacock",
+"ruolo": "portiere",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+5
+],
+"fonte": "Cobblers face goalkeeping headache after Jeacock injury - Northampton Chronicle and Echo",
+"visto": "2026-11-11"
+}
+}
+},
+"Sheffield Weds|Plymouth|2026-11-14": {
+"data": "2026-11-14",
+"casa": {},
+"ospite": {}
+},
+"Shrewsbury|Oldham|2026-11-14": {
+"data": "2026-11-14",
+"casa": {},
+"ospite": {}
+},
+"Southend|Aldershot|2026-11-14": {
+"data": "2026-11-14",
+"casa": {},
+"ospite": {}
+},
+"Stenhousemuir|Queens Park|2026-11-14": {
+"data": "2026-11-14",
+"casa": {},
+"ospite": {}
+},
+"Stockport|Reading|2026-11-14": {
+"data": "2026-11-14",
+"casa": {},
+"ospite": {}
+},
+"Sutton|Solihull|2026-11-14": {
+"data": "2026-11-14",
+"casa": {},
+"ospite": {}
+},
+"Swindon|Grimsby|2026-11-14": {
+"data": "2026-11-14",
+"casa": {
+"joseph hungbo": {
+"nome": "Joseph Hungbo",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+4
+],
+"fonte": "Anthony Munda returns for Swindon Town at MK Dons but Joseph Hungbo out after pulling up in training - CounterPress Media",
+"visto": "2026-11-11"
+}
+},
+"ospite": {}
+},
+"Wigan|Barnsley|2026-11-14": {
+"data": "2026-11-14",
+"casa": {},
+"ospite": {}
+},
+"Yeovil|Boreham Wood|2026-11-14": {
+"data": "2026-11-14",
+"casa": {},
+"ospite": {}
+},
+"Almeria|Andorra|2026-11-14": {
+"data": "2026-11-14",
+"casa": {},
+"ospite": {}
+},
+"Fleetwood Town|Tranmere|2026-11-14": {
+"data": "2026-11-14",
+"casa": {},
+"ospite": {}
+},
+"Mallorca|Cordoba|2026-11-14": {
+"data": "2026-11-14",
+"casa": {},
+"ospite": {}
+},
+"Oviedo|Girona|2026-11-14": {
+"data": "2026-11-14",
 "casa": {},
 "ospite": {}
 }
