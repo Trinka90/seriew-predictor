@@ -57282,6 +57282,662 @@
 "n_titoli": 12
 }
 },
+"9a94db4310643f832305b5aea4e9e056b426bd2b": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna assenza segnalata"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna assenza segnalata"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione su porte chiuse"
+},
+"n_titoli": 8
+}
+},
+"22da089650e9c9ccb0cf4fd6487354b6ffdb67cc": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione su porte chiuse"
+},
+"n_titoli": 13
+}
+},
+"c9c3459d2f9eb51f50009053dad0aa51224b60ea": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione rilevante"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione rilevante"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione rilevante"
+},
+"n_titoli": 6
+}
+},
+"dfa7af59f746cbb9cfb1bc251a5fefc4335f9b4e": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 10
+}
+},
+"fe1c4865e8810621f472a3f6ce08be9c2d3eeac9": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione sugli assenti"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione sugli assenti"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione su porte chiuse"
+},
+"n_titoli": 5
+}
+},
+"7b245d7779fa9fb09554d3de3dc6d656177ce7b1": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 3
+}
+},
+"ddb7712a5a84661ac5a027a649343d586ee9f4ed": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 2
+}
+},
+"72bf7d1e09e0f1ae06d3b57ae41ea663b85a2f37": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 3
+}
+},
+"6493a9ccfd39f4796a3686f5676fb22072b8b03c": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna novità rilevante"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna novità rilevante"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "partita regolare"
+},
+"n_titoli": 10
+}
+},
+"10246a38b1f6ad8b49a1307ec0e8baeae920a1b8": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Hume",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "squalifica",
+"certezza": "certo",
+"titoli": [
+2
+],
+"fonte": "Hume and Sadiki suspended for Port Vale clash - Sunderland AFC"
+},
+{
+"nome": "Sadiki",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "squalifica",
+"certezza": "certo",
+"titoli": [
+2
+],
+"fonte": "Hume and Sadiki suspended for Port Vale clash - Sunderland AFC"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Problemi in attacco e due squalificati"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna novità rilevante"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita regolare senza restrizioni"
+},
+"n_titoli": 6
+}
+},
+"8280d6d5b9faa84dc807855196873fe13dc49670": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna novità rilevante"
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Morgan Williams",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "probabile",
+"titoli": [
+12
+],
+"fonte": "'Not good news' - York City consider surgery on injured Morgan Williams - The York Press"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "assenza per possibile intervento chirurgico"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "partita regolare senza restrizioni"
+},
+"n_titoli": 12
+}
+},
+"0a5a388591393aa136bc3b3ef8ddb4faf7e09bfc": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione su porte chiuse"
+},
+"n_titoli": 1
+}
+},
+"d0c97959b02158bf3a215269c68388bca652277a": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "molte infortuni recenti"
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Aribim Pepple",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "in dubbio",
+"titoli": [
+12
+],
+"fonte": "‘We are concerned’: Aribim Pepple among triple Plymouth Argyle injury worries ahead of Sheffield Wednesday tie - The72"
+},
+{
+"nome": "Aaron Drinan",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "altro",
+"certezza": "certo",
+"titoli": [
+14
+],
+"fonte": "Aaron Drinan and Jack Thomson to sit out Plymouth trip as Ian Holloway balances injury absences and resting key players • The Moonraker • Swindon Town independent news - CounterPress Media"
+},
+{
+"nome": "Jack Thomson",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "altro",
+"certezza": "certo",
+"titoli": [
+14
+],
+"fonte": "Aaron Drinan and Jack Thomson to sit out Plymouth trip as Ian Holloway balances injury absences and resting key players • The Moonraker • Swindon Town independent news - CounterPress Media"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "tre assenti per infortuni"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "partita di League One"
+},
+"n_titoli": 16
+}
+},
+"c83b0c002b88a4ddd5dc05562f0b67848ea47775": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione sugli assenti"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione sugli assenti"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessuna informazione su porte chiuse"
+},
+"n_titoli": 5
+}
+},
+"15efb880ba55d0061e2d7debf85220c935f8e828": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 7
+}
+},
+"c289e0a354307a6eee44c34dae17560e0a3d3eca": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna info aggiuntiva"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna info aggiuntiva"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione su porte chiuse"
+},
+"n_titoli": 10
+}
+},
+"fd53924ab0d60b6e463d383ac28d1ddea6b869dc": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Joseph Hungbo",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+4
+],
+"fonte": "Anthony Munda returns for Swindon Town at MK Dons but Joseph Hungbo out after pulling up in training - CounterPress Media"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "positivo",
+"note": "Buone notizie, ma un attaccante fuori per infortunio"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione su assenze"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita regolare senza restrizioni"
+},
+"n_titoli": 5
+}
+},
+"ed00e9138806929b0ab308ee9ac0aafb3097185c": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 3
+}
+},
+"dc7653b6c39b3335e72f26f1146256c47f46024d": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione rilevante"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione rilevante"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione rilevante"
+},
+"n_titoli": 7
+}
+},
+"0163feb71bc252689c83ddc5aeb96e9dd3c7efed": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 14
+}
+},
+"f4b697e630e67427c0cba1592b90ac66661b236f": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 9
+}
+},
+"afb610368b94d13dd67b4fe3ebf1ddc1b2058708": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione rilevante"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione rilevante"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione rilevante"
+},
+"n_titoli": 23
+}
+},
+"198d755be89d046e83fe914a2a4c2653688f107b": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenze"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione disponibile"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione su porte chiuse"
+},
+"n_titoli": 12
+}
+},
 "_ultima": {
 "Genoa|Juventus|2026-10-28": {
 "data": "2026-10-28",
@@ -73165,21 +73821,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione su assenti"
+"note": "nessuna assenza segnalata"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione su assenti"
+"note": "nessuna assenza segnalata"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
 "note": "nessuna informazione su porte chiuse"
 },
-"n_titoli": 7
+"n_titoli": 8
 }
 },
 "Valladolid|Castellon|2026-11-14": {
@@ -73265,19 +73921,19 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione su assenti"
+"note": "nessuna informazione rilevante"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione su assenti"
+"note": "nessuna informazione rilevante"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "nessuna informazione su porte chiuse"
+"note": "nessuna informazione rilevante"
 },
 "n_titoli": 6
 }
@@ -73290,19 +73946,19 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione su assenti"
+"note": ""
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione su assenti"
+"note": ""
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "nessuna indicazione di chiusura"
+"note": ""
 },
 "n_titoli": 10
 }
@@ -73377,19 +74033,19 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione rilevante"
+"note": "nessuna informazione sugli assenti"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione rilevante"
+"note": "nessuna informazione sugli assenti"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "nessuna informazione rilevante"
+"note": "nessuna informazione su porte chiuse"
 },
 "n_titoli": 5
 }
@@ -73427,21 +74083,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna informazione sugli assenti"
+"note": ""
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna informazione sugli assenti"
+"note": ""
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Nessuna informazione su porte chiuse"
+"note": ""
 },
-"n_titoli": 2
+"n_titoli": 3
 }
 },
 "Hartlepool|Wealdstone|2026-11-14": {
@@ -73477,21 +74133,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione rilevante"
+"note": ""
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione rilevante"
+"note": ""
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "nessuna informazione rilevante"
+"note": ""
 },
-"n_titoli": 3
+"n_titoli": 2
 }
 },
 "Kidderminster|Halifax|2026-11-14": {
@@ -73527,21 +74183,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna informazione rilevante"
+"note": ""
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna informazione rilevante"
+"note": ""
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Nessuna informazione sui fattori di gioco"
+"note": ""
 },
-"n_titoli": 4
+"n_titoli": 3
 }
 },
 "Milton Keynes Dons|Burton|2026-11-14": {
@@ -73552,21 +74208,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna assenza segnalata"
+"note": "nessuna novità rilevante"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna assenza segnalata"
+"note": "nessuna novità rilevante"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
 "note": "partita regolare"
 },
-"n_titoli": 5
+"n_titoli": 10
 }
 },
 "Partick|Inverness C|2026-11-14": {
@@ -73600,7 +74256,7 @@
 "casa": {
 "assenti": [
 {
-"nome": "James Hume",
+"nome": "Hume",
 "ruolo": "difensore",
 "importanza": "titolare",
 "motivo": "squalifica",
@@ -73622,7 +74278,7 @@
 "fonte": "Hume and Sadiki suspended for Port Vale clash - Sunderland AFC"
 },
 {
-"nome": "Hume",
+"nome": "James Hume",
 "ruolo": "difensore",
 "importanza": "titolare",
 "motivo": "squalifica",
@@ -73638,14 +74294,14 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "Due squalificati e un infortunio incognito"
+"note": "Problemi in attacco e due squalificati"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna novità"
+"note": "Nessuna novità rilevante"
 },
 "partita": {
 "porte_chiuse": false,
@@ -73672,24 +74328,24 @@
 "ruolo": "difensore",
 "importanza": "titolare",
 "motivo": "infortunio",
-"certezza": "certo",
+"certezza": "probabile",
 "titoli": [
-13
+12
 ],
 "fonte": "'Not good news' - York City consider surgery on injured Morgan Williams - The York Press"
 }
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "negativo",
-"note": "infortunio importante"
+"clima": "neutro",
+"note": "assenza per possibile intervento chirurgico"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "partita regolare"
+"note": "partita regolare senza restrizioni"
 },
-"n_titoli": 13
+"n_titoli": 12
 }
 },
 "Salford|Northampton|2026-11-14": {
@@ -73739,7 +74395,7 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "Infortuni diffusi, squadra in fase di ricostruzione"
+"note": "molte infortuni recenti"
 },
 "ospite": {
 "assenti": [
@@ -73748,9 +74404,9 @@
 "ruolo": "attaccante",
 "importanza": "titolare",
 "motivo": "infortunio",
-"certezza": "certo",
+"certezza": "in dubbio",
 "titoli": [
-9
+12
 ],
 "fonte": "‘We are concerned’: Aribim Pepple among triple Plymouth Argyle injury worries ahead of Sheffield Wednesday tie - The72"
 },
@@ -73761,7 +74417,7 @@
 "motivo": "altro",
 "certezza": "certo",
 "titoli": [
-11
+14
 ],
 "fonte": "Aaron Drinan and Jack Thomson to sit out Plymouth trip as Ian Holloway balances injury absences and resting key players • The Moonraker • Swindon Town independent news - CounterPress Media"
 },
@@ -73772,22 +74428,22 @@
 "motivo": "altro",
 "certezza": "certo",
 "titoli": [
-11
+14
 ],
 "fonte": "Aaron Drinan and Jack Thomson to sit out Plymouth trip as Ian Holloway balances injury absences and resting key players • The Moonraker • Swindon Town independent news - CounterPress Media"
 }
 ],
-"turnover": "medio",
+"turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "Assenze per infortuni e riposo"
+"note": "tre assenti per infortuni"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Entrambe le squadre con assenze importanti"
+"note": "partita di League One"
 },
-"n_titoli": 14
+"n_titoli": 16
 }
 },
 "Shrewsbury|Oldham|2026-11-14": {
@@ -73798,21 +74454,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione rilevante"
+"note": "Nessuna informazione sugli assenti"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione rilevante"
+"note": "Nessuna informazione sugli assenti"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "nessuna informazione rilevante"
+"note": "Nessuna informazione su porte chiuse"
 },
-"n_titoli": 4
+"n_titoli": 5
 }
 },
 "Southend|Aldershot|2026-11-14": {
@@ -73848,21 +74504,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna informazione sugli assenti"
+"note": ""
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna informazione sugli assenti"
+"note": ""
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Nessuna indicazione di chiusura o condizioni particolari"
+"note": ""
 },
-"n_titoli": 11
+"n_titoli": 7
 }
 },
 "Stockport|Reading|2026-11-14": {
@@ -73873,21 +74529,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna informazione su assenti"
+"note": "nessuna info aggiuntiva"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna informazione su assenti"
+"note": "nessuna info aggiuntiva"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Nessun dato su porte chiuse"
+"note": "nessuna informazione su porte chiuse"
 },
-"n_titoli": 7
+"n_titoli": 10
 }
 },
 "Sutton|Solihull|2026-11-14": {
@@ -73927,29 +74583,29 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-7
+4
 ],
 "fonte": "Anthony Munda returns for Swindon Town at MK Dons but Joseph Hungbo out after pulling up in training - CounterPress Media"
 }
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Numerosi infortuni limitano le opzioni"
+"clima": "positivo",
+"note": "Buone notizie, ma un attaccante fuori per infortunio"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna novità rilevante"
+"note": "Nessuna informazione su assenze"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Partita senza restrizioni"
+"note": "Partita regolare senza restrizioni"
 },
-"n_titoli": 8
+"n_titoli": 5
 }
 },
 "Wigan|Barnsley|2026-11-14": {
@@ -73985,21 +74641,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": ""
+"note": "nessuna informazione rilevante"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": ""
+"note": "nessuna informazione rilevante"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": ""
+"note": "nessuna informazione rilevante"
 },
-"n_titoli": 6
+"n_titoli": 7
 }
 },
 "Almeria|Andorra|2026-11-14": {
@@ -74009,22 +74665,22 @@
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Nessuna informazione rilevante"
+"clima": "negativo",
+"note": ""
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Controversie su Owono"
+"clima": "neutro",
+"note": ""
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Nessuna indicazione di chiusura"
+"note": ""
 },
-"n_titoli": 17
+"n_titoli": 14
 }
 },
 "Fleetwood Town|Tranmere|2026-11-14": {
@@ -74060,19 +74716,19 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna notizia su assenze o rotazioni"
+"note": "nessuna informazione rilevante"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Messaggio di squalifica per non convocazione"
+"note": "nessuna informazione rilevante"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Nessuna indicazione di chiusura stadio"
+"note": "nessuna informazione rilevante"
 },
 "n_titoli": 23
 }
@@ -74100,6 +74756,31 @@
 "note": "nessuna informazione su porte chiuse"
 },
 "n_titoli": 12
+}
+},
+"Scunthorpe|Worthing|2026-11-14": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione su porte chiuse"
+},
+"n_titoli": 1
 }
 }
 },
@@ -82344,8 +83025,8 @@
 "Port Vale|Accrington|2026-11-14": {
 "data": "2026-11-14",
 "casa": {
-"james hume": {
-"nome": "James Hume",
+"hume": {
+"nome": "Hume",
 "ruolo": "difensore",
 "importanza": "titolare",
 "motivo": "squalifica",
@@ -82368,8 +83049,8 @@
 "fonte": "Hume and Sadiki suspended for Port Vale clash - Sunderland AFC",
 "visto": "2026-11-11"
 },
-"hume": {
-"nome": "Hume",
+"james hume": {
+"nome": "James Hume",
 "ruolo": "difensore",
 "importanza": "titolare",
 "motivo": "squalifica",
@@ -82392,9 +83073,9 @@
 "ruolo": "difensore",
 "importanza": "titolare",
 "motivo": "infortunio",
-"certezza": "certo",
+"certezza": "probabile",
 "titoli": [
-13
+12
 ],
 "fonte": "'Not good news' - York City consider surgery on injured Morgan Williams - The York Press",
 "visto": "2026-11-11"
@@ -82428,9 +83109,9 @@
 "ruolo": "attaccante",
 "importanza": "titolare",
 "motivo": "infortunio",
-"certezza": "certo",
+"certezza": "in dubbio",
 "titoli": [
-9
+12
 ],
 "fonte": "‘We are concerned’: Aribim Pepple among triple Plymouth Argyle injury worries ahead of Sheffield Wednesday tie - The72",
 "visto": "2026-11-11"
@@ -82442,7 +83123,7 @@
 "motivo": "altro",
 "certezza": "certo",
 "titoli": [
-11
+14
 ],
 "fonte": "Aaron Drinan and Jack Thomson to sit out Plymouth trip as Ian Holloway balances injury absences and resting key players • The Moonraker • Swindon Town independent news - CounterPress Media",
 "visto": "2026-11-11"
@@ -82454,7 +83135,7 @@
 "motivo": "altro",
 "certezza": "certo",
 "titoli": [
-11
+14
 ],
 "fonte": "Aaron Drinan and Jack Thomson to sit out Plymouth trip as Ian Holloway balances injury absences and resting key players • The Moonraker • Swindon Town independent news - CounterPress Media",
 "visto": "2026-11-11"
@@ -82496,7 +83177,7 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-7
+4
 ],
 "fonte": "Anthony Munda returns for Swindon Town at MK Dons but Joseph Hungbo out after pulling up in training - CounterPress Media",
 "visto": "2026-11-11"
@@ -82530,6 +83211,11 @@
 "ospite": {}
 },
 "Oviedo|Girona|2026-11-14": {
+"data": "2026-11-14",
+"casa": {},
+"ospite": {}
+},
+"Scunthorpe|Worthing|2026-11-14": {
 "data": "2026-11-14",
 "casa": {},
 "ospite": {}
