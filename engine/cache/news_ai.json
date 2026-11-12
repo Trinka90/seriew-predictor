@@ -54170,6 +54170,351 @@
 "n_titoli": 3
 }
 },
+"63823e033f14fa5174aac796f6caa994e0fd7ac5": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 5
+}
+},
+"8f3f3cb423ef260769fbf0609adaf3f46d657dd6": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione su porte chiuse"
+},
+"n_titoli": 15
+}
+},
+"6b7d84cdd8a26b96d8c6d632b4c800a98c1e1219": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 1
+}
+},
+"e30d1578bdcba6cf6a6ac5ca51568c246da67eb4": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna assenza confermata"
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Michael Burton",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "probabile",
+"titoli": [
+9
+],
+"fonte": "Michael Burton Injury: Doesn't practice Wednesday - RotoWire"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "infortunio difensore"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione su porte chiuse"
+},
+"n_titoli": 10
+}
+},
+"e7c15462910f119fe8104090c40ac76e36895f4a": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione rilevante"
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Morgan Williams",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+12
+],
+"fonte": "'Not good news' - York City consider surgery on injured Morgan Williams - The York Press"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna altra informazione"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione su porte chiuse"
+},
+"n_titoli": 12
+}
+},
+"a0681937c5ea97639578337533ed8d3285f333bd": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna novità rilevante"
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Michael Baidoo",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+14
+],
+"fonte": "Michael Baidoo: Plymouth Argyle forward suffers injury setback - BBC"
+},
+{
+"nome": "Aaron Drinan",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "altro",
+"certezza": "certo",
+"titoli": [
+17
+],
+"fonte": "Aaron Drinan and Jack Thomson to sit out Plymouth trip as Ian Holloway balances injury absences and resting key players • The Moonraker • Swindon Town independent news - CounterPress Media"
+},
+{
+"nome": "Jack Thomson",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "altro",
+"certezza": "certo",
+"titoli": [
+17
+],
+"fonte": "Aaron Drinan and Jack Thomson to sit out Plymouth trip as Ian Holloway balances injury absences and resting key players • The Moonraker • Swindon Town independent news - CounterPress Media"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "numerosi assenti in attacco"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "sfida difficile per Plymouth"
+},
+"n_titoli": 17
+}
+},
+"95ec528df1d4e18fe4e0b7e92d299497e6da6b33": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione rilevante"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "assenze difensiva non specificate"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione su chiusura"
+},
+"n_titoli": 9
+}
+},
+"a95c4173699d4d7898a00f9e742f72837409d66e": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Joseph Hungbo",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+4
+],
+"fonte": "Anthony Munda returns for Swindon Town at MK Dons but Joseph Hungbo out after pulling up in training - CounterPress Media"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Numerosi infortuni recenti"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna novità"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita regolare"
+},
+"n_titoli": 5
+}
+},
+"0a4174bdb24c9ad791b132ceefb4c29b5689823a": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 7
+}
+},
+"29a9920ee27d5052df3fada1e2428bba3bcd5b8f": {
+"data": "2026-11-14",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenze"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenze"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione su porte chiuse"
+},
+"n_titoli": 18
+}
+},
+"0ad2386ecfb403845bdc46568b640366d532edb6": {
+"data": "2026-11-15",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenze"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenze"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione su porte chiuse"
+},
+"n_titoli": 13
+}
+},
 "_ultima": {
 "Fiorentina|Atalanta|2026-10-29": {
 "data": "2026-10-29",
@@ -69407,7 +69752,7 @@
 "campo_neutro": false,
 "note": ""
 },
-"n_titoli": 4
+"n_titoli": 5
 }
 },
 "Ayr|Raith Rvs|2026-11-14": {
@@ -69468,21 +69813,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna informazione su assenti"
+"note": "nessuna informazione su assenti"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna informazione su assenti"
+"note": "nessuna informazione su assenti"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Nessuna indicazione di chiusura stadio"
+"note": "nessuna informazione su porte chiuse"
 },
-"n_titoli": 14
+"n_titoli": 15
 }
 },
 "Colchester|Gillingham|2026-11-14": {
@@ -69607,7 +69952,7 @@
 "campo_neutro": false,
 "note": ""
 },
-"n_titoli": 3
+"n_titoli": 1
 }
 },
 "Hartlepool|Wealdstone|2026-11-14": {
@@ -69717,8 +70062,8 @@
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "positivo",
-"note": "Buone notizie, ma dubbio su attaccante"
+"clima": "neutro",
+"note": "nessuna assenza confermata"
 },
 "ospite": {
 "assenti": [
@@ -69727,9 +70072,9 @@
 "ruolo": "difensore",
 "importanza": "titolare",
 "motivo": "infortunio",
-"certezza": "certo",
+"certezza": "probabile",
 "titoli": [
-7
+9
 ],
 "fonte": "Michael Burton Injury: Doesn't practice Wednesday - RotoWire"
 }
@@ -69737,14 +70082,14 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "Assenza difensiva per infortunio"
+"note": "infortunio difensore"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Nessuna restrizione di pubblico"
+"note": "nessuna informazione su porte chiuse"
 },
-"n_titoli": 8
+"n_titoli": 10
 }
 },
 "Partick|Inverness C|2026-11-14": {
@@ -69841,7 +70186,7 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione su assenti"
+"note": "nessuna informazione rilevante"
 },
 "ospite": {
 "assenti": [
@@ -69850,7 +70195,7 @@
 "ruolo": "difensore",
 "importanza": "titolare",
 "motivo": "infortunio",
-"certezza": "in dubbio",
+"certezza": "certo",
 "titoli": [
 12
 ],
@@ -69860,12 +70205,12 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "possibile assenza per infortunio"
+"note": "nessuna altra informazione"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "nessuna indicazione di porte chiuse"
+"note": "nessuna informazione su porte chiuse"
 },
 "n_titoli": 12
 }
@@ -69916,21 +70261,21 @@
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "negativo",
-"note": "molte infortuni ma nessun nome specifico"
+"clima": "neutro",
+"note": "nessuna novità rilevante"
 },
 "ospite": {
 "assenti": [
 {
-"nome": "Aribim Pepple",
+"nome": "Michael Baidoo",
 "ruolo": "attaccante",
 "importanza": "titolare",
 "motivo": "infortunio",
-"certezza": "probabile",
+"certezza": "certo",
 "titoli": [
 14
 ],
-"fonte": "‘We are concerned’: Aribim Pepple among triple Plymouth Argyle injury worries ahead of Sheffield Wednesday tie - The72"
+"fonte": "Michael Baidoo: Plymouth Argyle forward suffers injury setback - BBC"
 },
 {
 "nome": "Aaron Drinan",
@@ -69939,7 +70284,7 @@
 "motivo": "altro",
 "certezza": "certo",
 "titoli": [
-16
+17
 ],
 "fonte": "Aaron Drinan and Jack Thomson to sit out Plymouth trip as Ian Holloway balances injury absences and resting key players • The Moonraker • Swindon Town independent news - CounterPress Media"
 },
@@ -69950,22 +70295,35 @@
 "motivo": "altro",
 "certezza": "certo",
 "titoli": [
-16
+17
 ],
 "fonte": "Aaron Drinan and Jack Thomson to sit out Plymouth trip as Ian Holloway balances injury absences and resting key players • The Moonraker • Swindon Town independent news - CounterPress Media"
+},
+{
+"nome": "Aribim Pepple",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "probabile",
+"titoli": [
+14
+],
+"fonte": "‘We are concerned’: Aribim Pepple among triple Plymouth Argyle injury worries ahead of Sheffield Wednesday tie - The72",
+"visto": "2026-11-12",
+"memoria": true
 }
 ],
-"turnover": "medio",
+"turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "tre assenti per infortuni e riposo"
+"note": "numerosi assenti in attacco"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "partita importante in League One"
+"note": "sfida difficile per Plymouth"
 },
-"n_titoli": 16
+"n_titoli": 17
 }
 },
 "Shrewsbury|Oldham|2026-11-14": {
@@ -70051,21 +70409,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna novità rilevante"
+"note": "nessuna informazione rilevante"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Difesa indebolita da assenze"
+"clima": "neutro",
+"note": "assenze difensiva non specificate"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Partita regolare senza restrizioni"
+"note": "nessuna informazione su chiusura"
 },
-"n_titoli": 8
+"n_titoli": 9
 }
 },
 "Sutton|Solihull|2026-11-14": {
@@ -70105,7 +70463,7 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-3
+4
 ],
 "fonte": "Anthony Munda returns for Swindon Town at MK Dons but Joseph Hungbo out after pulling up in training - CounterPress Media"
 }
@@ -70113,21 +70471,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "Infortuni recenti influenzano la squadra"
+"note": "Numerosi infortuni recenti"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna novità rilevante"
+"note": "Nessuna novità"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Partita regolare senza restrizioni"
+"note": "Partita regolare"
 },
-"n_titoli": 4
+"n_titoli": 5
 }
 },
 "Wigan|Barnsley|2026-11-14": {
@@ -70177,7 +70535,7 @@
 "campo_neutro": false,
 "note": ""
 },
-"n_titoli": 8
+"n_titoli": 7
 }
 },
 "Almeria|Andorra|2026-11-14": {
@@ -70238,21 +70596,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna informazione rilevante"
+"note": "nessuna informazione su assenze"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna informazione rilevante"
+"note": "nessuna informazione su assenze"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Nessuna informazione su assenze"
+"note": "nessuna informazione su porte chiuse"
 },
-"n_titoli": 16
+"n_titoli": 18
 }
 },
 "Oviedo|Girona|2026-11-14": {
@@ -70313,21 +70671,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": ""
+"note": "nessuna informazione su assenze"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": ""
+"note": "nessuna informazione su assenze"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": ""
+"note": "nessuna informazione su porte chiuse"
 },
-"n_titoli": 14
+"n_titoli": 13
 }
 },
 "Granada|Las Palmas|2026-11-15": {
@@ -78249,9 +78607,9 @@
 "ruolo": "difensore",
 "importanza": "titolare",
 "motivo": "infortunio",
-"certezza": "certo",
+"certezza": "probabile",
 "titoli": [
-7
+9
 ],
 "fonte": "Michael Burton Injury: Doesn't practice Wednesday - RotoWire",
 "visto": "2026-11-12"
@@ -78314,7 +78672,7 @@
 "ruolo": "difensore",
 "importanza": "titolare",
 "motivo": "infortunio",
-"certezza": "in dubbio",
+"certezza": "certo",
 "titoli": [
 12
 ],
@@ -78345,16 +78703,16 @@
 "data": "2026-11-14",
 "casa": {},
 "ospite": {
-"aribim pepple": {
-"nome": "Aribim Pepple",
+"michael baidoo": {
+"nome": "Michael Baidoo",
 "ruolo": "attaccante",
 "importanza": "titolare",
 "motivo": "infortunio",
-"certezza": "probabile",
+"certezza": "certo",
 "titoli": [
 14
 ],
-"fonte": "‘We are concerned’: Aribim Pepple among triple Plymouth Argyle injury worries ahead of Sheffield Wednesday tie - The72",
+"fonte": "Michael Baidoo: Plymouth Argyle forward suffers injury setback - BBC",
 "visto": "2026-11-12"
 },
 "aaron drinan": {
@@ -78364,7 +78722,7 @@
 "motivo": "altro",
 "certezza": "certo",
 "titoli": [
-16
+17
 ],
 "fonte": "Aaron Drinan and Jack Thomson to sit out Plymouth trip as Ian Holloway balances injury absences and resting key players • The Moonraker • Swindon Town independent news - CounterPress Media",
 "visto": "2026-11-12"
@@ -78376,9 +78734,21 @@
 "motivo": "altro",
 "certezza": "certo",
 "titoli": [
-16
+17
 ],
 "fonte": "Aaron Drinan and Jack Thomson to sit out Plymouth trip as Ian Holloway balances injury absences and resting key players • The Moonraker • Swindon Town independent news - CounterPress Media",
+"visto": "2026-11-12"
+},
+"aribim pepple": {
+"nome": "Aribim Pepple",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "probabile",
+"titoli": [
+14
+],
+"fonte": "‘We are concerned’: Aribim Pepple among triple Plymouth Argyle injury worries ahead of Sheffield Wednesday tie - The72",
 "visto": "2026-11-12"
 }
 }
@@ -78418,7 +78788,7 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-3
+4
 ],
 "fonte": "Anthony Munda returns for Swindon Town at MK Dons but Joseph Hungbo out after pulling up in training - CounterPress Media",
 "visto": "2026-11-12"
