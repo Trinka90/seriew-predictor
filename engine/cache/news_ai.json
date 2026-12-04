@@ -11825,6 +11825,1386 @@
 "n_titoli": 24
 }
 },
+"cd739b92e68e1ed4208013d1b037e574d693efb8": {
+"data": "2026-12-04",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione su porte chiuse"
+},
+"n_titoli": 34
+}
+},
+"0525005b64fc12974f55ed28523b2288809ca2ac": {
+"data": "2026-12-04",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 14
+}
+},
+"a62cc0629bc7f43b3d455c1d8a409f17b0d98320": {
+"data": "2026-12-04",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 6
+}
+},
+"02beefd77c5d5dbc62943e2b5063db5b89ce784c": {
+"data": "2026-12-04",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione su porte chiuse"
+},
+"n_titoli": 6
+}
+},
+"f218df03a9cafbc80d4d3740dad81ce870bcc849": {
+"data": "2026-12-04",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione rilevante"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione rilevante"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessuna informazione sui titoli"
+},
+"n_titoli": 5
+}
+},
+"8d72adfca440e598f966684c71e5f83a9bd133f5": {
+"data": "2026-12-04",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Pandore",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "squalifica",
+"certezza": "certo",
+"titoli": [
+2
+],
+"fonte": "Ligue 2 : compos probables pour Clermont – Metz, vendredi à 20h, avec Pape Fall et Savanier en vedettes, Pandore suspendu et un Clermont en quête d'un deuxième succès - Sport.fr"
+},
+{
+"nome": "Arendse",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "squalifica",
+"certezza": "certo",
+"titoli": [
+3
+],
+"fonte": "Arendse suspendu trois semaines après avoir blessé Bielle-Biarrey - Dosya Haber"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Due sospensioni per Clermont"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna novità"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita regolare senza restrizioni"
+},
+"n_titoli": 9
+}
+},
+"78932c061e65f813b67a164c0d3fd9314eb38085": {
+"data": "2026-12-04",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 4
+}
+},
+"bda68317f2a78fed99d51e27e1fc399d015f4386": {
+"data": "2026-12-04",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 5
+}
+},
+"166e49e23d696f6821ec28d2faba89a0e90ed4f8": {
+"data": "2026-12-04",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Joujou",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+1
+],
+"fonte": "Montpellier - FC Nantes : le groupe de Poirier est tombé, sans Joujou et Ganago, mais avec Robinet - Tribune Nantaise"
+},
+{
+"nome": "Ganago",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+1
+],
+"fonte": "Montpellier - FC Nantes : le groupe de Poirier est tombé, sans Joujou et Ganago, mais avec Robinet - Tribune Nantaise"
+}
+],
+"turnover": "medio",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Due assenti chiave per Montpellier"
+},
+"ospite": {
+"assenti": [],
+"turnover": "medio",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna assenza segnalata per Nantes"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita regolare senza restrizioni"
+},
+"n_titoli": 11
+}
+},
+"40a1bb780909320b0689ccd8fe66e9d106b180b1": {
+"data": "2026-12-04",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna novità"
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Csinger",
+"ruolo": "portiere",
+"importanza": "titolare",
+"motivo": "altro",
+"certezza": "certo",
+"titoli": [
+4
+],
+"fonte": "Opstelling FC Groningen bekend: Lukkien kiest vervanger Csinger - FCGFans"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "assenza confermata"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "partita regolare"
+},
+"n_titoli": 7
+}
+},
+"5f9c3f4ad0d5f3ac685bb5b4661a4a01f0979282": {
+"data": "2026-12-04",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione su assenti"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione su assenti"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessuna informazione su chiusura stadio"
+},
+"n_titoli": 15
+}
+},
+"5a67cc943068d314071e2628d4887be8b9db76b9": {
+"data": "2026-12-04",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 1
+}
+},
+"75810a63a0ecc58ff90fa13533b3ea46338fcbe8": {
+"data": "2026-12-04",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Angori",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+7
+],
+"fonte": "Infortunio per Angori e Loyola. Tramoni partirà titolare. La probabile formazione di Pisa-Sampdoria - SestaPorta.News Pisa"
+},
+{
+"nome": "Loyola",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+7
+],
+"fonte": "Infortunio per Angori e Loyola. Tramoni partirà titolare. La probabile formazione di Pisa-Sampdoria - SestaPorta.News Pisa"
+},
+{
+"nome": "Lauritsen",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+25
+],
+"fonte": "Le UFFICIALI di Pisa-Sampdoria: SORPRESA Insigne! Lauritsen e Zanon OUT, Canestrelli... - Pianeta Serie B"
+},
+{
+"nome": "Zanon",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+25
+],
+"fonte": "Le UFFICIALI di Pisa-Sampdoria: SORPRESA Insigne! Lauritsen e Zanon OUT, Canestrelli... - Pianeta Serie B"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Numerosi titolari indisponibili per infortuni"
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Conti",
+"ruolo": "portiere",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+26
+],
+"fonte": "Allenamento Sampdoria, D’Angelo ritrova quattro pedine: Abildgaard a pieno regime, Conti dà forfait - Sampdoria News 24"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Portiere indisponibile, resto in forma"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita di Serie B senza restrizioni"
+},
+"n_titoli": 50
+}
+},
+"b83052cdb3c27945b4e0c30f62025f12ccb63c95": {
+"data": "2026-12-04",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione su porte chiuse"
+},
+"n_titoli": 28
+}
+},
+"5fdea6ab366e5eceba53c2466f2cb3d9c8a69457": {
+"data": "2026-12-04",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Miranda",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+22
+],
+"fonte": "Infortunati Bologna | Svolta per Miranda! In tre out dall’allenamento: il report - FantaMaster"
+}
+],
+"turnover": "medio",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna novità rilevante oltre Miranda"
+},
+"ospite": {
+"assenti": [],
+"turnover": "medio",
+"nuovo_allenatore": false,
+"clima": "positivo",
+"note": "Malen confermato, squadra in forma"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita regolare, senza restrizioni"
+},
+"n_titoli": 50
+}
+},
+"1bbed1bae83347cdfe1d7447220bf7ab9cbcaaad": {
+"data": "2026-12-04",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Jango Baie",
+"ruolo": "centrocampista",
+"importanza": "riserva",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+1
+],
+"fonte": "Jango Baie and Jingko Blue sidelined for season - Dumbarton Reporter"
+},
+{
+"nome": "Jingko Blue",
+"ruolo": "centrocampista",
+"importanza": "riserva",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+1
+],
+"fonte": "Jango Baie and Jingko Blue sidelined for season - Dumbarton Reporter"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 8
+}
+},
+"b8fe28986f19585f9461f99bd5bfd64e170ed84e": {
+"data": "2026-12-04",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 10
+}
+},
+"cbd17064deaf760c12099456a3a7d6a8210988d9": {
+"data": "2026-12-04",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Jack Grimmer",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+1
+],
+"fonte": "'He'll be sorely missed' - Wycombe captain Jack Grimmer out with calf injury - Yahoo"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Capitano assente per infortunio al polpaccio"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Portiere fuori per frattura sospetta"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Entrambe le squadre con assenti importanti"
+},
+"n_titoli": 15
+}
+},
+"f8d566d38e6c858a8104e14f489fb54d24153c45": {
+"data": "2026-12-04",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione su porte chiuse"
+},
+"n_titoli": 17
+}
+},
+"340ced9dce3eb3a4abce981750c809862a27c053": {
+"data": "2026-12-04",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna assenza segnalata per Sheffield United"
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Jarrod Bowen",
+"ruolo": "attaccante",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+24,
+26,
+35
+],
+"fonte": "'A big blow' - how do West Ham replace Bowen? - BBC"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Bowen fuori per infortunio prolungato"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita regolare senza restrizioni"
+},
+"n_titoli": 48
+}
+},
+"f247eeee74512b58d31510ba53edee77ad3c4c17": {
+"data": "2026-12-05",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna indicazione di porte chiuse"
+},
+"n_titoli": 28
+}
+},
+"0c6ed3bc98500eec4cdb6dad4a23c4b779220bd0": {
+"data": "2026-12-05",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 9
+}
+},
+"8288d8a0f91eef48da0d54e14cf0723f33b49eec": {
+"data": "2026-12-05",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 8
+}
+},
+"fc50ff85c4c550e0a8ec8141b797d468659858b8": {
+"data": "2026-12-05",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 10
+}
+},
+"9386f4fe68fca5e4b8f9d14c5f96b4ee25ab4cb1": {
+"data": "2026-12-05",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "medio",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Molte assenze, rotazione prevista"
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Hayden Carter",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "probabile",
+"titoli": [
+14
+],
+"fonte": "Blackburn Rovers have been given one big injury boost, but concerns persist over Hayden Carter - The72"
+},
+{
+"nome": "Balazs Toth",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+19
+],
+"fonte": "Blackburn Rovers blow as Balazs Toth provides fresh injury update - Lancashire Telegraph"
+}
+],
+"turnover": "medio",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Assenze difensiva, ma nessuna squalifica"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita regolare senza restrizioni"
+},
+"n_titoli": 29
+}
+},
+"e914b5d52fae06d41bde8e3aa6f66042f8abcd01": {
+"data": "2026-12-05",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Cam Pring",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+1
+],
+"fonte": "Cam Pring calf injury worse than first thought, out three to four weeks - 懂球帝"
+},
+{
+"nome": "Noah Eissat",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "squalifica",
+"certezza": "certo",
+"titoli": [
+4
+],
+"fonte": "Bristol City vs Swansea injury news: Eissat suspended and Idah a doubt - Dave.Sport"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Pring out 3-4 settimane, Eissat squalificato"
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Adam Idah",
+"ruolo": "attaccante",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+14,
+15
+],
+"fonte": "Injured Swansea striker Idah facing two months out - BBC"
+},
+{
+"nome": "Jarrod Bowen",
+"ruolo": "attaccante",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "probabile",
+"titoli": [
+16
+],
+"fonte": "EFL Five Talking Points: Swansea City’s new boss, Jarrod Bowen injury blow and Cambridge United hitting form - The League Paper"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": true,
+"clima": "negativo",
+"note": "Idah out due mesi, nuovo allenatore Alexandersson"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Swansea privo di Idah e forse Bowen, Bristol senza Pring ed Eissat"
+},
+"n_titoli": 19
+}
+},
+"68bd14783f320e51d1dffe2ebed9f79e955b6f20": {
+"data": "2026-12-05",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Joao Pedro",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+6
+],
+"fonte": "Joao Pedro and Maxence Lacroix ruled out as Chelsea face four-man injury crisis for Liverpool clash - شبكة تواصل الإخبارية"
+},
+{
+"nome": "Maxence Lacroix",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+6
+],
+"fonte": "Joao Pedro and Maxence Lacroix ruled out as Chelsea face four-man injury crisis for Liverpool clash - شبكة تواصل الإخبارية"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Chelsea con due assenti chiave, Liverpool senza novità"
+},
+"n_titoli": 50
+}
+},
+"ea6cc0cf4c884eb32a4b6b0022a60ee9488ba14e": {
+"data": "2026-12-05",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna assenza segnalata"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna assenza segnalata"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "partita regolare"
+},
+"n_titoli": 29
+}
+},
+"8094dd6655efcdef7169c214571dd0f64789a691": {
+"data": "2026-12-05",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna assenza confermata"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "contratto terminato, fuori dalla formazione"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "partita regolare senza restrizioni"
+},
+"n_titoli": 18
+}
+},
+"ad40323d421c593c78a66daf43ef6364f085af4d": {
+"data": "2026-12-05",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "medio",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione su porte chiuse"
+},
+"n_titoli": 17
+}
+},
+"9ec12706bac5b375f462fad740aa42db0fc73c66": {
+"data": "2026-12-05",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 1
+}
+},
+"c1363f386f6bad2c7c7d5274777647431fe55207": {
+"data": "2026-12-05",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione rilevante"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione rilevante"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione su chiusura o campo neutro"
+},
+"n_titoli": 15
+}
+},
+"e819ffe723aeb51294989c290796047221142459": {
+"data": "2026-12-05",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione su assenti"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione su assenti"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessun dato su chiusura o campo neutro"
+},
+"n_titoli": 3
+}
+},
+"1fc1ee6230a67bc71821e83be00617923ea42e5f": {
+"data": "2026-12-05",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna assenza segnalata"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna assenza segnalata"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita senza indicazioni di assenze"
+},
+"n_titoli": 50
+}
+},
+"d0cdc37c0ca981def86355a2f80faa6e8c4c42b9": {
+"data": "2026-12-05",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "alto",
+"nuovo_allenatore": false,
+"clima": "positivo",
+"note": "Rosa ampia, nessuna assenza segnalata"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna assenza, partita importante"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Entrambe le squadre al completo"
+},
+"n_titoli": 50
+}
+},
+"5d1143c6e49549824e147a36b83e02854dc21cb5": {
+"data": "2026-12-05",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Fusi",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "squalifica",
+"certezza": "certo",
+"titoli": [
+2
+],
+"fonte": "Modena-Padova, convocati e probabile formazione: out Fusi per squalifica, chance per Bortolussi dal 1'? - Padova Sport"
+}
+],
+"turnover": "medio",
+"nuovo_allenatore": false,
+"clima": "positivo",
+"note": "Rotazioni in attacco, buona fiducia"
+},
+"ospite": {
+"assenti": [],
+"turnover": "medio",
+"nuovo_allenatore": true,
+"clima": "neutro",
+"note": "Allenatore Caserta confermato"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessuna restrizione di pubblico"
+},
+"n_titoli": 50
+}
+},
+"69e607b7ed7e1504de511f569c418438e3f1e599": {
+"data": "2026-12-05",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Ngonge",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "altro",
+"certezza": "certo",
+"titoli": [
+16
+],
+"fonte": "Monza, Juric: \"Solo Ngonge è fuori. Sul ballottaggio in porta...\" - Fantacalcio"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna info su porte chiuse"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "positivo",
+"note": "Nessuna assenza segnalata"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Derby lombardo, senza indicazioni di chiusura"
+},
+"n_titoli": 50
+}
+},
+"3cf84a46afa0fcb824c2eba44c28d8f524fb5f49": {
+"data": "2026-12-05",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenze"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenze"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione su porte chiuse"
+},
+"n_titoli": 6
+}
+},
+"82c8b43e37407b94dfef6e851deffa1048f107fd": {
+"data": "2026-12-05",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione rilevante aggiuntiva"
+},
+"n_titoli": 22
+}
+},
+"ea3009566af5d84690d2d5a7070f55c982de85d6": {
+"data": "2026-12-05",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna indicazione di chiusura o rotazioni"
+},
+"n_titoli": 22
+}
+},
+"e6419da37cd36fbe86f42b0821ccbfc1a7c4c5bd": {
+"data": "2026-12-05",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "alto",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "rotazione ampia in attacco"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna novità"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "partita regolare"
+},
+"n_titoli": 15
+}
+},
+"d1117738b2802073aa9286c0b6b78d61614637a0": {
+"data": "2026-12-05",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 14
+}
+},
+"b506119d0840720f886f5cc299601976b8a67515": {
+"data": "2026-12-05",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Brad Lyons",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "in dubbio",
+"titoli": [
+1
+],
+"fonte": "Brad Lyons injury update and absence timescale delivered by Aberdeen boss Mario Frick - Press and Journal"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Sconfitta 4-1 contro i Hearts e preoccupazioni per infortuni recenti."
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Sconfitta 3-0 contro i Rangers e 2-7 contro St Johnstone."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Entrambe le squadre cercano una vittoria dopo risultati negativi."
+},
+"n_titoli": 32
+}
+},
 "_ultima": {
 "Leyton Orient|Peterboro|2026-12-01": {
 "data": "2026-12-01",
@@ -13925,24 +15305,24 @@
 "memoria": true
 }
 ],
-"turnover": "medio",
+"turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "negativo",
-"note": ""
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": ""
+"note": "nessuna informazione su assenti"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Nessuna informazione su porte chiuse"
+"note": "nessuna informazione su porte chiuse"
 },
-"n_titoli": 32
+"n_titoli": 34
 }
 },
 "Bielefeld|Dresden|2026-12-04": {
@@ -13953,21 +15333,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione su assenze"
+"note": ""
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione su assenze"
+"note": ""
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "nessuna informazione su porte chiuse"
+"note": ""
 },
-"n_titoli": 17
+"n_titoli": 14
 }
 },
 "Cottbus|Osnabruck|2026-12-04": {
@@ -13978,21 +15358,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione rilevante"
+"note": ""
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione rilevante"
+"note": ""
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "nessuna informazione rilevante"
+"note": ""
 },
-"n_titoli": 5
+"n_titoli": 6
 }
 },
 "Annecy|Laval|2026-12-04": {
@@ -14003,21 +15383,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione su assenze"
+"note": "nessuna informazione su assenti"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione su assenze"
+"note": "nessuna informazione su assenti"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
 "note": "nessuna informazione su porte chiuse"
 },
-"n_titoli": 4
+"n_titoli": 6
 }
 },
 "Boulogne|Pau FC|2026-12-04": {
@@ -14042,7 +15422,7 @@
 "campo_neutro": false,
 "note": "Nessuna informazione sui titoli"
 },
-"n_titoli": 4
+"n_titoli": 5
 }
 },
 "Clermont|Metz|2026-12-04": {
@@ -14101,50 +15481,25 @@
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "positivo",
-"note": "Cerca il secondo successo, ma manca Pandore e Arendse"
+"clima": "negativo",
+"note": "Due sospensioni per Clermont"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna novità su assenze"
+"note": "Nessuna novità"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Partita regolare, senza restrizioni"
+"note": "Partita regolare senza restrizioni"
 },
-"n_titoli": 12
+"n_titoli": 9
 }
 },
 "Dijon|Sochaux|2026-12-04": {
-"data": "2026-12-04",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna informazione rilevante"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna informazione rilevante"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "nessuna informazione rilevante"
-},
-"n_titoli": 3
-}
-},
-"Grenoble|Guingamp|2026-12-04": {
 "data": "2026-12-04",
 "r": {
 "casa": {
@@ -14169,7 +15524,7 @@
 "n_titoli": 4
 }
 },
-"Montpellier|Nantes|2026-12-04": {
+"Grenoble|Guingamp|2026-12-04": {
 "data": "2026-12-04",
 "r": {
 "casa": {
@@ -14177,21 +15532,69 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione rilevante"
+"note": ""
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione rilevante"
+"note": ""
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "nessuna informazione su chiusura"
+"note": ""
 },
-"n_titoli": 7
+"n_titoli": 5
+}
+},
+"Montpellier|Nantes|2026-12-04": {
+"data": "2026-12-04",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Joujou",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+1
+],
+"fonte": "Montpellier - FC Nantes : le groupe de Poirier est tombé, sans Joujou et Ganago, mais avec Robinet - Tribune Nantaise"
+},
+{
+"nome": "Ganago",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+1
+],
+"fonte": "Montpellier - FC Nantes : le groupe de Poirier est tombé, sans Joujou et Ganago, mais avec Robinet - Tribune Nantaise"
+}
+],
+"turnover": "medio",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Due assenti chiave per Montpellier"
+},
+"ospite": {
+"assenti": [],
+"turnover": "medio",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna assenza segnalata per Nantes"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita regolare senza restrizioni"
+},
+"n_titoli": 11
 }
 },
 "Telstar|Groningen|2026-12-04": {
@@ -14202,21 +15605,33 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna informazione su assenti"
+"note": "nessuna novità"
 },
 "ospite": {
-"assenti": [],
+"assenti": [
+{
+"nome": "Csinger",
+"ruolo": "portiere",
+"importanza": "titolare",
+"motivo": "altro",
+"certezza": "certo",
+"titoli": [
+4
+],
+"fonte": "Opstelling FC Groningen bekend: Lukkien kiest vervanger Csinger - FCGFans"
+}
+],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna informazione su assenti"
+"note": "assenza confermata"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Nessun dato su chiusura o campo neutro"
+"note": "partita regolare"
 },
-"n_titoli": 3
+"n_titoli": 7
 }
 },
 "Bayern Munich|Paderborn|2026-12-04": {
@@ -14240,22 +15655,22 @@
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Assenti tre stelle per infortunio"
+"clima": "neutro",
+"note": "Nessuna informazione su assenti"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna informazione su assenze"
+"note": "Nessuna informazione su assenti"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Nessuna indicazione di stadio chiuso"
+"note": "Nessuna informazione su chiusura stadio"
 },
-"n_titoli": 21
+"n_titoli": 15
 }
 },
 "Livingston|Raith Rvs|2026-12-04": {
@@ -14266,21 +15681,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione rilevante"
+"note": ""
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione rilevante"
+"note": ""
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "nessuna informazione rilevante"
+"note": ""
 },
-"n_titoli": 3
+"n_titoli": 1
 }
 },
 "Pisa|Sampdoria|2026-12-04": {
@@ -14289,26 +15704,48 @@
 "casa": {
 "assenti": [
 {
-"nome": "Loyola",
-"ruolo": "difensore",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-2
-],
-"fonte": "Pisa, infortuni per Loyola e Angori: non ci saranno contro la Sampdoria - La Nazione"
-},
-{
 "nome": "Angori",
 "ruolo": "difensore",
 "importanza": "titolare",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-2
+7
 ],
-"fonte": "Pisa, infortuni per Loyola e Angori: non ci saranno contro la Sampdoria - La Nazione"
+"fonte": "Infortunio per Angori e Loyola. Tramoni partirà titolare. La probabile formazione di Pisa-Sampdoria - SestaPorta.News Pisa"
+},
+{
+"nome": "Loyola",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+7
+],
+"fonte": "Infortunio per Angori e Loyola. Tramoni partirà titolare. La probabile formazione di Pisa-Sampdoria - SestaPorta.News Pisa"
+},
+{
+"nome": "Lauritsen",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+25
+],
+"fonte": "Le UFFICIALI di Pisa-Sampdoria: SORPRESA Insigne! Lauritsen e Zanon OUT, Canestrelli... - Pianeta Serie B"
+},
+{
+"nome": "Zanon",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+25
+],
+"fonte": "Le UFFICIALI di Pisa-Sampdoria: SORPRESA Insigne! Lauritsen e Zanon OUT, Canestrelli... - Pianeta Serie B"
 },
 {
 "nome": "Delli Carri",
@@ -14319,7 +15756,9 @@
 "titoli": [
 4
 ],
-"fonte": "D'Angelo conferma: Conti assente a Pisa, Delli Carri squalificato - Tu Futbolero"
+"fonte": "D'Angelo conferma: Conti assente a Pisa, Delli Carri squalificato - Tu Futbolero",
+"visto": "2026-12-04",
+"memoria": true
 },
 {
 "nome": "Conti",
@@ -14377,19 +15816,31 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "Infortuni e squalifiche pesano su Pisa"
+"note": "Numerosi titolari indisponibili per infortuni"
 },
 "ospite": {
-"assenti": [],
+"assenti": [
+{
+"nome": "Conti",
+"ruolo": "portiere",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+26
+],
+"fonte": "Allenamento Sampdoria, D’Angelo ritrova quattro pedine: Abildgaard a pieno regime, Conti dà forfait - Sampdoria News 24"
+}
+],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Solo un assente per Sampdoria"
+"note": "Portiere indisponibile, resto in forma"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Partita regolare senza restrizioni"
+"note": "Partita di Serie B senza restrizioni"
 },
 "n_titoli": 50
 }
@@ -14402,32 +15853,44 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna novità rilevante"
+"note": "nessuna informazione su assenti"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "negativo",
-"note": "infortuni chiave"
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "nessuna restrizione"
+"note": "nessuna informazione su porte chiuse"
 },
-"n_titoli": 21
+"n_titoli": 28
 }
 },
 "Bologna|Roma|2026-12-04": {
 "data": "2026-12-04",
 "r": {
 "casa": {
-"assenti": [],
-"turnover": "nessuno",
+"assenti": [
+{
+"nome": "Miranda",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+22
+],
+"fonte": "Infortunati Bologna | Svolta per Miranda! In tre out dall’allenamento: il report - FantaMaster"
+}
+],
+"turnover": "medio",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna assenza segnalata"
+"note": "Nessuna novità rilevante oltre Miranda"
 },
 "ospite": {
 "assenti": [
@@ -14445,15 +15908,15 @@
 "memoria": true
 }
 ],
-"turnover": "nessuno",
+"turnover": "medio",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna assenza segnalata"
+"clima": "positivo",
+"note": "Malen confermato, squadra in forma"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "partita regolare"
+"note": "Partita regolare, senza restrizioni"
 },
 "n_titoli": 50
 }
@@ -14521,7 +15984,7 @@
 "campo_neutro": false,
 "note": ""
 },
-"n_titoli": 11
+"n_titoli": 10
 }
 },
 "Wycombe Wanderers|Milton Keynes Dons|2026-12-04": {
@@ -14529,6 +15992,17 @@
 "r": {
 "casa": {
 "assenti": [
+{
+"nome": "Jack Grimmer",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+1
+],
+"fonte": "'He'll be sorely missed' - Wycombe captain Jack Grimmer out with calf injury - Yahoo"
+},
 {
 "nome": "Onyedinma",
 "ruolo": "attaccante",
@@ -14571,8 +16045,8 @@
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna informazione su assenze"
+"clima": "negativo",
+"note": "Capitano assente per infortunio al polpaccio"
 },
 "ospite": {
 "assenti": [
@@ -14605,15 +16079,15 @@
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna informazione su assenze"
+"clima": "negativo",
+"note": "Portiere fuori per frattura sospetta"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "nessuna informazione su porte chiuse"
+"note": "Entrambe le squadre con assenti importanti"
 },
-"n_titoli": 9
+"n_titoli": 15
 }
 },
 "Alaves|Espanol|2026-12-04": {
@@ -14800,8 +16274,8 @@
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Nessuna assenza confermata nei titoli."
+"clima": "neutro",
+"note": "Nessuna assenza segnalata per Sheffield United"
 },
 "ospite": {
 "assenti": [
@@ -14812,11 +16286,11 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-16,
-17,
-21
+24,
+26,
+35
 ],
-"fonte": "Jarrod Bowen set to miss rest of 2026 as West Ham captain ruled out 'for the foreseeable' with calf injury - Yahoo"
+"fonte": "'A big blow' - how do West Ham replace Bowen? - BBC"
 },
 {
 "nome": "Kyle Walker-Peters",
@@ -14835,14 +16309,14 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "Assenza importante: capitano Jarrod Bowen fuori per infortunio."
+"note": "Bowen fuori per infortunio prolungato"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Partita regolare, nessuna informazione su porte chiuse."
+"note": "Partita regolare senza restrizioni"
 },
-"n_titoli": 37
+"n_titoli": 48
 }
 },
 "Konyaspor|Gaziantep|2026-12-05": {
@@ -14865,9 +16339,9 @@
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "nessuna informazione su porte chiuse"
+"note": "nessuna indicazione di porte chiuse"
 },
-"n_titoli": 29
+"n_titoli": 28
 }
 },
 "Kaiserslautern|Greuther Furth|2026-12-05": {
@@ -14878,21 +16352,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione su assenti"
+"note": ""
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione su assenti"
+"note": ""
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "nessuna informazione su porte chiuse"
+"note": ""
 },
-"n_titoli": 11
+"n_titoli": 9
 }
 },
 "Karlsruhe|Holstein Kiel|2026-12-05": {
@@ -14917,7 +16391,7 @@
 "campo_neutro": false,
 "note": ""
 },
-"n_titoli": 7
+"n_titoli": 8
 }
 },
 "Nurnberg|Bochum|2026-12-05": {
@@ -14928,21 +16402,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione rilevante"
+"note": ""
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione rilevante"
+"note": ""
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "nessuna informazione su chiusura o campo neutro"
+"note": ""
 },
-"n_titoli": 9
+"n_titoli": 10
 }
 },
 "Bolton|Blackburn|2026-12-05": {
@@ -14950,24 +16424,47 @@
 "r": {
 "casa": {
 "assenti": [],
-"turnover": "nessuno",
+"turnover": "medio",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna informazione rilevante"
+"clima": "negativo",
+"note": "Molte assenze, rotazione prevista"
 },
 "ospite": {
-"assenti": [],
-"turnover": "nessuno",
+"assenti": [
+{
+"nome": "Hayden Carter",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "probabile",
+"titoli": [
+14
+],
+"fonte": "Blackburn Rovers have been given one big injury boost, but concerns persist over Hayden Carter - The72"
+},
+{
+"nome": "Balazs Toth",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+19
+],
+"fonte": "Blackburn Rovers blow as Balazs Toth provides fresh injury update - Lancashire Telegraph"
+}
+],
+"turnover": "medio",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna altra informazione"
+"note": "Assenze difensiva, ma nessuna squalifica"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "nessuna informazione su porte chiuse"
+"note": "Partita regolare senza restrizioni"
 },
-"n_titoli": 16
+"n_titoli": 29
 }
 },
 "Bristol City|Swansea|2026-12-05": {
@@ -14975,6 +16472,28 @@
 "r": {
 "casa": {
 "assenti": [
+{
+"nome": "Cam Pring",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+1
+],
+"fonte": "Cam Pring calf injury worse than first thought, out three to four weeks - 懂球帝"
+},
+{
+"nome": "Noah Eissat",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "squalifica",
+"certezza": "certo",
+"titoli": [
+4
+],
+"fonte": "Bristol City vs Swansea injury news: Eissat suspended and Idah a doubt - Dave.Sport"
+},
 {
 "nome": "Eissat",
 "ruolo": "difensore",
@@ -14984,25 +16503,27 @@
 "titoli": [
 1
 ],
-"fonte": "Bristol City vs Swansea injury news: Eissat suspended and Idah a doubt - Dave.Sport"
+"fonte": "Bristol City vs Swansea injury news: Eissat suspended and Idah a doubt - Dave.Sport",
+"visto": "2026-12-04",
+"memoria": true
 }
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione aggiuntiva"
+"note": "Pring out 3-4 settimane, Eissat squalificato"
 },
 "ospite": {
 "assenti": [
 {
 "nome": "Adam Idah",
 "ruolo": "attaccante",
-"importanza": "titolare",
+"importanza": "stella",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-6,
-7
+14,
+15
 ],
 "fonte": "Injured Swansea striker Idah facing two months out - BBC"
 },
@@ -15011,26 +16532,24 @@
 "ruolo": "attaccante",
 "importanza": "stella",
 "motivo": "infortunio",
-"certezza": "certo",
+"certezza": "probabile",
 "titoli": [
 16
 ],
-"fonte": "EFL Five Talking Points: Swansea City’s new boss, Jarrod Bowen injury blow and Cambridge United hitting form - The League Paper",
-"visto": "2026-12-03",
-"memoria": true
+"fonte": "EFL Five Talking Points: Swansea City’s new boss, Jarrod Bowen injury blow and Cambridge United hitting form - The League Paper"
 }
 ],
 "turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna informazione aggiuntiva"
+"nuovo_allenatore": true,
+"clima": "negativo",
+"note": "Idah out due mesi, nuovo allenatore Alexandersson"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "nessuna informazione aggiuntiva"
+"note": "Swansea privo di Idah e forse Bowen, Bristol senza Pring ed Eissat"
 },
-"n_titoli": 14
+"n_titoli": 19
 }
 },
 "Chelsea|Liverpool|2026-12-05": {
@@ -15038,6 +16557,28 @@
 "r": {
 "casa": {
 "assenti": [
+{
+"nome": "Joao Pedro",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+6
+],
+"fonte": "Joao Pedro and Maxence Lacroix ruled out as Chelsea face four-man injury crisis for Liverpool clash - شبكة تواصل الإخبارية"
+},
+{
+"nome": "Maxence Lacroix",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+6
+],
+"fonte": "Joao Pedro and Maxence Lacroix ruled out as Chelsea face four-man injury crisis for Liverpool clash - شبكة تواصل الإخبارية"
+},
 {
 "nome": "João Pedro",
 "ruolo": "attaccante",
@@ -15047,7 +16588,9 @@
 "titoli": [
 4
 ],
-"fonte": "Chelsea injury, suspension list and return dates vs. Liverpool: Joao Pedro, Jorrel Hato latest - Sports Mole"
+"fonte": "Chelsea injury, suspension list and return dates vs. Liverpool: Joao Pedro, Jorrel Hato latest - Sports Mole",
+"visto": "2026-12-04",
+"memoria": true
 },
 {
 "nome": "Jorrel Hato",
@@ -15058,26 +16601,15 @@
 "titoli": [
 4
 ],
-"fonte": "Chelsea injury, suspension list and return dates vs. Liverpool: Joao Pedro, Jorrel Hato latest - Sports Mole"
-},
-{
-"nome": "Joao Pedro",
-"ruolo": "attaccante",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "probabile",
-"titoli": [
-9
-],
 "fonte": "Chelsea injury, suspension list and return dates vs. Liverpool: Joao Pedro, Jorrel Hato latest - Sports Mole",
-"visto": "2026-12-03",
+"visto": "2026-12-04",
 "memoria": true
 }
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "Chelsea con due assenti per infortunio"
+"note": ""
 },
 "ospite": {
 "assenti": [
@@ -15143,14 +16675,14 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Liverpool senza assenti noti"
+"note": ""
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "match a Stamford Bridge"
+"note": "Chelsea con due assenti chiave, Liverpool senza novità"
 },
-"n_titoli": 49
+"n_titoli": 50
 }
 },
 "Gateshead|Hornchurch|2026-12-05": {
@@ -15186,7 +16718,7 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": ""
+"note": "nessuna assenza segnalata"
 },
 "ospite": {
 "assenti": [
@@ -15207,14 +16739,14 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": ""
+"note": "nessuna assenza segnalata"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Nessuna informazione su assenze Derby"
+"note": "partita regolare"
 },
-"n_titoli": 34
+"n_titoli": 29
 }
 },
 "Watford|Millwall|2026-12-05": {
@@ -15239,19 +16771,19 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna assenza segnalata"
+"note": "nessuna assenza confermata"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": "un difensore fuori per caso sociale"
+"clima": "negativo",
+"note": "contratto terminato, fuori dalla formazione"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "partita regolare"
+"note": "partita regolare senza restrizioni"
 },
 "n_titoli": 18
 }
@@ -15264,21 +16796,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione rilevante"
+"note": ""
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione rilevante"
+"note": ""
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "nessuna informazione rilevante"
+"note": ""
 },
-"n_titoli": 6
+"n_titoli": 1
 }
 },
 "Santander|La Coruna|2026-12-05": {
@@ -15289,21 +16821,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna informazione su assenti"
+"note": "nessuna informazione rilevante"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna informazione su assenti"
+"note": "nessuna informazione rilevante"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Nessuna informazione su porte chiuse"
+"note": "nessuna informazione su chiusura o campo neutro"
 },
-"n_titoli": 14
+"n_titoli": 15
 }
 },
 "Cesena|Carrarese|2026-12-05": {
@@ -15326,9 +16858,9 @@
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Nessuna informazione su chiusura"
+"note": "Partita senza indicazioni di assenze"
 },
-"n_titoli": 43
+"n_titoli": 50
 }
 },
 "Mantova|Ascoli|2026-12-05": {
@@ -15336,10 +16868,10 @@
 "r": {
 "casa": {
 "assenti": [],
-"turnover": "nessuno",
+"turnover": "alto",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Dubbio su Ruocco, squadra concentrata per playoff"
+"clima": "positivo",
+"note": "Rosa ampia, nessuna assenza segnalata"
 },
 "ospite": {
 "assenti": [
@@ -15353,7 +16885,9 @@
 27,
 28
 ],
-"fonte": "Ascoli, difesa obbligata contro il Mantova: Rizzo squalificato, giocano Curado e Gattoni - Bottadiculo"
+"fonte": "Ascoli, difesa obbligata contro il Mantova: Rizzo squalificato, giocano Curado e Gattoni - Bottadiculo",
+"visto": "2026-12-04",
+"memoria": true
 },
 {
 "nome": "Guiebre",
@@ -15364,7 +16898,9 @@
 "titoli": [
 28
 ],
-"fonte": "Ascoli, due tegole per Tomei: Rizzo e Guiebre squalificati per la delicata trasferta di Mantova - Corriere Adriatico"
+"fonte": "Ascoli, due tegole per Tomei: Rizzo e Guiebre squalificati per la delicata trasferta di Mantova - Corriere Adriatico",
+"visto": "2026-12-04",
+"memoria": true
 },
 {
 "nome": "Nicoletti",
@@ -15396,12 +16932,12 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Due difensori squalificati, squadra cerca equilibrio"
+"note": "Nessuna assenza, partita importante"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Incontro decisivo per playoff"
+"note": "Entrambe le squadre al completo"
 },
 "n_titoli": 50
 }
@@ -15410,23 +16946,35 @@
 "data": "2026-12-05",
 "r": {
 "casa": {
-"assenti": [],
+"assenti": [
+{
+"nome": "Fusi",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "squalifica",
+"certezza": "certo",
+"titoli": [
+2
+],
+"fonte": "Modena-Padova, convocati e probabile formazione: out Fusi per squalifica, chance per Bortolussi dal 1'? - Padova Sport"
+}
+],
 "turnover": "medio",
 "nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Nessuna assenza segnalata"
+"clima": "positivo",
+"note": "Rotazioni in attacco, buona fiducia"
 },
 "ospite": {
 "assenti": [],
 "turnover": "medio",
-"nuovo_allenatore": false,
-"clima": "positivo",
-"note": "Nessuna assenza segnalata"
+"nuovo_allenatore": true,
+"clima": "neutro",
+"note": "Allenatore Caserta confermato"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Partita senza info su assenze"
+"note": "Nessuna restrizione di pubblico"
 },
 "n_titoli": 50
 }
@@ -15435,23 +16983,35 @@
 "data": "2026-12-05",
 "r": {
 "casa": {
-"assenti": [],
+"assenti": [
+{
+"nome": "Ngonge",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "altro",
+"certezza": "certo",
+"titoli": [
+16
+],
+"fonte": "Monza, Juric: \"Solo Ngonge è fuori. Sul ballottaggio in porta...\" - Fantacalcio"
+}
+],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessun assente segnalato nei titoli per questa partita."
+"note": "Nessuna info su porte chiuse"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Eliminato in Coppa Italia, tensione su Fabregas e scommettitori."
+"clima": "positivo",
+"note": "Nessuna assenza segnalata"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Como reduce da ko in Coppa Italia; arbitro Mazzoni."
+"note": "Derby lombardo, senza indicazioni di chiusura"
 },
 "n_titoli": 50
 }
@@ -15464,21 +17024,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione su assenti"
+"note": "nessuna informazione su assenze"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione su assenti"
+"note": "nessuna informazione su assenze"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
 "note": "nessuna informazione su porte chiuse"
 },
-"n_titoli": 9
+"n_titoli": 6
 }
 },
 "Freiburg|Hoffenheim|2026-12-05": {
@@ -15489,21 +17049,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione su assenti"
+"note": ""
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione su assenti"
+"note": ""
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "nessuna informazione su porte chiuse"
+"note": "nessuna informazione rilevante aggiuntiva"
 },
-"n_titoli": 19
+"n_titoli": 22
 }
 },
 "Leverkusen|M'gladbach|2026-12-05": {
@@ -15514,21 +17074,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Sconfitta 4-5 dopo i supplementari in Coppa contro il Lipsia."
+"note": "nessuna informazione su assenti"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": ""
+"note": "nessuna informazione su assenti"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": ""
+"note": "nessuna indicazione di chiusura o rotazioni"
 },
-"n_titoli": 24
+"n_titoli": 22
 }
 },
 "RB Leipzig|Mainz|2026-12-05": {
@@ -15536,24 +17096,24 @@
 "r": {
 "casa": {
 "assenti": [],
-"turnover": "nessuno",
+"turnover": "alto",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione su assenze"
+"note": "rotazione ampia in attacco"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione su assenze"
+"note": "nessuna novità"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "nessuna informazione su porte chiuse"
+"note": "partita regolare"
 },
-"n_titoli": 12
+"n_titoli": 15
 }
 },
 "Union Berlin|Hamburg|2026-12-05": {
@@ -15564,21 +17124,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione su assenze"
+"note": ""
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione su assenze"
+"note": ""
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "nessuna informazione su porte chiuse"
+"note": ""
 },
-"n_titoli": 13
+"n_titoli": 14
 }
 },
 "Aberdeen|Dundee United|2026-12-05": {
@@ -15586,6 +17146,17 @@
 "r": {
 "casa": {
 "assenti": [
+{
+"nome": "Brad Lyons",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "in dubbio",
+"titoli": [
+1
+],
+"fonte": "Brad Lyons injury update and absence timescale delivered by Aberdeen boss Mario Frick - Press and Journal"
+},
 {
 "nome": "Josh McPake",
 "ruolo": "centrocampista",
@@ -15597,27 +17168,29 @@
 5,
 6
 ],
-"fonte": "Hearts give injury updates on Josh McPake and Ageu as Aberdeen branded ‘terrible’ - The Scotsman"
+"fonte": "Hearts give injury updates on Josh McPake and Ageu as Aberdeen branded ‘terrible’ - The Scotsman",
+"visto": "2026-12-03",
+"memoria": true
 }
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "Sconfitta 4-1 con Hearts, due nuovi infortuni, squadra criticata."
+"note": "Sconfitta 4-1 contro i Hearts e preoccupazioni per infortuni recenti."
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Paura infortunio rientrata; pesante sconfitta 2-7 con St Johnstone."
+"clima": "negativo",
+"note": "Sconfitta 3-0 contro i Rangers e 2-7 contro St Johnstone."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Nessuna informazione specifica su porte chiuse o campo neutro."
+"note": "Entrambe le squadre cercano una vittoria dopo risultati negativi."
 },
-"n_titoli": 28
+"n_titoli": 32
 }
 },
 "Wealdstone|Woking|2026-12-04": {
@@ -15668,6 +17241,104 @@
 "note": ""
 },
 "n_titoli": 2
+}
+},
+"Dumbarton|Stranraer|2026-12-04": {
+"data": "2026-12-04",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Jango Baie",
+"ruolo": "centrocampista",
+"importanza": "riserva",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+1
+],
+"fonte": "Jango Baie and Jingko Blue sidelined for season - Dumbarton Reporter"
+},
+{
+"nome": "Jingko Blue",
+"ruolo": "centrocampista",
+"importanza": "riserva",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+1
+],
+"fonte": "Jango Baie and Jingko Blue sidelined for season - Dumbarton Reporter"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 8
+}
+},
+"Amedspor|Alanyaspor|2026-12-05": {
+"data": "2026-12-05",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "medio",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione su porte chiuse"
+},
+"n_titoli": 17
+}
+},
+"Sociedad B|Leganes|2026-12-05": {
+"data": "2026-12-05",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione su assenti"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione su assenti"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessun dato su chiusura o campo neutro"
+},
+"n_titoli": 3
 }
 }
 },
@@ -17000,13 +18671,51 @@
 },
 "Montpellier|Nantes|2026-12-04": {
 "data": "2026-12-04",
-"casa": {},
+"casa": {
+"joujou": {
+"nome": "Joujou",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+1
+],
+"fonte": "Montpellier - FC Nantes : le groupe de Poirier est tombé, sans Joujou et Ganago, mais avec Robinet - Tribune Nantaise",
+"visto": "2026-12-04"
+},
+"ganago": {
+"nome": "Ganago",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+1
+],
+"fonte": "Montpellier - FC Nantes : le groupe de Poirier est tombé, sans Joujou et Ganago, mais avec Robinet - Tribune Nantaise",
+"visto": "2026-12-04"
+}
+},
 "ospite": {}
 },
 "Telstar|Groningen|2026-12-04": {
 "data": "2026-12-04",
 "casa": {},
-"ospite": {}
+"ospite": {
+"csinger": {
+"nome": "Csinger",
+"ruolo": "portiere",
+"importanza": "titolare",
+"motivo": "altro",
+"certezza": "certo",
+"titoli": [
+4
+],
+"fonte": "Opstelling FC Groningen bekend: Lukkien kiest vervanger Csinger - FCGFans",
+"visto": "2026-12-04"
+}
+}
 },
 "Bayern Munich|Paderborn|2026-12-04": {
 "data": "2026-12-04",
@@ -17034,18 +18743,6 @@
 "Pisa|Sampdoria|2026-12-04": {
 "data": "2026-12-04",
 "casa": {
-"loyola": {
-"nome": "Loyola",
-"ruolo": "difensore",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-2
-],
-"fonte": "Pisa, infortuni per Loyola e Angori: non ci saranno contro la Sampdoria - La Nazione",
-"visto": "2026-12-04"
-},
 "angori": {
 "nome": "Angori",
 "ruolo": "difensore",
@@ -17053,9 +18750,45 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-2
+7
 ],
-"fonte": "Pisa, infortuni per Loyola e Angori: non ci saranno contro la Sampdoria - La Nazione",
+"fonte": "Infortunio per Angori e Loyola. Tramoni partirà titolare. La probabile formazione di Pisa-Sampdoria - SestaPorta.News Pisa",
+"visto": "2026-12-04"
+},
+"loyola": {
+"nome": "Loyola",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+7
+],
+"fonte": "Infortunio per Angori e Loyola. Tramoni partirà titolare. La probabile formazione di Pisa-Sampdoria - SestaPorta.News Pisa",
+"visto": "2026-12-04"
+},
+"lauritsen": {
+"nome": "Lauritsen",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+25
+],
+"fonte": "Le UFFICIALI di Pisa-Sampdoria: SORPRESA Insigne! Lauritsen e Zanon OUT, Canestrelli... - Pianeta Serie B",
+"visto": "2026-12-04"
+},
+"zanon": {
+"nome": "Zanon",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+25
+],
+"fonte": "Le UFFICIALI di Pisa-Sampdoria: SORPRESA Insigne! Lauritsen e Zanon OUT, Canestrelli... - Pianeta Serie B",
 "visto": "2026-12-04"
 },
 "delli carri": {
@@ -17119,7 +18852,20 @@
 "visto": "2026-12-02"
 }
 },
-"ospite": {}
+"ospite": {
+"conti": {
+"nome": "Conti",
+"ruolo": "portiere",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+26
+],
+"fonte": "Allenamento Sampdoria, D’Angelo ritrova quattro pedine: Abildgaard a pieno regime, Conti dà forfait - Sampdoria News 24",
+"visto": "2026-12-04"
+}
+}
 },
 "Wimborne Town|Bradford City|2026-12-04": {
 "data": "2026-12-04",
@@ -17128,7 +18874,20 @@
 },
 "Bologna|Roma|2026-12-04": {
 "data": "2026-12-04",
-"casa": {},
+"casa": {
+"miranda": {
+"nome": "Miranda",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+22
+],
+"fonte": "Infortunati Bologna | Svolta per Miranda! In tre out dall’allenamento: il report - FantaMaster",
+"visto": "2026-12-04"
+}
+},
 "ospite": {
 "gollini": {
 "nome": "Gollini",
@@ -17190,6 +18949,18 @@
 "Wycombe Wanderers|Milton Keynes Dons|2026-12-04": {
 "data": "2026-12-04",
 "casa": {
+"jack grimmer": {
+"nome": "Jack Grimmer",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+1
+],
+"fonte": "'He'll be sorely missed' - Wycombe captain Jack Grimmer out with calf injury - Yahoo",
+"visto": "2026-12-04"
+},
 "onyedinma": {
 "nome": "Onyedinma",
 "ruolo": "attaccante",
@@ -17364,11 +19135,11 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-16,
-17,
-21
+24,
+26,
+35
 ],
-"fonte": "Jarrod Bowen set to miss rest of 2026 as West Ham captain ruled out 'for the foreseeable' with calf injury - Yahoo",
+"fonte": "'A big blow' - how do West Ham replace Bowen? - BBC",
 "visto": "2026-12-04"
 },
 "kyle walker-peters": {
@@ -17408,11 +19179,60 @@
 "Bolton|Blackburn|2026-12-05": {
 "data": "2026-12-05",
 "casa": {},
-"ospite": {}
+"ospite": {
+"hayden carter": {
+"nome": "Hayden Carter",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "probabile",
+"titoli": [
+14
+],
+"fonte": "Blackburn Rovers have been given one big injury boost, but concerns persist over Hayden Carter - The72",
+"visto": "2026-12-04"
+},
+"balazs toth": {
+"nome": "Balazs Toth",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+19
+],
+"fonte": "Blackburn Rovers blow as Balazs Toth provides fresh injury update - Lancashire Telegraph",
+"visto": "2026-12-04"
+}
+}
 },
 "Bristol City|Swansea|2026-12-05": {
 "data": "2026-12-05",
 "casa": {
+"cam pring": {
+"nome": "Cam Pring",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+1
+],
+"fonte": "Cam Pring calf injury worse than first thought, out three to four weeks - 懂球帝",
+"visto": "2026-12-04"
+},
+"noah eissat": {
+"nome": "Noah Eissat",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "squalifica",
+"certezza": "certo",
+"titoli": [
+4
+],
+"fonte": "Bristol City vs Swansea injury news: Eissat suspended and Idah a doubt - Dave.Sport",
+"visto": "2026-12-04"
+},
 "eissat": {
 "nome": "Eissat",
 "ruolo": "difensore",
@@ -17430,12 +19250,12 @@
 "adam idah": {
 "nome": "Adam Idah",
 "ruolo": "attaccante",
-"importanza": "titolare",
+"importanza": "stella",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-6,
-7
+14,
+15
 ],
 "fonte": "Injured Swansea striker Idah facing two months out - BBC",
 "visto": "2026-12-04"
@@ -17445,18 +19265,42 @@
 "ruolo": "attaccante",
 "importanza": "stella",
 "motivo": "infortunio",
-"certezza": "certo",
+"certezza": "probabile",
 "titoli": [
 16
 ],
 "fonte": "EFL Five Talking Points: Swansea City’s new boss, Jarrod Bowen injury blow and Cambridge United hitting form - The League Paper",
-"visto": "2026-12-03"
+"visto": "2026-12-04"
 }
 }
 },
 "Chelsea|Liverpool|2026-12-05": {
 "data": "2026-12-05",
 "casa": {
+"joao pedro": {
+"nome": "Joao Pedro",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+6
+],
+"fonte": "Joao Pedro and Maxence Lacroix ruled out as Chelsea face four-man injury crisis for Liverpool clash - شبكة تواصل الإخبارية",
+"visto": "2026-12-04"
+},
+"maxence lacroix": {
+"nome": "Maxence Lacroix",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+6
+],
+"fonte": "Joao Pedro and Maxence Lacroix ruled out as Chelsea face four-man injury crisis for Liverpool clash - شبكة تواصل الإخبارية",
+"visto": "2026-12-04"
+},
 "joão pedro": {
 "nome": "João Pedro",
 "ruolo": "attaccante",
@@ -17480,18 +19324,6 @@
 ],
 "fonte": "Chelsea injury, suspension list and return dates vs. Liverpool: Joao Pedro, Jorrel Hato latest - Sports Mole",
 "visto": "2026-12-04"
-},
-"joao pedro": {
-"nome": "Joao Pedro",
-"ruolo": "attaccante",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "probabile",
-"titoli": [
-9
-],
-"fonte": "Chelsea injury, suspension list and return dates vs. Liverpool: Joao Pedro, Jorrel Hato latest - Sports Mole",
-"visto": "2026-12-03"
 }
 },
 "ospite": {
@@ -17664,12 +19496,38 @@
 },
 "Modena|Arezzo|2026-12-05": {
 "data": "2026-12-05",
-"casa": {},
+"casa": {
+"fusi": {
+"nome": "Fusi",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "squalifica",
+"certezza": "certo",
+"titoli": [
+2
+],
+"fonte": "Modena-Padova, convocati e probabile formazione: out Fusi per squalifica, chance per Bortolussi dal 1'? - Padova Sport",
+"visto": "2026-12-04"
+}
+},
 "ospite": {}
 },
 "Monza|Como|2026-12-05": {
 "data": "2026-12-05",
-"casa": {},
+"casa": {
+"ngonge": {
+"nome": "Ngonge",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "altro",
+"certezza": "certo",
+"titoli": [
+16
+],
+"fonte": "Monza, Juric: \"Solo Ngonge è fuori. Sul ballottaggio in porta...\" - Fantacalcio",
+"visto": "2026-12-04"
+}
+},
 "ospite": {}
 },
 "Augsburg|FC Koln|2026-12-05": {
@@ -17700,6 +19558,18 @@
 "Aberdeen|Dundee United|2026-12-05": {
 "data": "2026-12-05",
 "casa": {
+"brad lyons": {
+"nome": "Brad Lyons",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "in dubbio",
+"titoli": [
+1
+],
+"fonte": "Brad Lyons injury update and absence timescale delivered by Aberdeen boss Mario Frick - Press and Journal",
+"visto": "2026-12-04"
+},
 "josh mcpake": {
 "nome": "Josh McPake",
 "ruolo": "centrocampista",
@@ -17724,6 +19594,46 @@
 },
 "Sp Lisbon|Maritimo|2026-12-04": {
 "data": "2026-12-04",
+"casa": {},
+"ospite": {}
+},
+"Dumbarton|Stranraer|2026-12-04": {
+"data": "2026-12-04",
+"casa": {
+"jango baie": {
+"nome": "Jango Baie",
+"ruolo": "centrocampista",
+"importanza": "riserva",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+1
+],
+"fonte": "Jango Baie and Jingko Blue sidelined for season - Dumbarton Reporter",
+"visto": "2026-12-04"
+},
+"jingko blue": {
+"nome": "Jingko Blue",
+"ruolo": "centrocampista",
+"importanza": "riserva",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+1
+],
+"fonte": "Jango Baie and Jingko Blue sidelined for season - Dumbarton Reporter",
+"visto": "2026-12-04"
+}
+},
+"ospite": {}
+},
+"Amedspor|Alanyaspor|2026-12-05": {
+"data": "2026-12-05",
+"casa": {},
+"ospite": {}
+},
+"Sociedad B|Leganes|2026-12-05": {
+"data": "2026-12-05",
 "casa": {},
 "ospite": {}
 }
