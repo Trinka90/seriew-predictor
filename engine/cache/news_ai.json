@@ -22141,6 +22141,650 @@
 "n_titoli": 33
 }
 },
+"fa23eabaa3e0c818aad1723c847bb46b2260d564": {
+"data": "2026-12-06",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Nessuna informazione su assenti specifici"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Nessuna informazione su assenti specifici"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessuna indicazione di porte chiuse"
+},
+"n_titoli": 38
+}
+},
+"1c879f9c5a4463bd0658640069a98554ee37e553": {
+"data": "2026-12-06",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione su assenti"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione su assenti"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessuna indicazione di chiusura stadio"
+},
+"n_titoli": 13
+}
+},
+"5bfce7559902146c797af28d058736474eec1f26": {
+"data": "2026-12-06",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Colombo",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+6
+],
+"fonte": "Colombo operato dopo la lesione del crociato: \"Esito favorevole\", il bollettino del Genoa - Corriere dello Sport"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna novità rilevante"
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Belghali",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+27
+],
+"fonte": "Torino, infortunio per Belghali - Fantacalcio"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna novità rilevante"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "partita regolare senza restrizioni"
+},
+"n_titoli": 50
+}
+},
+"dd455c680a03cb980deaaf6cd2a2fa25786635a4": {
+"data": "2026-12-06",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Broja",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+1
+],
+"fonte": "Burnley vs Preston injury news: Broja and Lindsay out - Dave.Sport"
+},
+{
+"nome": "Liam Lindsay",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+1
+],
+"fonte": "Burnley vs Preston injury news: Broja and Lindsay out - Dave.Sport"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Infortuni colpiscono titolari chiave"
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Stanley Mills",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "squalifica",
+"certezza": "certo",
+"titoli": [
+12,
+13
+],
+"fonte": "Preston face Burnley in relegation six-pointer with Lindsay out and Mills suspended - 懂球帝"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Mills sospeso, squadra in difficoltà"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita decisiva per la retrocessione"
+},
+"n_titoli": 23
+}
+},
+"07f1b91274dd7b8b238ee685893be562813f2946": {
+"data": "2026-12-06",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenze"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenze"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione su porte chiuse"
+},
+"n_titoli": 19
+}
+},
+"57fe71e6faba4e881ebbf7ea28c37d1a96beb1f6": {
+"data": "2026-12-06",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Smith",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "altro",
+"certezza": "certo",
+"titoli": [
+3
+],
+"fonte": "Smith nicht im Kader! So beginnt St. Pauli gegen Heidenheim - StPauli24"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "positivo",
+"note": "Nessuna novità rilevante oltre assenze"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione su assenze"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita regolare senza restrizioni"
+},
+"n_titoli": 16
+}
+},
+"739465461da7e104eba9ea93bd5cfccec70e2deb": {
+"data": "2026-12-06",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 14
+}
+},
+"4708b3f1b13dcec12a6483464892851d3088b0a4": {
+"data": "2026-12-06",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna novità rilevante oltre assenze"
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Celil Yüksel",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+41
+],
+"fonte": "Samsunspor’da Beşiktaş Maçı Öncesi Sakatlık Açıklaması: Celil Yüksel’in Durumu - Gerçek Taraf"
+}
+],
+"turnover": "medio",
+"nuovo_allenatore": false,
+"clima": "positivo",
+"note": "Squadra con quasi tutti titolari disponibili"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita regolare senza restrizioni"
+},
+"n_titoli": 49
+}
+},
+"1e86fb9a3b1f2fb7a5f2a116d8e73d4779f0ee9e": {
+"data": "2026-12-06",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione su porte chiuse"
+},
+"n_titoli": 7
+}
+},
+"51a07cd628fa0010d80d80e2c8922f68abee974b": {
+"data": "2026-12-06",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione su porte chiuse"
+},
+"n_titoli": 21
+}
+},
+"89ea8414a741acae41782c374d4ff2117b893940": {
+"data": "2026-12-06",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 10
+}
+},
+"c26817c215bb1fa4da375dbb466c687843a7865c": {
+"data": "2026-12-06",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Owen Wijndal",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+2
+],
+"fonte": "Opstelling Ajax: Míchel maakt vervanger van Owen Wijndal op linksback bekend - Voetbalzone"
+}
+],
+"turnover": "medio",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 37
+}
+},
+"780609fbd52973ba79f04981b53ac976f2dc6b8f": {
+"data": "2026-12-06",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione rilevante"
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Nijstad",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+14
+],
+"fonte": "Nieuwe details over zware knieblessure Nijstad: zoveel maanden niet inzetbaar - Twente Insite"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "difensore titolare fuori per grave infortunio"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna restrizione di pubblico"
+},
+"n_titoli": 17
+}
+},
+"1bb530676e45013c6da954590beb3f263c243be2": {
+"data": "2026-12-06",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 3
+}
+},
+"db048ce252fbb865e8c51524af35b6b4cd58ece4": {
+"data": "2026-12-06",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna assenza segnalata"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna assenza segnalata"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita regolare senza novità"
+},
+"n_titoli": 35
+}
+},
+"5d186b6408eaaf6041212918111eaeba8cd67e9b": {
+"data": "2026-12-06",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "assenze confermate, nessun turnover"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna assenza segnalata"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "partita regolare"
+},
+"n_titoli": 50
+}
+},
+"81a9d7a8f9386794223b67b5707ea507eac66712": {
+"data": "2026-12-06",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessun giocatore assente per l’Everton."
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Josh King",
+"ruolo": "attaccante",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+27,
+28
+],
+"fonte": "Arbeloa fumes as Fulham star King injured in unpunished horror tackle - London Evening Standard"
+},
+{
+"nome": "Sávio",
+"ruolo": "attaccante",
+"importanza": "riserva",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+26
+],
+"fonte": "Sávio out per il Tottenham contro il Fulham: nuovo infortunio al tendine del ginocchio - 懂球帝"
+},
+{
+"nome": "Emile Smith Rowe",
+"ruolo": "centrocampista",
+"importanza": "riserva",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+40
+],
+"fonte": "Emile Smith Rowe Out for Fulham vs Tottenham With Hip Injury - 懂球帝"
+},
+{
+"nome": "Oscar Bobb",
+"ruolo": "centrocampista",
+"importanza": "riserva",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+45
+],
+"fonte": "Oscar Bobb to have groin surgery, out for rest of 2026 in Fulham blow - 懂球帝"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessun nuovo allenatore per il Fulham."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita in stadio aperto."
+},
+"n_titoli": 50
+}
+},
+"95039baacc9bf07798e4ccccb40fd4e6ed3223ed": {
+"data": "2026-12-06",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Fernandez-Pardo",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "in dubbio",
+"titoli": [
+2,
+39
+],
+"fonte": "Jaissle to stay patient with Newcastle's £51m Fernandez-Pardo after heel injury - 懂球帝"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "positivo",
+"note": "Rientri in vista del derby, squadra quasi al completo."
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Brian Brobbey",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+27,
+45,
+49
+],
+"fonte": "Sunderland lose Brian Brobbey and Habib Diarra to injury for Newcastle derby - 懂球帝"
+},
+{
+"nome": "Habib Diarra",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+27,
+45,
+49
+],
+"fonte": "Sunderland lose Brian Brobbey and Habib Diarra to injury for Newcastle derby - 懂球帝"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Nove assenze totali, squadra decimata dagli infortuni."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Derby di Tyne-Wear, Newcastle favorita per superiorità numerica."
+},
+"n_titoli": 50
+}
+},
 "_ultima": {
 "Leyton Orient|Peterboro|2026-12-01": {
 "data": "2026-12-01",
@@ -27524,22 +28168,22 @@
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna informazione su assenti"
+"clima": "negativo",
+"note": "Nessuna informazione su assenti specifici"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna informazione su assenti"
+"clima": "negativo",
+"note": "Nessuna informazione su assenti specifici"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "nessuna informazione su porte chiuse"
+"note": "Nessuna indicazione di porte chiuse"
 },
-"n_titoli": 45
+"n_titoli": 38
 }
 },
 "Heerenveen|Cambuur|2026-12-06": {
@@ -27550,19 +28194,19 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": ""
+"note": "Nessuna informazione su assenti"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": ""
+"note": "Nessuna informazione su assenti"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": ""
+"note": "Nessuna indicazione di chiusura stadio"
 },
 "n_titoli": 13
 }
@@ -27577,10 +28221,9 @@
 "ruolo": "difensore",
 "importanza": "titolare",
 "motivo": "infortunio",
-"certezza": "probabile",
+"certezza": "certo",
 "titoli": [
-8,
-9
+6
 ],
 "fonte": "Colombo operato dopo la lesione del crociato: \"Esito favorevole\", il bollettino del Genoa - Corriere dello Sport"
 }
@@ -27588,33 +28231,31 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna novità rilevante"
+"note": "nessuna novità rilevante"
 },
 "ospite": {
 "assenti": [
 {
 "nome": "Belghali",
-"ruolo": "difensore",
+"ruolo": "centrocampista",
 "importanza": "titolare",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-26
+27
 ],
-"fonte": "Torino, infortunio per Belghali - Fantacalcio",
-"visto": "2026-12-06",
-"memoria": true
+"fonte": "Torino, infortunio per Belghali - Fantacalcio"
 }
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna assenza segnalata"
+"note": "nessuna novità rilevante"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Partita regolare"
+"note": "partita regolare senza restrizioni"
 },
 "n_titoli": 50
 }
@@ -27650,10 +28291,22 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "Due assenti per infortuni"
+"note": "Infortuni colpiscono titolari chiave"
 },
 "ospite": {
 "assenti": [
+{
+"nome": "Stanley Mills",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "squalifica",
+"certezza": "certo",
+"titoli": [
+12,
+13
+],
+"fonte": "Preston face Burnley in relegation six-pointer with Lindsay out and Mills suspended - 懂球帝"
+},
 {
 "nome": "Liam Lindsay",
 "ruolo": "difensore",
@@ -27663,18 +28316,9 @@
 "titoli": [
 11
 ],
-"fonte": "Preston face Burnley in relegation six-pointer with Lindsay out and Mills suspended - 懂球帝"
-},
-{
-"nome": "Stanley Mills",
-"ruolo": "centrocampista",
-"importanza": "titolare",
-"motivo": "squalifica",
-"certezza": "certo",
-"titoli": [
-11
-],
-"fonte": "Preston face Burnley in relegation six-pointer with Lindsay out and Mills suspended - 懂球帝"
+"fonte": "Preston face Burnley in relegation six-pointer with Lindsay out and Mills suspended - 懂球帝",
+"visto": "2026-12-06",
+"memoria": true
 },
 {
 "nome": "Leo Leroy",
@@ -27693,14 +28337,14 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "Due assenti, uno squalificato"
+"note": "Mills sospeso, squadra in difficoltà"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Incontro decisivo con molte assenze"
+"note": "Partita decisiva per la retrocessione"
 },
-"n_titoli": 25
+"n_titoli": 23
 }
 },
 "Salisbury FC|Blackpool|2026-12-06": {
@@ -27748,46 +28392,58 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione su assenti"
+"note": "nessuna informazione su assenze"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione su assenti"
+"note": "nessuna informazione su assenze"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
 "note": "nessuna informazione su porte chiuse"
 },
-"n_titoli": 21
+"n_titoli": 19
 }
 },
 "St Pauli|Heidenheim|2026-12-06": {
 "data": "2026-12-06",
 "r": {
 "casa": {
-"assenti": [],
+"assenti": [
+{
+"nome": "Smith",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "altro",
+"certezza": "certo",
+"titoli": [
+3
+],
+"fonte": "Smith nicht im Kader! So beginnt St. Pauli gegen Heidenheim - StPauli24"
+}
+],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna informazione aggiuntiva"
+"clima": "positivo",
+"note": "Nessuna novità rilevante oltre assenze"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione aggiuntiva"
+"note": "Nessuna informazione su assenze"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "nessuna informazione aggiuntiva"
+"note": "Partita regolare senza restrizioni"
 },
-"n_titoli": 9
+"n_titoli": 16
 }
 },
 "Wolfsburg|Magdeburg|2026-12-06": {
@@ -27798,21 +28454,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione su assenti"
+"note": ""
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione su assenti"
+"note": ""
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "nessuna informazione su porte chiuse"
+"note": ""
 },
-"n_titoli": 18
+"n_titoli": 14
 }
 },
 "Besiktas|Samsunspor|2026-12-06": {
@@ -27863,7 +28519,7 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna assenza segnalata"
+"note": "Nessuna novità rilevante oltre assenze"
 },
 "ospite": {
 "assenti": [
@@ -27872,24 +28528,24 @@
 "ruolo": "difensore",
 "importanza": "titolare",
 "motivo": "infortunio",
-"certezza": "probabile",
+"certezza": "certo",
 "titoli": [
-28
+41
 ],
 "fonte": "Samsunspor’da Beşiktaş Maçı Öncesi Sakatlık Açıklaması: Celil Yüksel’in Durumu - Gerçek Taraf"
 }
 ],
-"turnover": "nessuno",
+"turnover": "medio",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": "un difensore incerto per infortunio"
+"clima": "positivo",
+"note": "Squadra con quasi tutti titolari disponibili"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "partita regolare"
+"note": "Partita regolare senza restrizioni"
 },
-"n_titoli": 37
+"n_titoli": 49
 }
 },
 "Celta B|Mallorca|2026-12-06": {
@@ -27914,7 +28570,7 @@
 "campo_neutro": false,
 "note": "nessuna informazione su porte chiuse"
 },
-"n_titoli": 8
+"n_titoli": 7
 }
 },
 "Genclerbirligi|Eyupspor|2026-12-06": {
@@ -27939,7 +28595,7 @@
 "campo_neutro": false,
 "note": "nessuna informazione su porte chiuse"
 },
-"n_titoli": 20
+"n_titoli": 21
 }
 },
 "Kalamata|Levadeiakos|2026-12-06": {
@@ -27950,21 +28606,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione su assenti"
+"note": ""
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione su assenti"
+"note": ""
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "partita regolare senza restrizioni"
+"note": ""
 },
-"n_titoli": 11
+"n_titoli": 10
 }
 },
 "Osasuna|Elche|2026-12-06": {
@@ -28010,7 +28666,19 @@
 "data": "2026-12-06",
 "r": {
 "casa": {
-"assenti": [],
+"assenti": [
+{
+"nome": "Owen Wijndal",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+2
+],
+"fonte": "Opstelling Ajax: Míchel maakt vervanger van Owen Wijndal op linksback bekend - Voetbalzone"
+}
+],
 "turnover": "medio",
 "nuovo_allenatore": false,
 "clima": "neutro",
@@ -28026,9 +28694,9 @@
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Nessuna informazione su porte chiuse"
+"note": ""
 },
-"n_titoli": 33
+"n_titoli": 37
 }
 },
 "Go Ahead Eagles|Twente|2026-12-06": {
@@ -28038,8 +28706,8 @@
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "positivo",
-"note": "Derby vinto, Weijenberg esordisce in gol"
+"clima": "neutro",
+"note": "nessuna informazione rilevante"
 },
 "ospite": {
 "assenti": [
@@ -28050,24 +28718,22 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-11,
-12,
-13
+14
 ],
-"fonte": "Zware blessure Nijstad 'kloten': Mossou ziet toch een lichtpuntje voor FC Twente - Twente Insite"
+"fonte": "Nieuwe details over zware knieblessure Nijstad: zoveel maanden niet inzetbaar - Twente Insite"
 }
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "Sconfitta nel derby, Nijstad out per mesi"
+"note": "difensore titolare fuori per grave infortunio"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Derby regionale, match interrotto per fuochi d'artificio"
+"note": "nessuna restrizione di pubblico"
 },
-"n_titoli": 19
+"n_titoli": 17
 }
 },
 "Asteras Tripolis|Kifisia|2026-12-06": {
@@ -28078,21 +28744,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna informazione rilevante nei titoli."
+"note": ""
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessun titolo disponibile su Kifisia."
+"note": ""
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Nessuna informazione specifica sulla partita."
+"note": ""
 },
-"n_titoli": 4
+"n_titoli": 3
 }
 },
 "Avellino|Sudtirol|2026-12-06": {
@@ -28109,25 +28775,27 @@
 "titoli": [
 1
 ],
-"fonte": "❌ PIOGGIA di infortuni last minute, due recuperi per Longo, Bisoli OUT: gli assenti della Serie B - Pianeta Serie B"
+"fonte": "❌ PIOGGIA di infortuni last minute, due recuperi per Longo, Bisoli OUT: gli assenti della Serie B - Pianeta Serie B",
+"visto": "2026-12-06",
+"memoria": true
 }
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Pioggia di infortuni last minute, Bisoli out"
+"note": "Nessuna assenza segnalata"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Mal di trasferta, dicembre intenso"
+"note": "Nessuna assenza segnalata"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Pari 1-1, gol di Mixtur e Cheddira"
+"note": "Partita regolare senza novità"
 },
 "n_titoli": 35
 }
@@ -28151,22 +28819,22 @@
 "memoria": true
 }
 ],
-"turnover": "medio",
+"turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Pecchia ritrova Bonazzoli, Luperto e Ličina; cinque non convocati"
+"note": "assenze confermate, nessun turnover"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "positivo",
-"note": "Tre vittorie consecutive, Mignani elogia i ragazzi"
+"clima": "neutro",
+"note": "nessuna assenza segnalata"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Pareggio 1-1: Dorval e Stuckler segnano allo Zini"
+"note": "partita regolare"
 },
 "n_titoli": 50
 }
@@ -28206,10 +28874,55 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna assenza chiave per Everton."
+"note": "Nessun giocatore assente per l’Everton."
 },
 "ospite": {
 "assenti": [
+{
+"nome": "Josh King",
+"ruolo": "attaccante",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+27,
+28
+],
+"fonte": "Arbeloa fumes as Fulham star King injured in unpunished horror tackle - London Evening Standard"
+},
+{
+"nome": "Sávio",
+"ruolo": "attaccante",
+"importanza": "riserva",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+26
+],
+"fonte": "Sávio out per il Tottenham contro il Fulham: nuovo infortunio al tendine del ginocchio - 懂球帝"
+},
+{
+"nome": "Emile Smith Rowe",
+"ruolo": "centrocampista",
+"importanza": "riserva",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+40
+],
+"fonte": "Emile Smith Rowe Out for Fulham vs Tottenham With Hip Injury - 懂球帝"
+},
+{
+"nome": "Oscar Bobb",
+"ruolo": "centrocampista",
+"importanza": "riserva",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+45
+],
+"fonte": "Oscar Bobb to have groin surgery, out for rest of 2026 in Fulham blow - 懂球帝"
+},
 {
 "nome": "King",
 "ruolo": "attaccante",
@@ -28219,18 +28932,7 @@
 "titoli": [
 27
 ],
-"fonte": "Arbeloa fumes as Fulham star King injured in unpunished horror tackle - London Evening Standard"
-},
-{
-"nome": "Oscar Bobb",
-"ruolo": "centrocampista",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-26
-],
-"fonte": "Oscar Bobb operato all'inguine, il Fulham lo perde per il resto del 2026 - 懂球帝",
+"fonte": "Arbeloa fumes as Fulham star King injured in unpunished horror tackle - London Evening Standard",
 "visto": "2026-12-06",
 "memoria": true
 },
@@ -28246,30 +28948,17 @@
 "fonte": "Tottenham vs Fulham injury news: nine out, Savio sidelined until late January - 懂球帝",
 "visto": "2026-12-06",
 "memoria": true
-},
-{
-"nome": "Emile Smith Rowe",
-"ruolo": "attaccante",
-"importanza": "riserva",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-32
-],
-"fonte": "Emile Smith Rowe Out for Fulham vs Tottenham With Hip Injury - 懂球帝",
-"visto": "2026-12-06",
-"memoria": true
 }
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "King non disponibile per Fulham."
+"note": "Nessun nuovo allenatore per il Fulham."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Partita regolare a Stadio di Everton."
+"note": "Partita in stadio aperto."
 },
 "n_titoli": 50
 }
@@ -28335,7 +29024,7 @@
 "certezza": "in dubbio",
 "titoli": [
 2,
-31
+39
 ],
 "fonte": "Jaissle to stay patient with Newcastle's £51m Fernandez-Pardo after heel injury - 懂球帝"
 },
@@ -28368,22 +29057,36 @@
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Un cambio confermato nella formazione. Due giocatori in dubbio per infortuni."
+"clima": "positivo",
+"note": "Rientri in vista del derby, squadra quasi al completo."
 },
 "ospite": {
 "assenti": [
 {
-"nome": "Granit Xhaka",
+"nome": "Brian Brobbey",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+27,
+45,
+49
+],
+"fonte": "Sunderland lose Brian Brobbey and Habib Diarra to injury for Newcastle derby - 懂球帝"
+},
+{
+"nome": "Habib Diarra",
 "ruolo": "centrocampista",
 "importanza": "titolare",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-41,
-50
+27,
+45,
+49
 ],
-"fonte": "Xhaka out of Sunderland's Newcastle derby as Le Bris waits on Mukiele, Brobbey and Diarra - 懂球帝"
+"fonte": "Sunderland lose Brian Brobbey and Habib Diarra to injury for Newcastle derby - 懂球帝"
 },
 {
 "nome": "Mundle",
@@ -28394,7 +29097,9 @@
 "titoli": [
 36
 ],
-"fonte": "Newcastle vs Sunderland: Joelinton doubtful, Mundle and Ballard out for Tyne-Wear derby - 懂球帝"
+"fonte": "Newcastle vs Sunderland: Joelinton doubtful, Mundle and Ballard out for Tyne-Wear derby - 懂球帝",
+"visto": "2026-12-06",
+"memoria": true
 },
 {
 "nome": "Ballard",
@@ -28405,18 +29110,20 @@
 "titoli": [
 36
 ],
-"fonte": "Newcastle vs Sunderland: Joelinton doubtful, Mundle and Ballard out for Tyne-Wear derby - 懂球帝"
+"fonte": "Newcastle vs Sunderland: Joelinton doubtful, Mundle and Ballard out for Tyne-Wear derby - 懂球帝",
+"visto": "2026-12-06",
+"memoria": true
 }
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "Crisi infortuni. Allenatore sotto pressione, futuro incerto dopo il derby."
+"note": "Nove assenze totali, squadra decimata dagli infortuni."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Derby di Tyne-Wear. Rischio squalifiche per due giocatori del Newcastle."
+"note": "Derby di Tyne-Wear, Newcastle favorita per superiorità numerica."
 },
 "n_titoli": 50
 }
@@ -32169,27 +32876,26 @@
 "ruolo": "difensore",
 "importanza": "titolare",
 "motivo": "infortunio",
-"certezza": "probabile",
+"certezza": "certo",
 "titoli": [
-8,
-9
+6
 ],
 "fonte": "Colombo operato dopo la lesione del crociato: \"Esito favorevole\", il bollettino del Genoa - Corriere dello Sport",
-"visto": "2026-12-06"
+"visto": "2026-12-07"
 }
 },
 "ospite": {
 "belghali": {
 "nome": "Belghali",
-"ruolo": "difensore",
+"ruolo": "centrocampista",
 "importanza": "titolare",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-26
+27
 ],
 "fonte": "Torino, infortunio per Belghali - Fantacalcio",
-"visto": "2026-12-06"
+"visto": "2026-12-07"
 }
 }
 },
@@ -32206,7 +32912,7 @@
 1
 ],
 "fonte": "Burnley vs Preston injury news: Broja and Lindsay out - Dave.Sport",
-"visto": "2026-12-06"
+"visto": "2026-12-07"
 },
 "liam lindsay": {
 "nome": "Liam Lindsay",
@@ -32218,27 +32924,28 @@
 1
 ],
 "fonte": "Burnley vs Preston injury news: Broja and Lindsay out - Dave.Sport",
-"visto": "2026-12-06"
+"visto": "2026-12-07"
 }
 },
 "ospite": {
-"liam lindsay": {
-"nome": "Liam Lindsay",
-"ruolo": "difensore",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-11
-],
-"fonte": "Preston face Burnley in relegation six-pointer with Lindsay out and Mills suspended - 懂球帝",
-"visto": "2026-12-06"
-},
 "stanley mills": {
 "nome": "Stanley Mills",
 "ruolo": "centrocampista",
 "importanza": "titolare",
 "motivo": "squalifica",
+"certezza": "certo",
+"titoli": [
+12,
+13
+],
+"fonte": "Preston face Burnley in relegation six-pointer with Lindsay out and Mills suspended - 懂球帝",
+"visto": "2026-12-07"
+},
+"liam lindsay": {
+"nome": "Liam Lindsay",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
 11
@@ -32285,7 +32992,20 @@
 },
 "St Pauli|Heidenheim|2026-12-06": {
 "data": "2026-12-06",
-"casa": {},
+"casa": {
+"smith": {
+"nome": "Smith",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "altro",
+"certezza": "certo",
+"titoli": [
+3
+],
+"fonte": "Smith nicht im Kader! So beginnt St. Pauli gegen Heidenheim - StPauli24",
+"visto": "2026-12-07"
+}
+},
 "ospite": {}
 },
 "Wolfsburg|Magdeburg|2026-12-06": {
@@ -32339,12 +33059,12 @@
 "ruolo": "difensore",
 "importanza": "titolare",
 "motivo": "infortunio",
-"certezza": "probabile",
+"certezza": "certo",
 "titoli": [
-28
+41
 ],
 "fonte": "Samsunspor’da Beşiktaş Maçı Öncesi Sakatlık Açıklaması: Celil Yüksel’in Durumu - Gerçek Taraf",
-"visto": "2026-12-06"
+"visto": "2026-12-07"
 }
 }
 },
@@ -32378,14 +33098,27 @@
 5
 ],
 "fonte": "La convocatoria de Osasuna ante el Elche: Moi baja por unas molestias musculares - Noticias de Navarra",
-"visto": "2026-12-06"
+"visto": "2026-12-07"
 }
 },
 "ospite": {}
 },
 "Ajax|Utrecht|2026-12-06": {
 "data": "2026-12-06",
-"casa": {},
+"casa": {
+"owen wijndal": {
+"nome": "Owen Wijndal",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+2
+],
+"fonte": "Opstelling Ajax: Míchel maakt vervanger van Owen Wijndal op linksback bekend - Voetbalzone",
+"visto": "2026-12-07"
+}
+},
 "ospite": {}
 },
 "Go Ahead Eagles|Twente|2026-12-06": {
@@ -32399,12 +33132,10 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-11,
-12,
-13
+14
 ],
-"fonte": "Zware blessure Nijstad 'kloten': Mossou ziet toch een lichtpuntje voor FC Twente - Twente Insite",
-"visto": "2026-12-06"
+"fonte": "Nieuwe details over zware knieblessure Nijstad: zoveel maanden niet inzetbaar - Twente Insite",
+"visto": "2026-12-07"
 }
 }
 },
@@ -32478,6 +33209,55 @@
 }
 },
 "ospite": {
+"josh king": {
+"nome": "Josh King",
+"ruolo": "attaccante",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+27,
+28
+],
+"fonte": "Arbeloa fumes as Fulham star King injured in unpunished horror tackle - London Evening Standard",
+"visto": "2026-12-07"
+},
+"sávio": {
+"nome": "Sávio",
+"ruolo": "attaccante",
+"importanza": "riserva",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+26
+],
+"fonte": "Sávio out per il Tottenham contro il Fulham: nuovo infortunio al tendine del ginocchio - 懂球帝",
+"visto": "2026-12-07"
+},
+"emile smith rowe": {
+"nome": "Emile Smith Rowe",
+"ruolo": "centrocampista",
+"importanza": "riserva",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+40
+],
+"fonte": "Emile Smith Rowe Out for Fulham vs Tottenham With Hip Injury - 懂球帝",
+"visto": "2026-12-07"
+},
+"oscar bobb": {
+"nome": "Oscar Bobb",
+"ruolo": "centrocampista",
+"importanza": "riserva",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+45
+],
+"fonte": "Oscar Bobb to have groin surgery, out for rest of 2026 in Fulham blow - 懂球帝",
+"visto": "2026-12-07"
+},
 "king": {
 "nome": "King",
 "ruolo": "attaccante",
@@ -32490,18 +33270,6 @@
 "fonte": "Arbeloa fumes as Fulham star King injured in unpunished horror tackle - London Evening Standard",
 "visto": "2026-12-06"
 },
-"oscar bobb": {
-"nome": "Oscar Bobb",
-"ruolo": "centrocampista",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-26
-],
-"fonte": "Oscar Bobb operato all'inguine, il Fulham lo perde per il resto del 2026 - 懂球帝",
-"visto": "2026-12-06"
-},
 "savio": {
 "nome": "Savio",
 "ruolo": "centrocampista",
@@ -32512,18 +33280,6 @@
 31
 ],
 "fonte": "Tottenham vs Fulham injury news: nine out, Savio sidelined until late January - 懂球帝",
-"visto": "2026-12-06"
-},
-"emile smith rowe": {
-"nome": "Emile Smith Rowe",
-"ruolo": "attaccante",
-"importanza": "riserva",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-32
-],
-"fonte": "Emile Smith Rowe Out for Fulham vs Tottenham With Hip Injury - 懂球帝",
 "visto": "2026-12-06"
 }
 }
@@ -32569,10 +33325,10 @@
 "certezza": "in dubbio",
 "titoli": [
 2,
-31
+39
 ],
 "fonte": "Jaissle to stay patient with Newcastle's £51m Fernandez-Pardo after heel injury - 懂球帝",
-"visto": "2026-12-06"
+"visto": "2026-12-07"
 },
 "mundle": {
 "nome": "Mundle",
@@ -32600,18 +33356,33 @@
 }
 },
 "ospite": {
-"granit xhaka": {
-"nome": "Granit Xhaka",
+"brian brobbey": {
+"nome": "Brian Brobbey",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+27,
+45,
+49
+],
+"fonte": "Sunderland lose Brian Brobbey and Habib Diarra to injury for Newcastle derby - 懂球帝",
+"visto": "2026-12-07"
+},
+"habib diarra": {
+"nome": "Habib Diarra",
 "ruolo": "centrocampista",
 "importanza": "titolare",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-41,
-50
+27,
+45,
+49
 ],
-"fonte": "Xhaka out of Sunderland's Newcastle derby as Le Bris waits on Mukiele, Brobbey and Diarra - 懂球帝",
-"visto": "2026-12-06"
+"fonte": "Sunderland lose Brian Brobbey and Habib Diarra to injury for Newcastle derby - 懂球帝",
+"visto": "2026-12-07"
 },
 "mundle": {
 "nome": "Mundle",
