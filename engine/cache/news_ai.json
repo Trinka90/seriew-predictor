@@ -28779,6 +28779,856 @@
 "n_titoli": 25
 }
 },
+"d7cb3c0008331e5dd9fa9533d81960c45d0502c0": {
+"data": "2026-12-08",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Zanimacchia",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+4
+],
+"fonte": "Benevento-Padova, convocati e probabile formazione: c'è Pastina, ancora out Zanimacchia. Moro titolare? - Padova Sport"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna info su turnover"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Nessuna assenza segnalata"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita giocata normalmente"
+},
+"n_titoli": 50
+}
+},
+"bfb2b066634596f57a6d922eec6a94fb084d4231": {
+"data": "2026-12-08",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "positivo",
+"note": "vittoria derby, entusiasmo"
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Andrea Primasso",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "squalifica",
+"certezza": "certo",
+"titoli": [
+26
+],
+"fonte": "Andrea Primasso ‘fermato’ dal Giudice Sportivo - Pisa Sporting Club"
+},
+{
+"nome": "Loyola",
+"ruolo": "centrocampista",
+"importanza": "riserva",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+40
+],
+"fonte": "Report Medico Pisa SC : Stop Per Loyola Ed Angori - - Il Pisa Siamo Noi"
+},
+{
+"nome": "Angori",
+"ruolo": "difensore",
+"importanza": "riserva",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+40
+],
+"fonte": "Report Medico Pisa SC : Stop Per Loyola Ed Angori - - Il Pisa Siamo Noi"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "sconfitta, morale basso"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "derby a porte aperte"
+},
+"n_titoli": 50
+}
+},
+"2032fddf218869c74584deca13fa3f628a80852d": {
+"data": "2026-12-08",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "tifosi protestano, risultato negativo"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "positivo",
+"note": "vittoria netta, atmosfera positiva"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "partita conclusa 1-4"
+},
+"n_titoli": 50
+}
+},
+"370989512b57808599048dc555a331bc9852a9b8": {
+"data": "2026-12-08",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna assenza segnalata"
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Sibilli",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "squalifica",
+"certezza": "certo",
+"titoli": [
+26
+],
+"fonte": "Giudice sportivo, squalificato l'attaccante Sibilli della Juve Stabia - agenzia fotospot"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "squalifica confermata"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "partita regolare"
+},
+"n_titoli": 44
+}
+},
+"f9fd3a9e5d0c302a06025ab3c3d96fb7eadd4b37": {
+"data": "2026-12-08",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Due titolari fuori per infortunio"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna assenza segnalata"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita regolare senza restrizioni"
+},
+"n_titoli": 50
+}
+},
+"e6e829a8a5f5896a1d44d9777adf0de555f2dbd2": {
+"data": "2026-12-08",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione su porte chiuse"
+},
+"n_titoli": 11
+}
+},
+"b127b18b5a2a271d54a4c857bdc49dd367658c08": {
+"data": "2026-12-08",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Hayden Carter",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "probabile",
+"titoli": [
+3
+],
+"fonte": "Blackburn Rovers predicted to rotate for Norwich with Hayden Carter set to miss out - 懂球帝"
+}
+],
+"turnover": "medio",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Rotazione difensiva prevista"
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Pelle Mattsson",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+31
+],
+"fonte": "Norwich Confirm Mattsson Absence Ahead of Blackburn Clash - Demokratis.co.id"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Assenza difensiva confermata"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessuna restrizione di pubblico"
+},
+"n_titoli": 50
+}
+},
+"b424f5f3c3de331f7f18fc377ea0901657f27c5d": {
+"data": "2026-12-08",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 6
+}
+},
+"a66b08c4b1749daa6b4f6360bd290a33d9f75614": {
+"data": "2026-12-08",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Reiss McNally",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+1
+],
+"fonte": "Liam Gibson opens up on Hartlepool United’s ambitions this season - and injury to Reiss McNally - Hartlepool Mail"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Nessuna buona notizia"
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Delap",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "squalifica",
+"certezza": "certo",
+"titoli": [
+8
+],
+"fonte": "Team news: Delap suspended as Forest make one change; Brighton make two - SSBCrack"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Assenza per squalifica"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita regolare"
+},
+"n_titoli": 8
+}
+},
+"b51dc9741f1f2f786dcbf6878908aa1dd1e81642": {
+"data": "2026-12-08",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Scott Smith",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+7
+],
+"fonte": "Barrow host Kidderminster in FA Cup second round with Scott Smith and Lewis Walker out injured - 懂球帝"
+},
+{
+"nome": "Lewis Walker",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+7
+],
+"fonte": "Barrow host Kidderminster in FA Cup second round with Scott Smith and Lewis Walker out injured - 懂球帝"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione aggiuntiva"
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Quenton Jackson",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+12
+],
+"fonte": "Pacers get bad news on Quenton Jackson injury: 'A big loss' - Yahoo Sports"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione aggiuntiva"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione aggiuntiva"
+},
+"n_titoli": 17
+}
+},
+"0b16ec1d3fa3b12d7442f199cfe859fd217bc7a1": {
+"data": "2026-12-08",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Tahith Chong",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+7
+],
+"fonte": "Millwall vs Sheffield United injury news: Tahith Chong and Romelle Donovan ruled out as Sydie Peck returns - Dave.Sport"
+},
+{
+"nome": "Romelle Donovan",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+7
+],
+"fonte": "Millwall vs Sheffield United injury news: Tahith Chong and Romelle Donovan ruled out as Sydie Peck returns - Dave.Sport"
+}
+],
+"turnover": "medio",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Assenze importanti per Millwall"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna assenza segnalata"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita regolare"
+},
+"n_titoli": 50
+}
+},
+"ae5833143cfb07c8d25b91209f1f0ad09cc3c538": {
+"data": "2026-12-08",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Jake Clarke-Salter",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+11,
+12,
+13
+],
+"fonte": "QPR injuries: Jake Clarke-Salter, Dennis Cirkin and Kwarme Poku out until January - BBC"
+},
+{
+"nome": "Dennis Cirkin",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+11,
+12,
+13
+],
+"fonte": "QPR injuries: Jake Clarke-Salter, Dennis Cirkin and Kwarme Poku out until January - BBC"
+},
+{
+"nome": "Kwarme Poku",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+11,
+12,
+13
+],
+"fonte": "QPR injuries: Jake Clarke-Salter, Dennis Cirkin and Kwarme Poku out until January - BBC"
+}
+],
+"turnover": "medio",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Triplice forfait difensivo e offensivo costringe a cambi forzati."
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "positivo",
+"note": "Squadra in forma, imbattuta da 11 partite, punta al primato."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Wolves in vetta, QPR in difficoltà per infortuni."
+},
+"n_titoli": 49
+}
+},
+"99497b7e48b9ed793fb576563112cf2dff788484": {
+"data": "2026-12-08",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 5
+}
+},
+"8e9770015c6db467d4fe654da1134669cd66c0de": {
+"data": "2026-12-08",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Tre giocatori in dubbio per la partita."
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Sconfitta 2-0 a Worthing il giorno prima."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessuna informazione specifica sulla partita."
+},
+"n_titoli": 13
+}
+},
+"6da5f1fd1e4838a65efea5ad6551ae2f6ece1152": {
+"data": "2026-12-08",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Sam Dalby",
+"ruolo": "attaccante",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+3
+],
+"fonte": "Swansea host Bolton with Dalby and Ben Davies out, Franco and Yeo face fitness tests - 懂球帝"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Swansea senza Dalby e Davies per la partita."
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Sam Dalby",
+"ruolo": "attaccante",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+3,
+29
+],
+"fonte": "Dalby injury opens door for 'forgotten man' Ryan Hardie at Bolton Wanderers - The Bolton News"
+},
+{
+"nome": "James Beadle",
+"ruolo": "portiere",
+"importanza": "titolare",
+"motivo": "squalifica",
+"certezza": "certo",
+"titoli": [
+28
+],
+"fonte": "FA Extends James Beadle Suspension After Bolton Red Card - cwibc.co.id"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Bolton senza Dalby, Sheehan e Beadle."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita in stadio aperto."
+},
+"n_titoli": 41
+}
+},
+"bd3b17fd4a3d9e584c6d390fd932c9c03d4bc750": {
+"data": "2026-12-08",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Brayann Pereira",
+"ruolo": "difensore",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+5,
+19
+],
+"fonte": "West Brom predicted XI vs Cardiff: Brayann Pereira injury forces James Morrison change - Yahoo"
+},
+{
+"nome": "Mikey Johnston",
+"ruolo": "centrocampista",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+2
+],
+"fonte": "Mikey Johnston reveals 'battle of the mind' after nine-month West Brom injury lay-off - 懂球帝"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Infortuni chiave per West Brom, rischio di rovescio."
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Infortuni difensivi, Cardiff in difficoltà."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita a porte aperte, clima neutro."
+},
+"n_titoli": 50
+}
+},
+"e9e7b8363e597e9a8bcebd492957f071eeb63ed9": {
+"data": "2026-12-08",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Callum O'Hare",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+15,
+16,
+17
+],
+"fonte": "Wrexham's Callum O'Hare out three months after ankle surgery, Josh Windass suffers setback - 懂球帝"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "positivo",
+"note": "Imbattuto in sei, difesa solida secondo Parkinson"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "positivo",
+"note": "Tre vittorie casalinghe di fila, Jones alla 500ª panchina"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Wrexham imbattuto in 6, Charlton in grande forma"
+},
+"n_titoli": 36
+}
+},
+"9a9ced5b0b697192e38944bf811e310408472fe8": {
+"data": "2026-12-08",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Ethan Laird",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+8
+],
+"fonte": "Ethan Laird out six weeks with knee injury in blow to Birmingham City - 懂球帝"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Squalifica Beadle annullata, rientro Payero, infortunio Laird."
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Marc Bola",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+31,
+32
+],
+"fonte": "Watford fitness update: Marc Bola out until February - Yahoo"
+},
+{
+"nome": "Coulibaly",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+32
+],
+"fonte": "Watford's Marc Bola Out Until February After Ankle Surgery; Coulibaly Also Sidelined - 懂球帝"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": true,
+"clima": "negativo",
+"note": "Nuovo allenatore Iordanescu, squadra in crisi, assenze difensive."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita di salvezza, rinforzi di polizia per sicurezza."
+},
+"n_titoli": 40
+}
+},
+"416c80a035923b0556cce4cd11228a1986ca686e": {
+"data": "2026-12-08",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Jarrod Bowen",
+"ruolo": "attaccante",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+4,
+5,
+7
+],
+"fonte": "Jarrod Bowen Out as West Ham Host Middlesbrough With 11 Players Missing - 懂球帝"
+},
+{
+"nome": "Edson Alvarez",
+"ruolo": "centrocampista",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+8
+],
+"fonte": "Edson Alvarez injury latest as 10 definitely ruled out of West Ham vs Middlesbrough - Yahoo Sports"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Infortuni chiave, squadra in difficoltà"
+},
+"ospite": {
+"assenti": [
+{
+"nome": "McGree",
+"ruolo": "centrocampista",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+31,
+41
+],
+"fonte": "Middlesbrough's McGree and Peart-Harris out of West Ham trip, Peart-Harris sidelined three weeks - 懂球帝"
+},
+{
+"nome": "Peart-Harris",
+"ruolo": "centrocampista",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+31
+],
+"fonte": "Middlesbrough's McGree and Peart-Harris out of West Ham trip, Peart-Harris sidelined three weeks - 懂球帝"
+},
+{
+"nome": "Aidan Morris",
+"ruolo": "centrocampista",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+29,
+41
+],
+"fonte": "Kim Hellberg confirms Aidan Morris latest with four Middlesbrough men ruled out of West Ham tie - Yahoo"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Mancanza di centrocampisti chiave"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita con infortuni chiave per entrambe le squadre"
+},
+"n_titoli": 50
+}
+},
 "_ultima": {
 "Leyton Orient|Peterboro|2026-12-01": {
 "data": "2026-12-01",
@@ -36180,20 +37030,20 @@
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "positivo",
-"note": "Nessun altro assente segnalato"
+"clima": "neutro",
+"note": "Nessuna info su turnover"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "Nessun assente indicato"
+"note": "Nessuna assenza segnalata"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Partita giocata regolarmente"
+"note": "Partita giocata normalmente"
 },
 "n_titoli": 50
 }
@@ -36206,7 +37056,7 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "positivo",
-"note": "Vittoria convincente, morale alta"
+"note": "vittoria derby, entusiasmo"
 },
 "ospite": {
 "assenti": [
@@ -36222,6 +37072,28 @@
 "fonte": "Andrea Primasso ‘fermato’ dal Giudice Sportivo - Pisa Sporting Club"
 },
 {
+"nome": "Loyola",
+"ruolo": "centrocampista",
+"importanza": "riserva",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+40
+],
+"fonte": "Report Medico Pisa SC : Stop Per Loyola Ed Angori - - Il Pisa Siamo Noi"
+},
+{
+"nome": "Angori",
+"ruolo": "difensore",
+"importanza": "riserva",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+40
+],
+"fonte": "Report Medico Pisa SC : Stop Per Loyola Ed Angori - - Il Pisa Siamo Noi"
+},
+{
 "nome": "Schiavi",
 "ruolo": "attaccante",
 "importanza": "titolare",
@@ -36230,31 +37102,7 @@
 "titoli": [
 35
 ],
-"fonte": "Serie B. Tegola Carrarese: Schiavi out, non ce la fa per il Pisa - Tuttocampo"
-},
-{
-"nome": "Loyola",
-"ruolo": "attaccante",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-36
-],
-"fonte": "Report Medico Pisa SC : Stop Per Loyola Ed Angori - - Il Pisa Siamo Noi",
-"visto": "2026-12-08",
-"memoria": true
-},
-{
-"nome": "Angori",
-"ruolo": "difensore",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-36
-],
-"fonte": "Report Medico Pisa SC : Stop Per Loyola Ed Angori - - Il Pisa Siamo Noi",
+"fonte": "Serie B. Tegola Carrarese: Schiavi out, non ce la fa per il Pisa - Tuttocampo",
 "visto": "2026-12-08",
 "memoria": true
 }
@@ -36262,12 +37110,12 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "Sconfitta recente, dubbi in rosa"
+"note": "sconfitta, morale basso"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Derby toscano di playoff"
+"note": "derby a porte aperte"
 },
 "n_titoli": 50
 }
@@ -36294,19 +37142,19 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "Vicenza delusa per sconfitta 1-4"
+"note": "tifosi protestano, risultato negativo"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "positivo",
-"note": "Mantova soddisfatta per vittoria 4-1"
+"note": "vittoria netta, atmosfera positiva"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Partita decisiva, senza restrizioni"
+"note": "partita conclusa 1-4"
 },
 "n_titoli": 50
 }
@@ -36319,7 +37167,7 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna novità rilevante"
+"note": "nessuna assenza segnalata"
 },
 "ospite": {
 "assenti": [
@@ -36337,15 +37185,15 @@
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "positivo",
+"clima": "neutro",
 "note": "squalifica confermata"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "sfida importante per entrambe le squadre"
+"note": "partita regolare"
 },
-"n_titoli": 50
+"n_titoli": 44
 }
 },
 "Viking FK|Feyenoord|2026-12-08": {
@@ -36416,29 +37264,6 @@
 "casa": {
 "assenti": [
 {
-"nome": "Di Pardo",
-"ruolo": "attaccante",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-4
-],
-"fonte": "Risentimento muscolare per Di Pardo e Verschaeren - U.C. Sampdoria"
-},
-{
-"nome": "Verschaeren",
-"ruolo": "centrocampista",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-4,
-6
-],
-"fonte": "Risentimento muscolare per Di Pardo e Verschaeren - U.C. Sampdoria"
-},
-{
 "nome": "Primasso",
 "ruolo": "difensore",
 "importanza": "titolare",
@@ -36455,7 +37280,7 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna novità rilevante"
+"note": "Due titolari fuori per infortunio"
 },
 "ospite": {
 "assenti": [],
@@ -36507,21 +37332,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione rilevante"
+"note": "nessuna informazione su assenti"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione rilevante"
+"note": "nessuna informazione su assenti"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "nessuna informazione su chiusura"
+"note": "nessuna informazione su porte chiuse"
 },
-"n_titoli": 10
+"n_titoli": 11
 }
 },
 "Aldershot|Altrincham|2026-12-08": {
@@ -36582,10 +37407,21 @@
 "turnover": "medio",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Rotazione prevista, due assenti"
+"note": "Rotazione difensiva prevista"
 },
 "ospite": {
 "assenti": [
+{
+"nome": "Pelle Mattsson",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+31
+],
+"fonte": "Norwich Confirm Mattsson Absence Ahead of Blackburn Clash - Demokratis.co.id"
+},
 {
 "nome": "Mattsson",
 "ruolo": "portiere",
@@ -36603,12 +37439,12 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna assenza confermata"
+"note": "Assenza difensiva confermata"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Partita regolare"
+"note": "Nessuna restrizione di pubblico"
 },
 "n_titoli": 50
 }
@@ -36635,7 +37471,7 @@
 "campo_neutro": false,
 "note": ""
 },
-"n_titoli": 7
+"n_titoli": 6
 }
 },
 "Harrogate|Woking|2026-12-08": {
@@ -36682,8 +37518,8 @@
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Nessuna informazione aggiuntiva"
+"clima": "negativo",
+"note": "Nessuna buona notizia"
 },
 "ospite": {
 "assenti": [
@@ -36694,22 +37530,22 @@
 "motivo": "squalifica",
 "certezza": "certo",
 "titoli": [
-9
+8
 ],
 "fonte": "Team news: Delap suspended as Forest make one change; Brighton make two - SSBCrack"
 }
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Nessuna informazione aggiuntiva"
+"clima": "negativo",
+"note": "Assenza per squalifica"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Nessuna informazione su porte chiuse"
+"note": "Partita regolare"
 },
-"n_titoli": 9
+"n_titoli": 8
 }
 },
 "Kidderminster|Carlisle|2026-12-08": {
@@ -36730,7 +37566,7 @@
 },
 {
 "nome": "Lewis Walker",
-"ruolo": "difensore",
+"ruolo": "centrocampista",
 "importanza": "titolare",
 "motivo": "infortunio",
 "certezza": "certo",
@@ -36743,7 +37579,7 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Due assenti per infortunio, nessun altro problema."
+"note": "nessuna informazione aggiuntiva"
 },
 "ospite": {
 "assenti": [
@@ -36754,7 +37590,7 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-13
+12
 ],
 "fonte": "Pacers get bad news on Quenton Jackson injury: 'A big loss' - Yahoo Sports"
 },
@@ -36774,13 +37610,13 @@
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Assenza importante per infortunio."
+"clima": "neutro",
+"note": "nessuna informazione aggiuntiva"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Partita regolare senza restrizioni."
+"note": "nessuna informazione aggiuntiva"
 },
 "n_titoli": 17
 }
@@ -36797,7 +37633,7 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-4
+7
 ],
 "fonte": "Millwall vs Sheffield United injury news: Tahith Chong and Romelle Donovan ruled out as Sydie Peck returns - Dave.Sport"
 },
@@ -36808,7 +37644,7 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-4
+7
 ],
 "fonte": "Millwall vs Sheffield United injury news: Tahith Chong and Romelle Donovan ruled out as Sydie Peck returns - Dave.Sport"
 }
@@ -36816,7 +37652,7 @@
 "turnover": "medio",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": ""
+"note": "Assenze importanti per Millwall"
 },
 "ospite": {
 "assenti": [
@@ -36863,12 +37699,12 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": ""
+"note": "Nessuna assenza segnalata"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Nessuna squalifica, solo assenze per infortuni"
+"note": "Partita regolare"
 },
 "n_titoli": 50
 }
@@ -36879,13 +37715,15 @@
 "casa": {
 "assenti": [
 {
-"nome": "Jake Clarke‑Salter",
-"ruolo": "difensore",
+"nome": "Jake Clarke-Salter",
+"ruolo": "attaccante",
 "importanza": "titolare",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-8
+11,
+12,
+13
 ],
 "fonte": "QPR injuries: Jake Clarke-Salter, Dennis Cirkin and Kwarme Poku out until January - BBC"
 },
@@ -36896,29 +37734,33 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-8
+11,
+12,
+13
 ],
 "fonte": "QPR injuries: Jake Clarke-Salter, Dennis Cirkin and Kwarme Poku out until January - BBC"
 },
 {
 "nome": "Kwarme Poku",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+11,
+12,
+13
+],
+"fonte": "QPR injuries: Jake Clarke-Salter, Dennis Cirkin and Kwarme Poku out until January - BBC"
+},
+{
+"nome": "Jake Clarke‑Salter",
 "ruolo": "difensore",
 "importanza": "titolare",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
 8
-],
-"fonte": "QPR injuries: Jake Clarke-Salter, Dennis Cirkin and Kwarme Poku out until January - BBC"
-},
-{
-"nome": "Jake Clarke-Salter",
-"ruolo": "difensore",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-2
 ],
 "fonte": "QPR injuries: Jake Clarke-Salter, Dennis Cirkin and Kwarme Poku out until January - BBC",
 "visto": "2026-12-08",
@@ -36964,10 +37806,10 @@
 "memoria": true
 }
 ],
-"turnover": "nessuno",
+"turnover": "medio",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": ""
+"note": "Triplice forfait difensivo e offensivo costringe a cambi forzati."
 },
 "ospite": {
 "assenti": [
@@ -36987,15 +37829,15 @@
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": ""
+"clima": "positivo",
+"note": "Squadra in forma, imbattuta da 11 partite, punta al primato."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "QPR colpita da triple infortuni, Wolves senza assenti"
+"note": "Wolves in vetta, QPR in difficoltà per infortuni."
 },
-"n_titoli": 50
+"n_titoli": 49
 }
 },
 "Solihull|Worthing|2026-12-08": {
@@ -37006,21 +37848,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione"
+"note": ""
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione"
+"note": ""
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "nessuna informazione"
+"note": ""
 },
-"n_titoli": 3
+"n_titoli": 5
 }
 },
 "Southend|Boston Utd|2026-12-08": {
@@ -37031,21 +37873,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna assenza confermata"
+"note": "Tre giocatori in dubbio per la partita."
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Nessuna assenza confermata"
+"clima": "negativo",
+"note": "Sconfitta 2-0 a Worthing il giorno prima."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Nessuna informazione su porte chiuse"
+"note": "Nessuna informazione specifica sulla partita."
 },
-"n_titoli": 14
+"n_titoli": 13
 }
 },
 "Swansea|Bolton|2026-12-08": {
@@ -37053,6 +37895,17 @@
 "r": {
 "casa": {
 "assenti": [
+{
+"nome": "Sam Dalby",
+"ruolo": "attaccante",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+3
+],
+"fonte": "Swansea host Bolton with Dalby and Ben Davies out, Franco and Yeo face fitness tests - 懂球帝"
+},
 {
 "nome": "Idah",
 "ruolo": "attaccante",
@@ -37070,10 +37923,22 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna novità rilevante"
+"note": "Swansea senza Dalby e Davies per la partita."
 },
 "ospite": {
 "assenti": [
+{
+"nome": "Sam Dalby",
+"ruolo": "attaccante",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+3,
+29
+],
+"fonte": "Dalby injury opens door for 'forgotten man' Ryan Hardie at Bolton Wanderers - The Bolton News"
+},
 {
 "nome": "James Beadle",
 "ruolo": "portiere",
@@ -37081,8 +37946,7 @@
 "motivo": "squalifica",
 "certezza": "certo",
 "titoli": [
-27,
-30
+28
 ],
 "fonte": "FA Extends James Beadle Suspension After Bolton Red Card - cwibc.co.id"
 },
@@ -37098,32 +37962,19 @@
 "fonte": "Mauricio Pochettino blames rushed warm-up after protests for Leny Yoro injury - The Bolton News",
 "visto": "2026-12-08",
 "memoria": true
-},
-{
-"nome": "Sam Dalby",
-"ruolo": "centrocampista",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-29
-],
-"fonte": "Dalby injury opens door for 'forgotten man' Ryan Hardie at Bolton Wanderers - The Bolton News",
-"visto": "2026-12-08",
-"memoria": true
 }
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "negativo",
-"note": "sospensione portiere"
+"clima": "neutro",
+"note": "Bolton senza Dalby, Sheehan e Beadle."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "partita regolare"
+"note": "Partita in stadio aperto."
 },
-"n_titoli": 40
+"n_titoli": 41
 }
 },
 "West Brom|Cardiff|2026-12-08": {
@@ -37134,20 +37985,31 @@
 {
 "nome": "Brayann Pereira",
 "ruolo": "difensore",
-"importanza": "titolare",
+"importanza": "stella",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
 5,
-18
+19
 ],
 "fonte": "West Brom predicted XI vs Cardiff: Brayann Pereira injury forces James Morrison change - Yahoo"
+},
+{
+"nome": "Mikey Johnston",
+"ruolo": "centrocampista",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+2
+],
+"fonte": "Mikey Johnston reveals 'battle of the mind' after nine-month West Brom injury lay-off - 懂球帝"
 }
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "Difese indebolite da infortuni"
+"note": "Infortuni chiave per West Brom, rischio di rovescio."
 },
 "ospite": {
 "assenti": [
@@ -37160,20 +38022,22 @@
 "titoli": [
 39
 ],
-"fonte": "Fish injury compounds Cardiff's defensive crisis - BBC"
+"fonte": "Fish injury compounds Cardiff's defensive crisis - BBC",
+"visto": "2026-12-08",
+"memoria": true
 }
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "Crisi difensiva"
+"note": "Infortuni difensivi, Cardiff in difficoltà."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Nessuna informazione su porte chiuse"
+"note": "Partita a porte aperte, clima neutro."
 },
-"n_titoli": 49
+"n_titoli": 50
 }
 },
 "Wrexham|Charlton|2026-12-08": {
@@ -37183,14 +38047,14 @@
 "assenti": [
 {
 "nome": "Callum O'Hare",
-"ruolo": "difensore",
+"ruolo": "centrocampista",
 "importanza": "titolare",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-19,
-21,
-23
+15,
+16,
+17
 ],
 "fonte": "Wrexham's Callum O'Hare out three months after ankle surgery, Josh Windass suffers setback - 懂球帝"
 },
@@ -37203,7 +38067,9 @@
 "titoli": [
 19
 ],
-"fonte": "Wrexham's Callum O'Hare out three months after ankle surgery, Josh Windass suffers setback - 懂球帝"
+"fonte": "Wrexham's Callum O'Hare out three months after ankle surgery, Josh Windass suffers setback - 懂球帝",
+"visto": "2026-12-08",
+"memoria": true
 },
 {
 "nome": "Davis Keillor-Dunn",
@@ -37219,24 +38085,24 @@
 "memoria": true
 }
 ],
-"turnover": "alto",
+"turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Molte assenze per infortuni"
+"clima": "positivo",
+"note": "Imbattuto in sei, difesa solida secondo Parkinson"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Nessuna novità infortuni"
+"clima": "positivo",
+"note": "Tre vittorie casalinghe di fila, Jones alla 500ª panchina"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Partita regolare senza restrizioni"
+"note": "Wrexham imbattuto in 6, Charlton in grande forma"
 },
-"n_titoli": 41
+"n_titoli": 36
 }
 },
 "AEK|Galatasaray|2026-12-08": {
@@ -37543,7 +38409,7 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-7
+8
 ],
 "fonte": "Ethan Laird out six weeks with knee injury in blow to Birmingham City - 懂球帝"
 }
@@ -37551,7 +38417,7 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "Beadle squalificato, Payero disponibile, Laird out 6 settimane."
+"note": "Squalifica Beadle annullata, rientro Payero, infortunio Laird."
 },
 "ospite": {
 "assenti": [
@@ -37562,9 +38428,10 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-30
+31,
+32
 ],
-"fonte": "Watford's Marc Bola Out Until February After Ankle Surgery; Coulibaly Also Sidelined - 懂球帝"
+"fonte": "Watford fitness update: Marc Bola out until February - Yahoo"
 },
 {
 "nome": "Coulibaly",
@@ -37573,7 +38440,7 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-30
+32
 ],
 "fonte": "Watford's Marc Bola Out Until February After Ankle Surgery; Coulibaly Also Sidelined - 懂球帝"
 }
@@ -37581,14 +38448,14 @@
 "turnover": "nessuno",
 "nuovo_allenatore": true,
 "clima": "negativo",
-"note": "Nuovo allenatore Iordanescu, squadra senza vittorie in trasferta."
+"note": "Nuovo allenatore Iordanescu, squadra in crisi, assenze difensive."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Scontro in zona retrocessione, Watford senza vittorie esterne."
+"note": "Partita di salvezza, rinforzi di polizia per sicurezza."
 },
-"n_titoli": 39
+"n_titoli": 40
 }
 },
 "Man United|RB Leipzig|2026-12-08": {
@@ -37732,6 +38599,92 @@
 "note": "Nessuna informazione su porte chiuse"
 },
 "n_titoli": 25
+}
+},
+"West Ham|Middlesbrough|2026-12-08": {
+"data": "2026-12-08",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Jarrod Bowen",
+"ruolo": "attaccante",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+4,
+5,
+7
+],
+"fonte": "Jarrod Bowen Out as West Ham Host Middlesbrough With 11 Players Missing - 懂球帝"
+},
+{
+"nome": "Edson Alvarez",
+"ruolo": "centrocampista",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+8
+],
+"fonte": "Edson Alvarez injury latest as 10 definitely ruled out of West Ham vs Middlesbrough - Yahoo Sports"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Infortuni chiave, squadra in difficoltà"
+},
+"ospite": {
+"assenti": [
+{
+"nome": "McGree",
+"ruolo": "centrocampista",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+31,
+41
+],
+"fonte": "Middlesbrough's McGree and Peart-Harris out of West Ham trip, Peart-Harris sidelined three weeks - 懂球帝"
+},
+{
+"nome": "Peart-Harris",
+"ruolo": "centrocampista",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+31
+],
+"fonte": "Middlesbrough's McGree and Peart-Harris out of West Ham trip, Peart-Harris sidelined three weeks - 懂球帝"
+},
+{
+"nome": "Aidan Morris",
+"ruolo": "centrocampista",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+29,
+41
+],
+"fonte": "Kim Hellberg confirms Aidan Morris latest with four Middlesbrough men ruled out of West Ham tie - Yahoo"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Mancanza di centrocampisti chiave"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita con infortuni chiave per entrambe le squadre"
+},
+"n_titoli": 50
 }
 }
 },
@@ -41889,6 +42842,30 @@
 "fonte": "Andrea Primasso ‘fermato’ dal Giudice Sportivo - Pisa Sporting Club",
 "visto": "2026-12-08"
 },
+"loyola": {
+"nome": "Loyola",
+"ruolo": "centrocampista",
+"importanza": "riserva",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+40
+],
+"fonte": "Report Medico Pisa SC : Stop Per Loyola Ed Angori - - Il Pisa Siamo Noi",
+"visto": "2026-12-08"
+},
+"angori": {
+"nome": "Angori",
+"ruolo": "difensore",
+"importanza": "riserva",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+40
+],
+"fonte": "Report Medico Pisa SC : Stop Per Loyola Ed Angori - - Il Pisa Siamo Noi",
+"visto": "2026-12-08"
+},
 "schiavi": {
 "nome": "Schiavi",
 "ruolo": "attaccante",
@@ -41899,30 +42876,6 @@
 35
 ],
 "fonte": "Serie B. Tegola Carrarese: Schiavi out, non ce la fa per il Pisa - Tuttocampo",
-"visto": "2026-12-08"
-},
-"loyola": {
-"nome": "Loyola",
-"ruolo": "attaccante",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-36
-],
-"fonte": "Report Medico Pisa SC : Stop Per Loyola Ed Angori - - Il Pisa Siamo Noi",
-"visto": "2026-12-08"
-},
-"angori": {
-"nome": "Angori",
-"ruolo": "difensore",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-36
-],
-"fonte": "Report Medico Pisa SC : Stop Per Loyola Ed Angori - - Il Pisa Siamo Noi",
 "visto": "2026-12-08"
 }
 }
@@ -41989,31 +42942,6 @@
 "Sampdoria|Modena|2026-12-08": {
 "data": "2026-12-08",
 "casa": {
-"di pardo": {
-"nome": "Di Pardo",
-"ruolo": "attaccante",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-4
-],
-"fonte": "Risentimento muscolare per Di Pardo e Verschaeren - U.C. Sampdoria",
-"visto": "2026-12-08"
-},
-"verschaeren": {
-"nome": "Verschaeren",
-"ruolo": "centrocampista",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-4,
-6
-],
-"fonte": "Risentimento muscolare per Di Pardo e Verschaeren - U.C. Sampdoria",
-"visto": "2026-12-08"
-},
 "primasso": {
 "nome": "Primasso",
 "ruolo": "difensore",
@@ -42093,6 +43021,18 @@
 }
 },
 "ospite": {
+"pelle mattsson": {
+"nome": "Pelle Mattsson",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+31
+],
+"fonte": "Norwich Confirm Mattsson Absence Ahead of Blackburn Clash - Demokratis.co.id",
+"visto": "2026-12-08"
+},
 "mattsson": {
 "nome": "Mattsson",
 "ruolo": "portiere",
@@ -42141,7 +43081,7 @@
 "motivo": "squalifica",
 "certezza": "certo",
 "titoli": [
-9
+8
 ],
 "fonte": "Team news: Delap suspended as Forest make one change; Brighton make two - SSBCrack",
 "visto": "2026-12-08"
@@ -42165,7 +43105,7 @@
 },
 "lewis walker": {
 "nome": "Lewis Walker",
-"ruolo": "difensore",
+"ruolo": "centrocampista",
 "importanza": "titolare",
 "motivo": "infortunio",
 "certezza": "certo",
@@ -42184,7 +43124,7 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-13
+12
 ],
 "fonte": "Pacers get bad news on Quenton Jackson injury: 'A big loss' - Yahoo Sports",
 "visto": "2026-12-08"
@@ -42213,7 +43153,7 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-4
+7
 ],
 "fonte": "Millwall vs Sheffield United injury news: Tahith Chong and Romelle Donovan ruled out as Sydie Peck returns - Dave.Sport",
 "visto": "2026-12-08"
@@ -42225,7 +43165,7 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-4
+7
 ],
 "fonte": "Millwall vs Sheffield United injury news: Tahith Chong and Romelle Donovan ruled out as Sydie Peck returns - Dave.Sport",
 "visto": "2026-12-08"
@@ -42273,14 +43213,16 @@
 "QPR|Wolves|2026-12-08": {
 "data": "2026-12-08",
 "casa": {
-"jake clarke‑salter": {
-"nome": "Jake Clarke‑Salter",
-"ruolo": "difensore",
+"jake clarke-salter": {
+"nome": "Jake Clarke-Salter",
+"ruolo": "attaccante",
 "importanza": "titolare",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-8
+11,
+12,
+13
 ],
 "fonte": "QPR injuries: Jake Clarke-Salter, Dennis Cirkin and Kwarme Poku out until January - BBC",
 "visto": "2026-12-08"
@@ -42292,31 +43234,35 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-8
+11,
+12,
+13
 ],
 "fonte": "QPR injuries: Jake Clarke-Salter, Dennis Cirkin and Kwarme Poku out until January - BBC",
 "visto": "2026-12-08"
 },
 "kwarme poku": {
 "nome": "Kwarme Poku",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+11,
+12,
+13
+],
+"fonte": "QPR injuries: Jake Clarke-Salter, Dennis Cirkin and Kwarme Poku out until January - BBC",
+"visto": "2026-12-08"
+},
+"jake clarke‑salter": {
+"nome": "Jake Clarke‑Salter",
 "ruolo": "difensore",
 "importanza": "titolare",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
 8
-],
-"fonte": "QPR injuries: Jake Clarke-Salter, Dennis Cirkin and Kwarme Poku out until January - BBC",
-"visto": "2026-12-08"
-},
-"jake clarke-salter": {
-"nome": "Jake Clarke-Salter",
-"ruolo": "difensore",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-2
 ],
 "fonte": "QPR injuries: Jake Clarke-Salter, Dennis Cirkin and Kwarme Poku out until January - BBC",
 "visto": "2026-12-08"
@@ -42386,6 +43332,18 @@
 "Swansea|Bolton|2026-12-08": {
 "data": "2026-12-08",
 "casa": {
+"sam dalby": {
+"nome": "Sam Dalby",
+"ruolo": "attaccante",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+3
+],
+"fonte": "Swansea host Bolton with Dalby and Ben Davies out, Franco and Yeo face fitness tests - 懂球帝",
+"visto": "2026-12-08"
+},
 "idah": {
 "nome": "Idah",
 "ruolo": "attaccante",
@@ -42400,6 +43358,19 @@
 }
 },
 "ospite": {
+"sam dalby": {
+"nome": "Sam Dalby",
+"ruolo": "attaccante",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+3,
+29
+],
+"fonte": "Dalby injury opens door for 'forgotten man' Ryan Hardie at Bolton Wanderers - The Bolton News",
+"visto": "2026-12-08"
+},
 "james beadle": {
 "nome": "James Beadle",
 "ruolo": "portiere",
@@ -42407,8 +43378,7 @@
 "motivo": "squalifica",
 "certezza": "certo",
 "titoli": [
-27,
-30
+28
 ],
 "fonte": "FA Extends James Beadle Suspension After Bolton Red Card - cwibc.co.id",
 "visto": "2026-12-08"
@@ -42424,18 +43394,6 @@
 ],
 "fonte": "Mauricio Pochettino blames rushed warm-up after protests for Leny Yoro injury - The Bolton News",
 "visto": "2026-12-08"
-},
-"sam dalby": {
-"nome": "Sam Dalby",
-"ruolo": "centrocampista",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-29
-],
-"fonte": "Dalby injury opens door for 'forgotten man' Ryan Hardie at Bolton Wanderers - The Bolton News",
-"visto": "2026-12-08"
 }
 }
 },
@@ -42445,14 +43403,26 @@
 "brayann pereira": {
 "nome": "Brayann Pereira",
 "ruolo": "difensore",
-"importanza": "titolare",
+"importanza": "stella",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
 5,
-18
+19
 ],
 "fonte": "West Brom predicted XI vs Cardiff: Brayann Pereira injury forces James Morrison change - Yahoo",
+"visto": "2026-12-08"
+},
+"mikey johnston": {
+"nome": "Mikey Johnston",
+"ruolo": "centrocampista",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+2
+],
+"fonte": "Mikey Johnston reveals 'battle of the mind' after nine-month West Brom injury lay-off - 懂球帝",
 "visto": "2026-12-08"
 }
 },
@@ -42476,14 +43446,14 @@
 "casa": {
 "callum o'hare": {
 "nome": "Callum O'Hare",
-"ruolo": "difensore",
+"ruolo": "centrocampista",
 "importanza": "titolare",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-19,
-21,
-23
+15,
+16,
+17
 ],
 "fonte": "Wrexham's Callum O'Hare out three months after ankle surgery, Josh Windass suffers setback - 懂球帝",
 "visto": "2026-12-08"
@@ -42736,7 +43706,7 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-7
+8
 ],
 "fonte": "Ethan Laird out six weeks with knee injury in blow to Birmingham City - 懂球帝",
 "visto": "2026-12-08"
@@ -42750,9 +43720,10 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-30
+31,
+32
 ],
-"fonte": "Watford's Marc Bola Out Until February After Ankle Surgery; Coulibaly Also Sidelined - 懂球帝",
+"fonte": "Watford fitness update: Marc Bola out until February - Yahoo",
 "visto": "2026-12-08"
 },
 "coulibaly": {
@@ -42762,7 +43733,7 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-30
+32
 ],
 "fonte": "Watford's Marc Bola Out Until February After Ankle Surgery; Coulibaly Also Sidelined - 懂球帝",
 "visto": "2026-12-08"
@@ -42852,6 +43823,77 @@
 }
 },
 "ospite": {}
+},
+"West Ham|Middlesbrough|2026-12-08": {
+"data": "2026-12-08",
+"casa": {
+"jarrod bowen": {
+"nome": "Jarrod Bowen",
+"ruolo": "attaccante",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+4,
+5,
+7
+],
+"fonte": "Jarrod Bowen Out as West Ham Host Middlesbrough With 11 Players Missing - 懂球帝",
+"visto": "2026-12-08"
+},
+"edson alvarez": {
+"nome": "Edson Alvarez",
+"ruolo": "centrocampista",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+8
+],
+"fonte": "Edson Alvarez injury latest as 10 definitely ruled out of West Ham vs Middlesbrough - Yahoo Sports",
+"visto": "2026-12-08"
+}
+},
+"ospite": {
+"mcgree": {
+"nome": "McGree",
+"ruolo": "centrocampista",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+31,
+41
+],
+"fonte": "Middlesbrough's McGree and Peart-Harris out of West Ham trip, Peart-Harris sidelined three weeks - 懂球帝",
+"visto": "2026-12-08"
+},
+"peart-harris": {
+"nome": "Peart-Harris",
+"ruolo": "centrocampista",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+31
+],
+"fonte": "Middlesbrough's McGree and Peart-Harris out of West Ham trip, Peart-Harris sidelined three weeks - 懂球帝",
+"visto": "2026-12-08"
+},
+"aidan morris": {
+"nome": "Aidan Morris",
+"ruolo": "centrocampista",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+29,
+41
+],
+"fonte": "Kim Hellberg confirms Aidan Morris latest with four Middlesbrough men ruled out of West Ham tie - Yahoo",
+"visto": "2026-12-08"
+}
+}
 }
 }
 }
