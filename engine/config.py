@@ -14,15 +14,16 @@ FIXTURES_URL = "https://www.football-data.co.uk/fixtures.csv"
 FIXTURES_FALLBACK_URL = "https://fixturedownload.com/feed/json/{slug}-2026"
 
 # Campionati: codice football-data.co.uk -> info. "fd" = slug fixturedownload (calendario completo)
+# Serie B e 2. Bundesliga non esistono su fixturedownload (404): calendario da football-data + ESPN
 LEAGUES = {
     "I1":  {"nome": "Serie A",          "flag": "🇮🇹", "giornate": 38, "fd": "serie-a", "espn": "ita.1"},
-    "I2":  {"nome": "Serie B",          "flag": "🇮🇹", "giornate": 38, "fd": "serie-b", "espn": "ita.2"},
+    "I2":  {"nome": "Serie B",          "flag": "🇮🇹", "giornate": 38, "fd": None, "espn": "ita.2"},
     "E0":  {"nome": "Premier League",   "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿", "giornate": 38, "fd": "epl", "espn": "eng.1"},
     "E1":  {"nome": "Championship",     "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿", "giornate": 46, "fd": "championship", "espn": "eng.2"},
     "SP1": {"nome": "La Liga",          "flag": "🇪🇸", "giornate": 38, "fd": "la-liga", "espn": "esp.1"},
     "SP2": {"nome": "Segunda División", "flag": "🇪🇸", "giornate": 42, "fd": None, "espn": "esp.2"},
     "D1":  {"nome": "Bundesliga",       "flag": "🇩🇪", "giornate": 34, "fd": "bundesliga", "espn": "ger.1"},
-    "D2":  {"nome": "2. Bundesliga",    "flag": "🇩🇪", "giornate": 34, "fd": "2-bundesliga", "espn": "ger.2"},
+    "D2":  {"nome": "2. Bundesliga",    "flag": "🇩🇪", "giornate": 34, "fd": None, "espn": "ger.2"},
     "F1":  {"nome": "Ligue 1",          "flag": "🇫🇷", "giornate": 34, "fd": "ligue-1", "espn": "fra.1"},
     "F2":  {"nome": "Ligue 2",          "flag": "🇫🇷", "giornate": 34, "fd": None, "espn": "fra.2"},
     "N1":  {"nome": "Eredivisie",       "flag": "🇳🇱", "giornate": 34, "fd": "eredivisie", "espn": "ned.1"},

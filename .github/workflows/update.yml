@@ -31,7 +31,7 @@ jobs:
     outputs:
       go: ${{ steps.c.outputs.go }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           ref: main
           sparse-checkout: docs/data/meta.json
@@ -68,11 +68,11 @@ jobs:
     environment:
       name: github-pages
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           ref: main          # sempre l'ultima versione, anche se il giro era in coda
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
           cache: pip

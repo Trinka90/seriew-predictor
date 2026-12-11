@@ -18,7 +18,7 @@ from urllib.parse import quote_plus
 import requests
 
 import config as C
-from data_sources import _get, _parse_rss, _pubdate, tag_text
+from data_sources import _get, _parse_rss, _pubdate, tag_text, gnews_get, GoogleNewsBlocked, _gnews
 
 # Fornitori IA in ordine di preferenza: si usa il primo con la chiave impostata.
 # Groq e OpenRouter hanno piani GRATUITI (nessuna carta di credito).
@@ -38,7 +38,7 @@ PROVIDER = ACTIVE[0] if ACTIVE else None
 API_KEY = os.environ.get(PROVIDER["env"], "") if PROVIDER else ""
 MAX_CALLS = int(os.environ.get("NEWS_AI_MAX_CALLS", "70"))   # per giro: resta nei limiti gratuiti
 AI_BUDGET_MIN = float(os.environ.get("NEWS_AI_MINUTES", "15"))     # tempo massimo per l'analisi IA
-FETCH_BUDGET_MIN = 6                                              # tempo massimo per scaricare i titoli
+FETCH_BUDGET_MIN = 9                                              # tempo massimo per scaricare i titoli
 _deadline = [float("inf")]
 _failures = {}        # errori consecutivi per fornitore: dopo 3 il fornitore viene saltato in questo giro
 _used = {}            # fornitore -> chiamate riuscite
@@ -144,7 +144,7 @@ def fetch_targeted(con, teams_by_league):
                 url = (f"https://news.google.com/rss/search?q={quote_plus(q.format(t=team))}"
                        f"&hl={hl}&gl={gl}&ceid={quote_plus(ceid)}")
                 try:
-                    for title, link, pub, src in _parse_rss(_get(url).content):
+                    for title, link, pub, src in _parse_rss(gnews_get(url).content):
                         d = _pubdate(pub)
                         if d and d < cutoff:
                             continue
@@ -152,9 +152,13 @@ def fetch_targeted(con, teams_by_league):
                                     (link, team, title.strip(), src or "Google News",
                                      (d or dt.date.today()).isoformat(), ",".join(tag_text(title))))
                         n += 1
+                except GoogleNewsBlocked as e:
+                    if _gnews["off"]:
+                        con.commit()
+                        return n
+                    print(f"  [!] news {team}: {e}")
                 except Exception as e:
                     print(f"  [!] news {team}: {e}")
-                time.sleep(0.2)
     con.commit()
     return n
 

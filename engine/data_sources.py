@@ -35,6 +35,40 @@ def _get(url, **kw):
     return r
 
 
+# --- Google News: limita il ritmo per non prendere 429 (Too Many Requests) ---------------------
+# Una richiesta ogni GNEWS_INTERVAL secondi; su 429 aspetta e riprova; dopo GNEWS_MAX_429 rifiuti di fila
+# smette di chiamare Google News per il resto del giro (inutile insistere, si riprova al giro dopo).
+GNEWS_INTERVAL = 1.2
+GNEWS_MAX_429 = 6
+_gnews = {"last": 0.0, "fail": 0, "off": False}
+
+
+class GoogleNewsBlocked(Exception):
+    pass
+
+
+def gnews_get(url):
+    if _gnews["off"]:
+        raise GoogleNewsBlocked("Google News sospeso per questo giro (troppi 429)")
+    for wait in (0, 8, 25):
+        if wait:
+            time.sleep(wait)
+        gap = time.time() - _gnews["last"]
+        if gap < GNEWS_INTERVAL:
+            time.sleep(GNEWS_INTERVAL - gap)
+        _gnews["last"] = time.time()
+        r = requests.get(url, headers=C.HEADERS, timeout=30)
+        if r.status_code != 429:
+            r.raise_for_status()
+            _gnews["fail"] = 0
+            return r
+    _gnews["fail"] += 1
+    if _gnews["fail"] >= GNEWS_MAX_429:
+        _gnews["off"] = True
+        print("  [!] Google News: troppi 429, salto le altre ricerche in questo giro")
+    raise GoogleNewsBlocked("429 Too Many Requests")
+
+
 def _csv(url):
     txt = _get(url).content.decode("utf-8-sig", errors="replace")
     df = pd.read_csv(io.StringIO(txt), on_bad_lines="skip")
@@ -347,6 +381,11 @@ def update_news(con=None, teams=None):
         teams = sorted({r[0] for r in con.execute(
             "SELECT DISTINCT home FROM matches WHERE league='I1' AND season=?", (C.CURRENT_SEASON,))} |
             {t for row in con.execute("SELECT home, away FROM fixtures WHERE date<=?", (horizon,)) for t in row})
+    # Ricerca generica "squadra calcio serie A" solo per le italiane: per le straniere era inutile
+    # (titoli in italiano quasi assenti) e raddoppiava le chiamate, causando i 429.
+    # Le straniere hanno già le ricerche mirate nella loro lingua (news_ai.fetch_targeted).
+    ita = {r[0] for r in con.execute("SELECT DISTINCT home FROM matches WHERE league IN ('I1','I2')")}
+    gteams = [t for t in teams if t in ita]
     cutoff = dt.date.today() - dt.timedelta(days=C.NEWS_DAYS)
     n = 0
 
@@ -360,15 +399,18 @@ def update_news(con=None, teams=None):
                      ",".join(tag_text(title))))
         n += 1
 
-    for team in teams:
+    for team in gteams:
         url = C.GOOGLE_NEWS_RSS.format(q=quote_plus(news_query(team) + " serie A"))
         try:
-            for title, link, pub, src in _parse_rss(_get(url).content):
+            for title, link, pub, src in _parse_rss(gnews_get(url).content):
                 if teams_in_text(title, [team]):
                     store(team, title, link, pub, src or "Google News")
+        except GoogleNewsBlocked as e:
+            if _gnews["off"]:
+                break
+            print(f"  [!] news {team}: {e}")
         except Exception as e:
             print(f"  [!] news {team}: {e}")
-        time.sleep(0.2)
 
     for feed in C.EXTRA_RSS:
         try:
