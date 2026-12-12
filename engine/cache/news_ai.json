@@ -37883,6 +37883,711 @@
 "n_titoli": 13
 }
 },
+"7bea10d0c6ff0d578ecee29421e6d3c4cc4aea4f": {
+"data": "2026-12-12",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione su assenti o rotazioni"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione su assenti o rotazioni"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita senza indicazioni di restrizioni"
+},
+"n_titoli": 25
+}
+},
+"d8d7b7096c5840489949f7103c936a4cec74f6d1": {
+"data": "2026-12-12",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 11
+}
+},
+"c521c5dc239167634b7f968d5dbba00c275170ce": {
+"data": "2026-12-12",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 5
+}
+},
+"26776e5ccfa8806597dfffa584d211c0d5cb1bc0": {
+"data": "2026-12-12",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione sugli assenti"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione sugli assenti"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione su porte chiuse"
+},
+"n_titoli": 6
+}
+},
+"041300c2befdb79df5f7a04740ffff4dce0e1475": {
+"data": "2026-12-12",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "assenza difensore per infortunio"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione su porte chiuse"
+},
+"n_titoli": 15
+}
+},
+"20da5ac0e893a17f9673e0a4fd80c0cd319dec0f": {
+"data": "2026-12-12",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Offiah",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+5
+],
+"fonte": "Preston v Middlesbrough injury news: Offiah adds to blows - Dave.Sport"
+}
+],
+"turnover": "medio",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Preston afflitta da molte assenze per infortuni"
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Will Lankshear",
+"ruolo": "attaccante",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+27,
+31
+],
+"fonte": "Middlesbrough: Will Lankshear set to miss Christmas fixtures with hamstring injury - BBC"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Middlesbrough perde tre titolari per infortuni"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita con molte assenze da entrambe le parti"
+},
+"n_titoli": 50
+}
+},
+"4f3d4a27f7786ec65b1fa023c5a8c3ed34a6fc7f": {
+"data": "2026-12-12",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Harry Clarke-Salter",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+17
+],
+"fonte": "QPR lose Clarke-Salter, Cirkin and Poku to injury until after New Year before Wolves - 懂球帝"
+},
+{
+"nome": "Mikael Cirkin",
+"ruolo": "centrocampista",
+"importanza": "riserva",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+17
+],
+"fonte": "QPR lose Clarke-Salter, Cirkin and Poku to injury until after New Year before Wolves - 懂球帝"
+},
+{
+"nome": "Kelechi Poku",
+"ruolo": "attaccante",
+"importanza": "riserva",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+17
+],
+"fonte": "QPR lose Clarke-Salter, Cirkin and Poku to injury until after New Year before Wolves - 懂球帝"
+},
+{
+"nome": "James Dunne",
+"ruolo": "difensore",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+20
+],
+"fonte": "Injured QPR captain Dunne to see specialist - West London Sport"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Numerosi infortuni chiave per QPR"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Maamma fuori per infortunio"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessuna restrizione di pubblico"
+},
+"n_titoli": 50
+}
+},
+"9eab83b8d468ff6699c68ac717cf838ca79f3e54": {
+"data": "2026-12-12",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna novità rilevante"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna novità rilevante"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "partita regolare senza particolari"
+},
+"n_titoli": 23
+}
+},
+"daca881758b199f59549f107228c50205b64aad4": {
+"data": "2026-12-12",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Moussa Soumare",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+2
+],
+"fonte": "Stoke City vs West Brom: eight players out as Soumare and Price miss Championship clash - 懂球帝"
+},
+{
+"nome": "James Price",
+"ruolo": "difensore",
+"importanza": "riserva",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+2
+],
+"fonte": "Stoke City vs West Brom: eight players out as Soumare and Price miss Championship clash - 懂球帝"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Due assenti per infortuni, squadra comunque competitiva"
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Toby Collyer",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+29,
+33,
+34
+],
+"fonte": "West Brom boss James Morrison provides Toby Collyer and Brayann Pereira injury latest - Express and Star"
+},
+{
+"nome": "Brayann Pereira",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+29,
+43,
+44
+],
+"fonte": "West Brom boss James Morrison provides Toby Collyer and Brayann Pereira injury latest - Express and Star"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Infortuni colpiscono la rosa, impatto significativo"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita regolare, nessuna restrizione"
+},
+"n_titoli": 50
+}
+},
+"218df678148110cd80b64540efce2ddf06b74a19": {
+"data": "2026-12-12",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 13
+}
+},
+"1a51ae42195c3f92612cac2a0db0f1ada0f0e4ff": {
+"data": "2026-12-12",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione su porte chiuse"
+},
+"n_titoli": 38
+}
+},
+"66f02066056bd62aeeae7960420269729b389aec": {
+"data": "2026-12-12",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione rilevante"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione rilevante"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione rilevante"
+},
+"n_titoli": 21
+}
+},
+"4021cb7dee3a1c01c63cf16d4557c9ae239d8914": {
+"data": "2026-12-12",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Manu Sánchez",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+2
+],
+"fonte": "El Levante anuncia la última hora de Manu Sánchez tras su grave lesión - Comuniate"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Infortunio grave di Manu Sánchez"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna novità"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita regolare"
+},
+"n_titoli": 6
+}
+},
+"0e2501677e04000fdebedb2fc15001b86504880a": {
+"data": "2026-12-12",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Mahamadou Diawara",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+2,
+3
+],
+"fonte": "Red Star FC 93 - Énorme coup dur et vilaine blessure pour Mahamadou Diawara, prêté par l'OL - MadeInGones"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessuna informazione aggiuntiva"
+},
+"n_titoli": 5
+}
+},
+"213f55b229c8dafe628653dee5eb3e70ee439d9d": {
+"data": "2026-12-12",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Cagliari sotto pressione per punti"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "positivo",
+"note": "Venezia vuole punti in trasferta"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Sfida di salvezza"
+},
+"n_titoli": 42
+}
+},
+"bf19ae1c3dd61ff3a0acd84276d7cfbfffa67a90": {
+"data": "2026-12-12",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Sorrentino",
+"ruolo": "portiere",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+2,
+7
+],
+"fonte": "Juve Stabia-Padova, convocati e probabile formazione: si ferma anche Sorrentino, ci sono Barreca e Lo Biundo - Padova Sport"
+}
+],
+"turnover": "medio",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Assenze per infortuni chiave"
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Dellavalle",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+28,
+46
+],
+"fonte": "INFERMERIA PADOVA | Nuova lesione muscolare per Dellavalle, intervento chirurgico per Caprari - TgBiancoscudato"
+},
+{
+"nome": "Caprari",
+"ruolo": "attaccante",
+"importanza": "riserva",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+28
+],
+"fonte": "INFERMERIA PADOVA | Nuova lesione muscolare per Dellavalle, intervento chirurgico per Caprari - TgBiancoscudato"
+},
+{
+"nome": "Zanimacchia",
+"ruolo": "centrocampista",
+"importanza": "riserva",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+30
+],
+"fonte": "Benevento-Padova, convocati e probabile formazione: c'è Pastina, ancora out Zanimacchia. Moro titolare? - Padova Sport"
+}
+],
+"turnover": "medio",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Diversi infortuni limitano la rosa"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita decisiva per la salvezza"
+},
+"n_titoli": 50
+}
+},
+"54001b6015edaa01c9bace9ec200768f995a831c": {
+"data": "2026-12-12",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Bragantini",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+4
+],
+"fonte": "Video: Calcio, Bragantini infortunato saluta il 2026. Il Mantova recupera Ruocco, Tomasevic e Spinaccè - Telemantova"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "positivo",
+"note": "Squadra in buona forma, pochi assenti"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna novità rilevante"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita regolare senza restrizioni"
+},
+"n_titoli": 50
+}
+},
+"8398cb9a450d4e0d32f93ec72cae2695d35b0724": {
+"data": "2026-12-12",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": true,
+"clima": "negativo",
+"note": "Bianco esonerato, Veloso ad interim per la partita"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "positivo",
+"note": "Terzo posto da difendere, quasi tutta la rosa disponibile"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Ascoli cerca di sfatare tabù di 33 anni a Pisa"
+},
+"n_titoli": 50
+}
+},
+"641e9c5119b912d0d5ce48751c76f17e66593997": {
+"data": "2026-12-12",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 13
+}
+},
+"2375b522e63aa59c16f8e90847a04d7e77de7e7e": {
+"data": "2026-12-12",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione su porte chiuse"
+},
+"n_titoli": 19
+}
+},
 "_ultima": {
 "Leyton Orient|Peterboro|2026-12-01": {
 "data": "2026-12-01",
@@ -49585,7 +50290,7 @@
 "campo_neutro": false,
 "note": ""
 },
-"n_titoli": 12
+"n_titoli": 11
 }
 },
 "Holstein Kiel|Hannover|2026-12-12": {
@@ -49596,21 +50301,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione su assenze"
+"note": ""
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione su assenze"
+"note": ""
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "nessuna informazione su porte chiuse"
+"note": ""
 },
-"n_titoli": 6
+"n_titoli": 5
 }
 },
 "Burton|Reading|2026-12-12": {
@@ -49635,7 +50340,7 @@
 "campo_neutro": false,
 "note": "nessuna informazione su porte chiuse"
 },
-"n_titoli": 5
+"n_titoli": 6
 }
 },
 "Chesterfield|Grimsby|2026-12-12": {
@@ -49646,21 +50351,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna novità rilevante"
+"note": "assenza difensore per infortunio"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna novità rilevante"
+"note": ""
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "partita regolare"
+"note": "nessuna informazione su porte chiuse"
 },
-"n_titoli": 14
+"n_titoli": 15
 }
 },
 "Preston|Middlesbrough|2026-12-12": {
@@ -49670,16 +50375,14 @@
 "assenti": [
 {
 "nome": "Offiah",
-"ruolo": "attaccante",
+"ruolo": "difensore",
 "importanza": "titolare",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
 5
 ],
-"fonte": "Preston v Middlesbrough injury news: Offiah adds to blows - Dave.Sport",
-"visto": "2026-12-11",
-"memoria": true
+"fonte": "Preston v Middlesbrough injury news: Offiah adds to blows - Dave.Sport"
 },
 {
 "nome": "Callum Lang",
@@ -49708,10 +50411,10 @@
 "memoria": true
 }
 ],
-"turnover": "nessuno",
+"turnover": "medio",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "Infortuni limitano la rosa, clima negativo"
+"note": "Preston afflitta da molte assenze per infortuni"
 },
 "ospite": {
 "assenti": [
@@ -49722,8 +50425,7 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-26,
-30,
+27,
 31
 ],
 "fonte": "Middlesbrough: Will Lankshear set to miss Christmas fixtures with hamstring injury - BBC"
@@ -49737,7 +50439,9 @@
 "titoli": [
 36
 ],
-"fonte": "Middlesbrough make three changes as Arfsten, Morris and Castledine start; Phillips injured - 懂球帝"
+"fonte": "Middlesbrough make three changes as Arfsten, Morris and Castledine start; Phillips injured - 懂球帝",
+"visto": "2026-12-12",
+"memoria": true
 },
 {
 "nome": "Tom Phillips",
@@ -49821,12 +50525,12 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "Colpo in attacco con Lankshear fuori, clima negativo"
+"note": "Middlesbrough perde tre titolari per infortuni"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Partita importante per la classifica"
+"note": "Partita con molte assenze da entrambe le parti"
 },
 "n_titoli": 50
 }
@@ -49837,6 +50541,50 @@
 "casa": {
 "assenti": [
 {
+"nome": "Harry Clarke-Salter",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+17
+],
+"fonte": "QPR lose Clarke-Salter, Cirkin and Poku to injury until after New Year before Wolves - 懂球帝"
+},
+{
+"nome": "Mikael Cirkin",
+"ruolo": "centrocampista",
+"importanza": "riserva",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+17
+],
+"fonte": "QPR lose Clarke-Salter, Cirkin and Poku to injury until after New Year before Wolves - 懂球帝"
+},
+{
+"nome": "Kelechi Poku",
+"ruolo": "attaccante",
+"importanza": "riserva",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+17
+],
+"fonte": "QPR lose Clarke-Salter, Cirkin and Poku to injury until after New Year before Wolves - 懂球帝"
+},
+{
+"nome": "James Dunne",
+"ruolo": "difensore",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+20
+],
+"fonte": "Injured QPR captain Dunne to see specialist - West London Sport"
+},
+{
 "nome": "Cirkin",
 "ruolo": "centrocampista",
 "importanza": "titolare",
@@ -49845,7 +50593,9 @@
 "titoli": [
 17
 ],
-"fonte": "QPR lose Clarke-Salter, Cirkin and Poku to injury until after New Year before Wolves - 懂球帝"
+"fonte": "QPR lose Clarke-Salter, Cirkin and Poku to injury until after New Year before Wolves - 懂球帝",
+"visto": "2026-12-12",
+"memoria": true
 },
 {
 "nome": "Poku",
@@ -49856,7 +50606,9 @@
 "titoli": [
 17
 ],
-"fonte": "QPR lose Clarke-Salter, Cirkin and Poku to injury until after New Year before Wolves - 懂球帝"
+"fonte": "QPR lose Clarke-Salter, Cirkin and Poku to injury until after New Year before Wolves - 懂球帝",
+"visto": "2026-12-12",
+"memoria": true
 },
 {
 "nome": "Jake Clarke-Salter",
@@ -49969,7 +50721,7 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "Tripla squalifica per titolari chiave"
+"note": "Numerosi infortuni chiave per QPR"
 },
 "ospite": {
 "assenti": [
@@ -49989,8 +50741,8 @@
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Un attaccante fuori per infortunio"
+"clima": "negativo",
+"note": "Maamma fuori per infortunio"
 },
 "partita": {
 "porte_chiuse": false,
@@ -50008,21 +50760,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna novità rilevante"
+"note": "nessuna novità rilevante"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna novità rilevante"
+"note": "nessuna novità rilevante"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Partita regolare senza restrizioni"
+"note": "partita regolare senza particolari"
 },
-"n_titoli": 22
+"n_titoli": 23
 }
 },
 "Stoke|West Brom|2026-12-12": {
@@ -50031,7 +50783,7 @@
 "casa": {
 "assenti": [
 {
-"nome": "Soumare",
+"nome": "Moussa Soumare",
 "ruolo": "centrocampista",
 "importanza": "titolare",
 "motivo": "infortunio",
@@ -50042,6 +50794,30 @@
 "fonte": "Stoke City vs West Brom: eight players out as Soumare and Price miss Championship clash - 懂球帝"
 },
 {
+"nome": "James Price",
+"ruolo": "difensore",
+"importanza": "riserva",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+2
+],
+"fonte": "Stoke City vs West Brom: eight players out as Soumare and Price miss Championship clash - 懂球帝"
+},
+{
+"nome": "Soumare",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+2
+],
+"fonte": "Stoke City vs West Brom: eight players out as Soumare and Price miss Championship clash - 懂球帝",
+"visto": "2026-12-12",
+"memoria": true
+},
+{
 "nome": "Price",
 "ruolo": "attaccante",
 "importanza": "titolare",
@@ -50050,7 +50826,9 @@
 "titoli": [
 2
 ],
-"fonte": "Stoke City vs West Brom: eight players out as Soumare and Price miss Championship clash - 懂球帝"
+"fonte": "Stoke City vs West Brom: eight players out as Soumare and Price miss Championship clash - 懂球帝",
+"visto": "2026-12-12",
+"memoria": true
 },
 {
 "nome": "Pereira",
@@ -50081,8 +50859,8 @@
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Molte assenze indeboliscono Stoke"
+"clima": "neutro",
+"note": "Due assenti per infortuni, squadra comunque competitiva"
 },
 "ospite": {
 "assenti": [
@@ -50093,7 +50871,9 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-27
+29,
+33,
+34
 ],
 "fonte": "West Brom boss James Morrison provides Toby Collyer and Brayann Pereira injury latest - Express and Star"
 },
@@ -50104,20 +50884,22 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
+29,
+43,
 44
 ],
-"fonte": "West Brom right-back Brayann Pereira set to miss ‘weeks’ as Toby Collyer update provided - Express and Star"
+"fonte": "West Brom boss James Morrison provides Toby Collyer and Brayann Pereira injury latest - Express and Star"
 }
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "West Brom perde tre titolari"
+"note": "Infortuni colpiscono la rosa, impatto significativo"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Partita chiave con molte assenze"
+"note": "Partita regolare, nessuna restrizione"
 },
 "n_titoli": 50
 }
@@ -50130,21 +50912,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna informazione su assenti"
+"note": ""
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna informazione su assenti"
+"note": ""
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Nessuna indicazione di chiusura stadio"
+"note": ""
 },
-"n_titoli": 12
+"n_titoli": 13
 }
 },
 "Alanyaspor|Samsunspor|2026-12-12": {
@@ -50183,7 +50965,7 @@
 "campo_neutro": false,
 "note": "nessuna informazione su porte chiuse"
 },
-"n_titoli": 39
+"n_titoli": 38
 }
 },
 "Leganes|Ceuta|2026-12-12": {
@@ -50208,21 +50990,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": ""
+"note": "nessuna informazione rilevante"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": ""
+"note": "nessuna informazione rilevante"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": ""
+"note": "nessuna informazione rilevante"
 },
-"n_titoli": 19
+"n_titoli": 21
 }
 },
 "Levante|Alaves|2026-12-12": {
@@ -50237,7 +51019,7 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-1
+2
 ],
 "fonte": "El Levante anuncia la última hora de Manu Sánchez tras su grave lesión - Comuniate"
 }
@@ -50245,7 +51027,7 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "Infortunio grave di un titolare difensivo"
+"note": "Infortunio grave di Manu Sánchez"
 },
 "ospite": {
 "assenti": [
@@ -50265,15 +51047,15 @@
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "positivo",
-"note": "Ritorno di giocatori chiave"
+"clima": "neutro",
+"note": "Nessuna novità"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Nessuna informazione su porte chiuse"
+"note": "Partita regolare"
 },
-"n_titoli": 3
+"n_titoli": 6
 }
 },
 "Pau FC|St Etienne|2026-12-12": {
@@ -50313,29 +51095,30 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-2
+2,
+3
 ],
-"fonte": "Red Star : le milieu de terrain Mahamadou Diawara absent jusqu’en mars - Le Parisien"
+"fonte": "Red Star FC 93 - Énorme coup dur et vilaine blessure pour Mahamadou Diawara, prêté par l'OL - MadeInGones"
 }
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "Assenza del centrocampista titolare"
+"note": ""
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna novità"
+"note": ""
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Partita regolare senza restrizioni"
+"note": "Nessuna informazione aggiuntiva"
 },
-"n_titoli": 4
+"n_titoli": 5
 }
 },
 "Cagliari|Venezia|2026-12-12": {
@@ -50345,22 +51128,22 @@
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna informazione su assenti"
+"clima": "negativo",
+"note": "Cagliari sotto pressione per punti"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna informazione su assenti"
+"clima": "positivo",
+"note": "Venezia vuole punti in trasferta"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "nessuna indicazione di porte chiuse"
+"note": "Sfida di salvezza"
 },
-"n_titoli": 39
+"n_titoli": 42
 }
 },
 "Juve Stabia|Padova|2026-12-12": {
@@ -50375,15 +51158,16 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-2
+2,
+7
 ],
 "fonte": "Juve Stabia-Padova, convocati e probabile formazione: si ferma anche Sorrentino, ci sono Barreca e Lo Biundo - Padova Sport"
 }
 ],
-"turnover": "nessuno",
+"turnover": "medio",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "Sorrentino fuori, squadra poco fiduciosa"
+"note": "Assenze per infortuni chiave"
 },
 "ospite": {
 "assenti": [
@@ -50394,20 +51178,32 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-28
+28,
+46
 ],
 "fonte": "INFERMERIA PADOVA | Nuova lesione muscolare per Dellavalle, intervento chirurgico per Caprari - TgBiancoscudato"
 },
 {
 "nome": "Caprari",
 "ruolo": "attaccante",
-"importanza": "titolare",
+"importanza": "riserva",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
 28
 ],
 "fonte": "INFERMERIA PADOVA | Nuova lesione muscolare per Dellavalle, intervento chirurgico per Caprari - TgBiancoscudato"
+},
+{
+"nome": "Zanimacchia",
+"ruolo": "centrocampista",
+"importanza": "riserva",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+30
+],
+"fonte": "Benevento-Padova, convocati e probabile formazione: c'è Pastina, ancora out Zanimacchia. Moro titolare? - Padova Sport"
 },
 {
 "nome": "Gianluca Caprari",
@@ -50424,15 +51220,15 @@
 "memoria": true
 }
 ],
-"turnover": "nessuno",
+"turnover": "medio",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Due assenti per infortuni"
+"clima": "negativo",
+"note": "Diversi infortuni limitano la rosa"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Partita di salvezza, tensione alta"
+"note": "Partita decisiva per la salvezza"
 },
 "n_titoli": 50
 }
@@ -50445,7 +51241,7 @@
 {
 "nome": "Bragantini",
 "ruolo": "difensore",
-"importanza": "riserva",
+"importanza": "titolare",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
@@ -50454,16 +51250,16 @@
 "fonte": "Video: Calcio, Bragantini infortunato saluta il 2026. Il Mantova recupera Ruocco, Tomasevic e Spinaccè - Telemantova"
 }
 ],
-"turnover": "medio",
+"turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "positivo",
-"note": "Buona forma, pochi infortuni"
+"note": "Squadra in buona forma, pochi assenti"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "positivo",
+"clima": "neutro",
 "note": "Nessuna novità rilevante"
 },
 "partita": {
@@ -50496,8 +51292,8 @@
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": true,
-"clima": "neutro",
-"note": "Nessun giocatore confermato assente"
+"clima": "negativo",
+"note": "Bianco esonerato, Veloso ad interim per la partita"
 },
 "ospite": {
 "assenti": [
@@ -50517,15 +51313,15 @@
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Nessun giocatore confermato assente"
+"clima": "positivo",
+"note": "Terzo posto da difendere, quasi tutta la rosa disponibile"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Partita regolare senza restrizioni"
+"note": "Ascoli cerca di sfatare tabù di 33 anni a Pisa"
 },
-"n_titoli": 48
+"n_titoli": 50
 }
 },
 "Dortmund|Augsburg|2026-12-12": {
@@ -50592,7 +51388,9 @@
 "titoli": [
 1
 ],
-"fonte": "Aufstellung Paderborn gegen Elversberg: Curda fehlt, Futkeu stürmt nach Doppelpack - News zur deutschen Nationalmannschaft"
+"fonte": "Aufstellung Paderborn gegen Elversberg: Curda fehlt, Futkeu stürmt nach Doppelpack - News zur deutschen Nationalmannschaft",
+"visto": "2026-12-12",
+"memoria": true
 }
 ],
 "turnover": "nessuno",
@@ -50623,21 +51421,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": ""
+"note": "nessuna informazione su assenti"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": ""
+"note": "nessuna informazione su assenti"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": ""
+"note": "nessuna informazione su porte chiuse"
 },
-"n_titoli": 27
+"n_titoli": 19
 }
 },
 "Corum|Amedspor|2026-12-11": {
@@ -50698,21 +51496,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione su assenti"
+"note": "Nessuna informazione su assenti o rotazioni"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione su assenti"
+"note": "Nessuna informazione su assenti o rotazioni"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "nessuna informazione su porte chiuse"
+"note": "Partita senza indicazioni di restrizioni"
 },
-"n_titoli": 19
+"n_titoli": 25
 }
 }
 },
@@ -57094,7 +57892,7 @@
 "casa": {
 "offiah": {
 "nome": "Offiah",
-"ruolo": "attaccante",
+"ruolo": "difensore",
 "importanza": "titolare",
 "motivo": "infortunio",
 "certezza": "certo",
@@ -57102,7 +57900,7 @@
 5
 ],
 "fonte": "Preston v Middlesbrough injury news: Offiah adds to blows - Dave.Sport",
-"visto": "2026-12-11"
+"visto": "2026-12-12"
 },
 "callum lang": {
 "nome": "Callum Lang",
@@ -57137,8 +57935,7 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-26,
-30,
+27,
 31
 ],
 "fonte": "Middlesbrough: Will Lankshear set to miss Christmas fixtures with hamstring injury - BBC",
@@ -57233,6 +58030,54 @@
 "QPR|Watford|2026-12-12": {
 "data": "2026-12-12",
 "casa": {
+"harry clarke-salter": {
+"nome": "Harry Clarke-Salter",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+17
+],
+"fonte": "QPR lose Clarke-Salter, Cirkin and Poku to injury until after New Year before Wolves - 懂球帝",
+"visto": "2026-12-12"
+},
+"mikael cirkin": {
+"nome": "Mikael Cirkin",
+"ruolo": "centrocampista",
+"importanza": "riserva",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+17
+],
+"fonte": "QPR lose Clarke-Salter, Cirkin and Poku to injury until after New Year before Wolves - 懂球帝",
+"visto": "2026-12-12"
+},
+"kelechi poku": {
+"nome": "Kelechi Poku",
+"ruolo": "attaccante",
+"importanza": "riserva",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+17
+],
+"fonte": "QPR lose Clarke-Salter, Cirkin and Poku to injury until after New Year before Wolves - 懂球帝",
+"visto": "2026-12-12"
+},
+"james dunne": {
+"nome": "James Dunne",
+"ruolo": "difensore",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+20
+],
+"fonte": "Injured QPR captain Dunne to see specialist - West London Sport",
+"visto": "2026-12-12"
+},
 "cirkin": {
 "nome": "Cirkin",
 "ruolo": "centrocampista",
@@ -57380,6 +58225,30 @@
 "Stoke|West Brom|2026-12-12": {
 "data": "2026-12-12",
 "casa": {
+"moussa soumare": {
+"nome": "Moussa Soumare",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+2
+],
+"fonte": "Stoke City vs West Brom: eight players out as Soumare and Price miss Championship clash - 懂球帝",
+"visto": "2026-12-12"
+},
+"james price": {
+"nome": "James Price",
+"ruolo": "difensore",
+"importanza": "riserva",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+2
+],
+"fonte": "Stoke City vs West Brom: eight players out as Soumare and Price miss Championship clash - 懂球帝",
+"visto": "2026-12-12"
+},
 "soumare": {
 "nome": "Soumare",
 "ruolo": "centrocampista",
@@ -57437,7 +58306,9 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-27
+29,
+33,
+34
 ],
 "fonte": "West Brom boss James Morrison provides Toby Collyer and Brayann Pereira injury latest - Express and Star",
 "visto": "2026-12-12"
@@ -57449,9 +58320,11 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
+29,
+43,
 44
 ],
-"fonte": "West Brom right-back Brayann Pereira set to miss ‘weeks’ as Toby Collyer update provided - Express and Star",
+"fonte": "West Brom boss James Morrison provides Toby Collyer and Brayann Pereira injury latest - Express and Star",
 "visto": "2026-12-12"
 }
 }
@@ -57507,7 +58380,7 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-1
+2
 ],
 "fonte": "El Levante anuncia la última hora de Manu Sánchez tras su grave lesión - Comuniate",
 "visto": "2026-12-12"
@@ -57543,9 +58416,10 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-2
+2,
+3
 ],
-"fonte": "Red Star : le milieu de terrain Mahamadou Diawara absent jusqu’en mars - Le Parisien",
+"fonte": "Red Star FC 93 - Énorme coup dur et vilaine blessure pour Mahamadou Diawara, prêté par l'OL - MadeInGones",
 "visto": "2026-12-12"
 }
 },
@@ -57566,7 +58440,8 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-2
+2,
+7
 ],
 "fonte": "Juve Stabia-Padova, convocati e probabile formazione: si ferma anche Sorrentino, ci sono Barreca e Lo Biundo - Padova Sport",
 "visto": "2026-12-12"
@@ -57580,7 +58455,8 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-28
+28,
+46
 ],
 "fonte": "INFERMERIA PADOVA | Nuova lesione muscolare per Dellavalle, intervento chirurgico per Caprari - TgBiancoscudato",
 "visto": "2026-12-12"
@@ -57588,13 +58464,25 @@
 "caprari": {
 "nome": "Caprari",
 "ruolo": "attaccante",
-"importanza": "titolare",
+"importanza": "riserva",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
 28
 ],
 "fonte": "INFERMERIA PADOVA | Nuova lesione muscolare per Dellavalle, intervento chirurgico per Caprari - TgBiancoscudato",
+"visto": "2026-12-12"
+},
+"zanimacchia": {
+"nome": "Zanimacchia",
+"ruolo": "centrocampista",
+"importanza": "riserva",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+30
+],
+"fonte": "Benevento-Padova, convocati e probabile formazione: c'è Pastina, ancora out Zanimacchia. Moro titolare? - Padova Sport",
 "visto": "2026-12-12"
 },
 "gianluca caprari": {
@@ -57618,7 +58506,7 @@
 "bragantini": {
 "nome": "Bragantini",
 "ruolo": "difensore",
-"importanza": "riserva",
+"importanza": "titolare",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
