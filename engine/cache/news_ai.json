@@ -46920,6 +46920,379 @@
 "n_titoli": 33
 }
 },
+"9140ff52bf1c808e35d59e28d00c787104ee3307": {
+"data": "2026-12-16",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione su porte chiuse"
+},
+"n_titoli": 21
+}
+},
+"6d2f37cf4dd4a4aa7197c500377d678d4ca8898c": {
+"data": "2026-12-17",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "medio",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessun assente segnalato"
+},
+"ospite": {
+"assenti": [],
+"turnover": "medio",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessun assente segnalato"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita di Conference League"
+},
+"n_titoli": 36
+}
+},
+"5b7e8a94bef798c2cbf3756973911e4818c588d1": {
+"data": "2026-12-17",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Franck Kessié",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+5
+],
+"fonte": "Atalanta, infortunio muscolare per Kessié: il centrocampista sostituito contro il Genoa - La Gazzetta dello Sport"
+}
+],
+"turnover": "medio",
+"nuovo_allenatore": false,
+"clima": "positivo",
+"note": "Buona fiducia per ottavi"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna novità"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita regolare"
+},
+"n_titoli": 43
+}
+},
+"f121bd282269a5bf06dc993c0ea4a4903073e356": {
+"data": "2026-12-17",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Luka Juričić",
+"ruolo": "attaccante",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+1
+],
+"fonte": "Luka Juričić injury: Borac striker faces season layoff - KarloBag.eu"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Striker out, squadra indebolita"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna novità infortuni"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita regolare"
+},
+"n_titoli": 50
+}
+},
+"7379cefaa9b0aa9e702494bc846aaebfbfa939e3": {
+"data": "2026-12-17",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna novità rilevante"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna novità rilevante"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "partita senza info su assenze"
+},
+"n_titoli": 21
+}
+},
+"8d0d5b5752f7f62dd566b50737078570502d0ef5": {
+"data": "2026-12-17",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione su porte chiuse"
+},
+"n_titoli": 14
+}
+},
+"78950c0f4b47cd6811cea8e8a4544ac9a0181d70": {
+"data": "2026-12-17",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessun assente specifico nei titoli. Zanotti in uscita a gennaio."
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "positivo",
+"note": "Vittoria 2-0 su Ajax nell'ultima giornata di Conference League."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "STVV in grande forma dopo il 2-0 all'Ajax."
+},
+"n_titoli": 39
+}
+},
+"6a2dcca44bc2fc911062d184f55165b766155f1f": {
+"data": "2026-12-17",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "positivo",
+"note": "Vittoria 4-0 in Conference League e semifinale di Coppa Danimarca"
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Marin Šotiček",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+14,
+16
+],
+"fonte": "Hajduk injury update: Šotiček and Bamba ruled out team - KarloBag.eu"
+},
+{
+"nome": "Bamba",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+14
+],
+"fonte": "Hajduk injury update: Šotiček and Bamba ruled out team - KarloBag.eu"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Umiliati 0-4 dal Nordsjælland nell'ultima partita di Conference League"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Midtjylland in grande forma, Hajduk in crisi dopo pesante sconfitta"
+},
+"n_titoli": 31
+}
+},
+"304853e6920a48cbd23d0833b3f4a50b9da700f9": {
+"data": "2026-12-17",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Eliminati in coppa danese 7-2, Janssen ammette dolore per l'uscita"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Pennanen premiato miglior giocatore KuPS 2026"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nordsjælland favorita secondo le previsioni, ~3.7 gol attesi"
+},
+"n_titoli": 24
+}
+},
+"6a74cb818b8418146c89ef005fc72b2190caae91": {
+"data": "2026-12-17",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Sconfitta 4-1 col Getafe, ma allenatore positivo sulla Conference"
+},
+"ospite": {
+"assenti": [],
+"turnover": "medio",
+"nuovo_allenatore": false,
+"clima": "positivo",
+"note": "Già qualificati ai playoff, Emmery in grande forma"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "AGF già qualificata, partita a bassa posta in gioco per gli ospiti"
+},
+"n_titoli": 46
+}
+},
+"d72212056b841147dedc1561751d0c8eb8615bb9": {
+"data": "2026-12-17",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Partita di campionato vs Bohemians rinviata."
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione specifica sui titolari."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessuna informazione rilevante nei titoli."
+},
+"n_titoli": 30
+}
+},
+"f416e6d0f9e10614b0ab891759f6328176c19f35": {
+"data": "2026-12-17",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna assenza confermata."
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna assenza confermata."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita prevista senza indicazioni speciali."
+},
+"n_titoli": 33
+}
+},
+"e5192c8615609f373375d81920161f7a5eb9670b": {
+"data": "2026-12-17",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Salisu non parte per Monaco."
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna assenza per Lincoln."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita in stadio aperto."
+},
+"n_titoli": 20
+}
+},
 "_ultima": {
 "Sociedad|Real Madrid|2026-12-02": {
 "data": "2026-12-02",
@@ -60982,7 +61355,7 @@
 "campo_neutro": false,
 "note": "nessuna informazione su porte chiuse"
 },
-"n_titoli": 22
+"n_titoli": 21
 }
 },
 "Napoli|Fiorentina|2026-12-16": {
@@ -61070,7 +61443,7 @@
 "turnover": "medio",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "rotazioni frequenti"
+"note": "Nessun assente segnalato"
 },
 "ospite": {
 "assenti": [
@@ -61127,17 +61500,17 @@
 "memoria": true
 }
 ],
-"turnover": "nessuno",
+"turnover": "medio",
 "nuovo_allenatore": false,
-"clima": "negativo",
-"note": "infortunio chiave"
+"clima": "neutro",
+"note": "Nessun assente segnalato"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "nessuna restrizione"
+"note": "Partita di Conference League"
 },
-"n_titoli": 38
+"n_titoli": 36
 }
 },
 "Atalanta|Mjällby AIF|2026-12-17": {
@@ -61152,55 +61525,64 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-7,
-9
+5
 ],
-"fonte": "Atalanta, infortunio per Kessie: attesa per l’esito degli esami - Fantapazz News",
-"visto": "2026-12-15",
-"memoria": true
+"fonte": "Atalanta, infortunio muscolare per Kessié: il centrocampista sostituito contro il Genoa - La Gazzetta dello Sport"
 }
 ],
-"turnover": "nessuno",
+"turnover": "medio",
 "nuovo_allenatore": false,
 "clima": "positivo",
-"note": "Nessun assente segnalato"
+"note": "Buona fiducia per ottavi"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessun assente segnalato"
+"note": "Nessuna novità"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Nessuna informazione su porte chiuse"
+"note": "Partita regolare"
 },
-"n_titoli": 41
+"n_titoli": 43
 }
 },
 "Borac Banja Luka|Riga FC|2026-12-17": {
 "data": "2026-12-17",
 "r": {
 "casa": {
-"assenti": [],
+"assenti": [
+{
+"nome": "Luka Juričić",
+"ruolo": "attaccante",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+1
+],
+"fonte": "Luka Juričić injury: Borac striker faces season layoff - KarloBag.eu"
+}
+],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna assenza segnalata"
+"clima": "negativo",
+"note": "Striker out, squadra indebolita"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna assenza segnalata"
+"note": "Nessuna novità infortuni"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "partita regolare"
+"note": "Partita regolare"
 },
 "n_titoli": 50
 }
@@ -61213,21 +61595,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione su assenti"
+"note": "nessuna novità rilevante"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione su assenti"
+"note": "nessuna novità rilevante"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "nessuna indicazione di chiusura stadio"
+"note": "partita senza info su assenze"
 },
-"n_titoli": 23
+"n_titoli": 21
 }
 },
 "Crewe|Salford|2026-12-17": {
@@ -61265,21 +61647,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": ""
+"note": "nessuna informazione su assenti"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": ""
+"note": "nessuna informazione su assenti"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": ""
+"note": "nessuna informazione su porte chiuse"
 },
-"n_titoli": 15
+"n_titoli": 14
 }
 },
 "FC Lugano|Sint-Truidense|2026-12-17": {
@@ -61304,21 +61686,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione su assenti"
+"note": "Nessun assente specifico nei titoli. Zanotti in uscita a gennaio."
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna informazione su assenti"
+"clima": "positivo",
+"note": "Vittoria 2-0 su Ajax nell'ultima giornata di Conference League."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "nessuna informazione su porte chiuse"
+"note": "STVV in grande forma dopo il 2-0 all'Ajax."
 },
-"n_titoli": 36
+"n_titoli": 39
 }
 },
 "FC Midtjylland|Hajduk Split|2026-12-17": {
@@ -61328,25 +61710,26 @@
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna novità"
+"clima": "positivo",
+"note": "Vittoria 4-0 in Conference League e semifinale di Coppa Danimarca"
 },
 "ospite": {
 "assenti": [
 {
 "nome": "Marin Šotiček",
-"ruolo": "difensore",
+"ruolo": "centrocampista",
 "importanza": "titolare",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-14
+14,
+16
 ],
 "fonte": "Hajduk injury update: Šotiček and Bamba ruled out team - KarloBag.eu"
 },
 {
 "nome": "Bamba",
-"ruolo": "attaccante",
+"ruolo": "difensore",
 "importanza": "titolare",
 "motivo": "infortunio",
 "certezza": "certo",
@@ -61359,14 +61742,14 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "due titolari assenti per infortunio"
+"note": "Umiliati 0-4 dal Nordsjælland nell'ultima partita di Conference League"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "match di Conference League"
+"note": "Midtjylland in grande forma, Hajduk in crisi dopo pesante sconfitta"
 },
-"n_titoli": 32
+"n_titoli": 31
 }
 },
 "FC Nordsjælland|KuPS Kuopio|2026-12-17": {
@@ -61376,22 +61759,22 @@
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna assenza segnalata"
+"clima": "negativo",
+"note": "Eliminati in coppa danese 7-2, Janssen ammette dolore per l'uscita"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna assenza segnalata"
+"note": "Pennanen premiato miglior giocatore KuPS 2026"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "partita regolare"
+"note": "Nordsjælland favorita secondo le previsioni, ~3.7 gol attesi"
 },
-"n_titoli": 22
+"n_titoli": 24
 }
 },
 "Gent|SK Brann|2026-12-17": {
@@ -61427,19 +61810,19 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Sconfitta 4-1 con Getafe nella precedente giornata di Conference League"
+"note": "Sconfitta 4-1 col Getafe, ma allenatore positivo sulla Conference"
 },
 "ospite": {
 "assenti": [],
-"turnover": "nessuno",
+"turnover": "medio",
 "nuovo_allenatore": false,
 "clima": "positivo",
-"note": "Qualificati ai playoff dopo la vittoria 1-0 su Twente"
+"note": "Già qualificati ai playoff, Emmery in grande forma"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "AGF favorita secondo le previsioni; Inter D'Escaldes in difficoltà"
+"note": "AGF già qualificata, partita a bassa posta in gioco per gli ospiti"
 },
 "n_titoli": 46
 }
@@ -61451,22 +61834,22 @@
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Sconfitta 2-0 con Trabzonspor nell'ultima CL; match di campionato rinviato"
+"clima": "neutro",
+"note": "Partita di campionato vs Bohemians rinviata."
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna informazione specifica sugli assenti nei titoli"
+"note": "Nessuna informazione specifica sui titolari."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Nessuna informazione rilevante nei titoli"
+"note": "Nessuna informazione rilevante nei titoli."
 },
-"n_titoli": 31
+"n_titoli": 30
 }
 },
 "Kauno Zalgiris|Freiburg|2026-12-17": {
@@ -61489,9 +61872,9 @@
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Partita in programma senza indicazioni speciali."
+"note": "Partita prevista senza indicazioni speciali."
 },
-"n_titoli": 30
+"n_titoli": 33
 }
 },
 "Monaco|Lincoln Red Imps|2026-12-17": {
@@ -61515,22 +61898,22 @@
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "positivo",
-"note": "Fati e Filipe Luis rientrano in gruppo; diversi ritorni annunciati."
+"clima": "neutro",
+"note": "Salisu non parte per Monaco."
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Sconfitta 4-0 con Midtjylland nell'ultima gara di Conference League."
+"clima": "neutro",
+"note": "Nessuna assenza per Lincoln."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Monco in casa contro la formazione gibraltarina."
+"note": "Partita in stadio aperto."
 },
-"n_titoli": 18
+"n_titoli": 20
 }
 },
 "Pafos|Hearts|2026-12-17": {
@@ -69968,18 +70351,30 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-7,
-9
+5
 ],
-"fonte": "Atalanta, infortunio per Kessie: attesa per l’esito degli esami - Fantapazz News",
-"visto": "2026-12-15"
+"fonte": "Atalanta, infortunio muscolare per Kessié: il centrocampista sostituito contro il Genoa - La Gazzetta dello Sport",
+"visto": "2026-12-16"
 }
 },
 "ospite": {}
 },
 "Borac Banja Luka|Riga FC|2026-12-17": {
 "data": "2026-12-17",
-"casa": {},
+"casa": {
+"luka juričić": {
+"nome": "Luka Juričić",
+"ruolo": "attaccante",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+1
+],
+"fonte": "Luka Juričić injury: Borac striker faces season layoff - KarloBag.eu",
+"visto": "2026-12-16"
+}
+},
 "ospite": {}
 },
 "CSKA Sofia|FC Thun|2026-12-17": {
@@ -70041,19 +70436,20 @@
 "ospite": {
 "marin šotiček": {
 "nome": "Marin Šotiček",
-"ruolo": "difensore",
+"ruolo": "centrocampista",
 "importanza": "titolare",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-14
+14,
+16
 ],
 "fonte": "Hajduk injury update: Šotiček and Bamba ruled out team - KarloBag.eu",
 "visto": "2026-12-16"
 },
 "bamba": {
 "nome": "Bamba",
-"ruolo": "attaccante",
+"ruolo": "difensore",
 "importanza": "titolare",
 "motivo": "infortunio",
 "certezza": "certo",
