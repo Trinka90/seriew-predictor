@@ -46432,6 +46432,501 @@
 "n_titoli": 14
 }
 },
+"df66502335a28336605e77cd67409325c0848d23": {
+"data": "2026-12-18",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Molte assenze per Amedspor, nessuna per Göztepe"
+},
+"n_titoli": 19
+}
+},
+"e4fa152a80cb602fc5f0e98b5d3c76eddff6ecf1": {
+"data": "2026-12-18",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione sugli assenti"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione sugli assenti"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione su porte chiuse"
+},
+"n_titoli": 20
+}
+},
+"729ec73e503cec42db16d4e6f1e8313ef1b12ed3": {
+"data": "2026-12-18",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "positivo",
+"note": "Frosinone motivato a fermare la leader"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Lazio concentrata, senza squalifiche confermate"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Incontro di Serie A senza particolari restrizioni"
+},
+"n_titoli": 50
+}
+},
+"6b191f448ea9bd56ea5e3166ae3b6523d4dd96e6": {
+"data": "2026-12-18",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione su assenti"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione su assenti"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessun dato su chiusura stadio"
+},
+"n_titoli": 10
+}
+},
+"bcde3deb8ddcb8563cb2c6af2a737bf3d299c1f9": {
+"data": "2026-12-18",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione su porte chiuse"
+},
+"n_titoli": 20
+}
+},
+"b9e0acbd7aca325146aedd85945013f82041917a": {
+"data": "2026-12-18",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione rilevante"
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Florian Friedl",
+"ruolo": "portiere",
+"importanza": "titolare",
+"motivo": "squalifica",
+"certezza": "certo",
+"titoli": [
+26
+],
+"fonte": "Werder-Personal: Friedl gesperrt, Regeer fehlt bei Bayern - Internet Wetten"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione rilevante"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessuna informazione su chiusura"
+},
+"n_titoli": 33
+}
+},
+"396f18dd1df1663f01ca8550fa7f2991d9dcda65": {
+"data": "2026-12-18",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Ekuban",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+1
+],
+"fonte": "Hellas Verona - Cremonese, le probabili formazioni | Assente Ekuban, dubbi per Sarr e Bradaric - VeronaSera"
+},
+{
+"nome": "Amin Sarr",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+6
+],
+"fonte": "Südtirol - Hellas Verona, le probabili formazioni | Sarr assente e Baroni riflette sul modulo - VeronaSera"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Verona con assenze in attacco, morale basso"
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Federico Bonazzoli",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+26
+],
+"fonte": "Convocati per Verona: Bonazzoli out. Cremo: 19 infortuni da agosto, le domande restano aperte - Sportgrigiorosso"
+},
+{
+"nome": "Collocolo",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+39
+],
+"fonte": "QUI CREMONESE | Out Bonazzoli e Collocolo, i due grigiorossi non ci saranno con l'Hellas - TgGialloblu"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Cremonese con due titolari indisponibili"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita decisiva, entrambe con assenze"
+},
+"n_titoli": 50
+}
+},
+"72837cf0f06775b864c8d779eaf12b5c83472449": {
+"data": "2026-12-18",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione disponibile."
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione disponibile."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessuna informazione rilevante nei titoli."
+},
+"n_titoli": 1
+}
+},
+"55ae46a3d8251a32ca6394a83bd4db32e6243333": {
+"data": "2026-12-18",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Sconfitta 4-1 contro MK Dons, Harris critica la resa."
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione rilevante nei titoli."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessuna informazione specifica sulla partita."
+},
+"n_titoli": 9
+}
+},
+"c30978deaa4db3be04afbec73e3d2a6b836235a9": {
+"data": "2026-12-18",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Squadra in crisi dopo ko casalingo e fischi dei tifosi"
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Diouf",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+12,
+27
+],
+"fonte": "Serie A, le probabili formazioni della 16ª giornata: l'Inter senza Diouf a Lecce, torna Kolo Muani, il Bologna perde Ferguson - WilliamHillNews"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Tre gare senza vincere, crepe nello spogliatoio"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessun tifoso Inter in trasferta; Inter in cerca di riscatto"
+},
+"n_titoli": 50
+}
+},
+"e43e12799acb8ff8b32f2d1cf08c0b8c8d0a8b2d": {
+"data": "2026-12-18",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Doppio infortunio confermato da Morrison, nomi non specificati nei titoli."
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Crisi infortuni in corso; Kesler-Hayden come nuova speranza."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessuna informazione su porte chiuse o campo neutro."
+},
+"n_titoli": 22
+}
+},
+"88031203d42ce90783e05fc62b5813dfcf9ae13d": {
+"data": "2026-12-19",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Arbitro designato: Yiğit Arslan."
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione rilevante per questa partita."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessuna informazione specifica nei titoli."
+},
+"n_titoli": 27
+}
+},
+"d224278fb7a0d50b4c5a7e419e405e8abd983686": {
+"data": "2026-12-19",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione rilevante nei titoli."
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione rilevante nei titoli."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessuna informazione rilevante nei titoli."
+},
+"n_titoli": 9
+}
+},
+"0d560ba8baceb574a8519d98b4bd82f917607d3b": {
+"data": "2026-12-19",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione su assenze o cambiamenti significativi."
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione su assenze o cambiamenti significativi."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessuna indicazione di porte chiuse o campo neutro."
+},
+"n_titoli": 15
+}
+},
+"29eada385a31dc0e0bed4de17f877deb0ec60797": {
+"data": "2026-12-19",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna assenza confermata per Barnsley."
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna assenza confermata per Huddersfield."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita in stadio aperto."
+},
+"n_titoli": 29
+}
+},
+"10cb1a2a4b13622746b3dbfadbb74d75561d27c5": {
+"data": "2026-12-19",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "James Beadle",
+"ruolo": "portiere",
+"importanza": "stella",
+"motivo": "squalifica",
+"certezza": "certo",
+"titoli": [
+1
+],
+"fonte": "Birmingham City news: Keeper James Beadle learns from suspension - BBC"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Portiere sospeso per la partita."
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Edvin Austbo",
+"ruolo": "difensore",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "probabile",
+"titoli": [
+22
+],
+"fonte": "West Ham Face Austbo Injury Setback as Bowen Nears Return - cwibc.co.id"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Due difensori infortunati, probabilmente assenti."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita in stadio aperto."
+},
+"n_titoli": 25
+}
+},
 "_ultima": {
 "Galatasaray|Rizespor|2026-12-04": {
 "data": "2026-12-04",
@@ -60250,7 +60745,7 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": ""
+"note": "nessuna informazione sugli assenti"
 },
 "ospite": {
 "assenti": [
@@ -60299,14 +60794,14 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": ""
+"note": "nessuna informazione sugli assenti"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": ""
+"note": "nessuna informazione su porte chiuse"
 },
-"n_titoli": 17
+"n_titoli": 20
 }
 },
 "Cottbus|Holstein Kiel|2026-12-18": {
@@ -60341,8 +60836,8 @@
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna assenza segnalata"
+"clima": "positivo",
+"note": "Frosinone motivato a fermare la leader"
 },
 "ospite": {
 "assenti": [
@@ -60363,12 +60858,12 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna assenza segnalata"
+"note": "Lazio concentrata, senza squalifiche confermate"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "partita regolare"
+"note": "Incontro di Serie A senza particolari restrizioni"
 },
 "n_titoli": 50
 }
@@ -60395,7 +60890,7 @@
 "campo_neutro": false,
 "note": "Nessun dato su chiusura stadio"
 },
-"n_titoli": 12
+"n_titoli": 10
 }
 },
 "Telstar|Willem II|2026-12-18": {
@@ -60406,19 +60901,19 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione rilevante"
+"note": "nessuna informazione su assenti"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione rilevante"
+"note": "nessuna informazione su assenti"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "nessuna informazione su chiusura"
+"note": "nessuna informazione su porte chiuse"
 },
 "n_titoli": 20
 }
@@ -60431,10 +60926,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione di assenze"
+"note": "Nessuna informazione rilevante"
 },
 "ospite": {
 "assenti": [
+{
+"nome": "Florian Friedl",
+"ruolo": "portiere",
+"importanza": "titolare",
+"motivo": "squalifica",
+"certezza": "certo",
+"titoli": [
+26
+],
+"fonte": "Werder-Personal: Friedl gesperrt, Regeer fehlt bei Bayern - Internet Wetten"
+},
 {
 "nome": "Friedl",
 "ruolo": "portiere",
@@ -60444,20 +60950,22 @@
 "titoli": [
 22
 ],
-"fonte": "Werder-Personal: Friedl gesperrt, Regeer fehlt bei Bayern - Internet Wetten"
+"fonte": "Werder-Personal: Friedl gesperrt, Regeer fehlt bei Bayern - Internet Wetten",
+"visto": "2026-12-18",
+"memoria": true
 }
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "un portiere squalificato"
+"note": "Nessuna informazione rilevante"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "nessuna informazione aggiuntiva"
+"note": "Nessuna informazione su chiusura"
 },
-"n_titoli": 29
+"n_titoli": 33
 }
 },
 "Queens Park|Raith Rvs|2026-12-18": {
@@ -60502,6 +61010,17 @@
 "fonte": "Hellas Verona - Cremonese, le probabili formazioni | Assente Ekuban, dubbi per Sarr e Bradaric - VeronaSera"
 },
 {
+"nome": "Amin Sarr",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+6
+],
+"fonte": "Südtirol - Hellas Verona, le probabili formazioni | Sarr assente e Baroni riflette sul modulo - VeronaSera"
+},
+{
 "nome": "Sarr",
 "ruolo": "difensore",
 "importanza": "titolare",
@@ -60517,11 +61036,33 @@
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Ekuban fuori, altri titolari disponibili"
+"clima": "negativo",
+"note": "Verona con assenze in attacco, morale basso"
 },
 "ospite": {
 "assenti": [
+{
+"nome": "Federico Bonazzoli",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+26
+],
+"fonte": "Convocati per Verona: Bonazzoli out. Cremo: 19 infortuni da agosto, le domande restano aperte - Sportgrigiorosso"
+},
+{
+"nome": "Collocolo",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+39
+],
+"fonte": "QUI CREMONESE | Out Bonazzoli e Collocolo, i due grigiorossi non ci saranno con l'Hellas - TgGialloblu"
+},
 {
 "nome": "Tommaso Barbieri",
 "ruolo": "difensore",
@@ -60539,12 +61080,12 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna assenza segnalata"
+"note": "Cremonese con due titolari indisponibili"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Partita regolare senza restrizioni"
+"note": "Partita decisiva, entrambe con assenze"
 },
 "n_titoli": 50
 }
@@ -60556,22 +61097,22 @@
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": ""
+"clima": "negativo",
+"note": "Sconfitta 4-1 contro MK Dons, Harris critica la resa."
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": ""
+"note": "Nessuna informazione rilevante nei titoli."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": ""
+"note": "Nessuna informazione specifica sulla partita."
 },
-"n_titoli": 10
+"n_titoli": 9
 }
 },
 "Fylde|Southend|2026-12-18": {
@@ -60606,20 +61147,33 @@
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Nessuna novità rilevante"
+"clima": "negativo",
+"note": "Squadra in crisi dopo ko casalingo e fischi dei tifosi"
 },
 "ospite": {
-"assenti": [],
+"assenti": [
+{
+"nome": "Diouf",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+12,
+27
+],
+"fonte": "Serie A, le probabili formazioni della 16ª giornata: l'Inter senza Diouf a Lecce, torna Kolo Muani, il Bologna perde Ferguson - WilliamHillNews"
+}
+],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "Problemi in attacco"
+"note": "Tre gare senza vincere, crepe nello spogliatoio"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Partita a porte aperte, clima teso"
+"note": "Nessun tifoso Inter in trasferta; Inter in cerca di riscatto"
 },
 "n_titoli": 50
 }
@@ -60639,7 +61193,9 @@
 1,
 6
 ],
-"fonte": "Morrison confirms West Brom injury blow - LiveScore"
+"fonte": "Morrison confirms West Brom injury blow - LiveScore",
+"visto": "2026-12-18",
+"memoria": true
 },
 {
 "nome": "Joe Rothwell",
@@ -60697,22 +61253,22 @@
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Morrison fuori per infortunio"
+"clima": "neutro",
+"note": "Doppio infortunio confermato da Morrison, nomi non specificati nei titoli."
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna assenza segnalata"
+"note": "Crisi infortuni in corso; Kesler-Hayden come nuova speranza."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Nessuna informazione su porte chiuse"
+"note": "Nessuna informazione su porte chiuse o campo neutro."
 },
-"n_titoli": 19
+"n_titoli": 22
 }
 },
 "Roma|Juventus|2026-12-19": {
@@ -60886,21 +61442,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione aggiuntiva"
+"note": "Arbitro designato: Yiğit Arslan."
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione su assenti"
+"note": "Nessuna informazione rilevante per questa partita."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "nessuna informazione su porte chiuse"
+"note": "Nessuna informazione specifica nei titoli."
 },
-"n_titoli": 28
+"n_titoli": 27
 }
 },
 "Karlsruhe|Dresden|2026-12-19": {
@@ -60911,21 +61467,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": ""
+"note": "Nessuna informazione rilevante nei titoli."
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": ""
+"note": "Nessuna informazione rilevante nei titoli."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": ""
+"note": "Nessuna informazione rilevante nei titoli."
 },
-"n_titoli": 7
+"n_titoli": 9
 }
 },
 "St Pauli|Hertha|2026-12-19": {
@@ -60936,19 +61492,19 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": ""
+"note": "Nessuna informazione su assenze o cambiamenti significativi."
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": ""
+"note": "Nessuna informazione su assenze o cambiamenti significativi."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": ""
+"note": "Nessuna indicazione di porte chiuse o campo neutro."
 },
 "n_titoli": 15
 }
@@ -60992,27 +61548,29 @@
 "titoli": [
 1
 ],
-"fonte": "Reds assess Larkeche loan after injury - Barnsley Chronicle"
+"fonte": "Reds assess Larkeche loan after injury - Barnsley Chronicle",
+"visto": "2026-12-18",
+"memoria": true
 }
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna novità rilevante oltre infortunio"
+"note": "Nessuna assenza confermata per Barnsley."
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessun infortunio segnalato"
+"note": "Nessuna assenza confermata per Huddersfield."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Partita regolare senza restrizioni"
+"note": "Partita in stadio aperto."
 },
-"n_titoli": 28
+"n_titoli": 29
 }
 },
 "Birmingham|West Ham|2026-12-19": {
@@ -61023,56 +61581,45 @@
 {
 "nome": "James Beadle",
 "ruolo": "portiere",
-"importanza": "titolare",
+"importanza": "stella",
 "motivo": "squalifica",
 "certezza": "certo",
 "titoli": [
-2
+1
 ],
 "fonte": "Birmingham City news: Keeper James Beadle learns from suspension - BBC"
 }
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Beadle sospeso, impatto difesa"
+"clima": "neutro",
+"note": "Portiere sospeso per la partita."
 },
 "ospite": {
 "assenti": [
 {
 "nome": "Edvin Austbo",
 "ruolo": "difensore",
-"importanza": "riserva",
+"importanza": "stella",
 "motivo": "infortunio",
-"certezza": "certo",
+"certezza": "probabile",
 "titoli": [
-23
+22
 ],
 "fonte": "West Ham Face Austbo Injury Setback as Bowen Nears Return - cwibc.co.id"
-},
-{
-"nome": "Keiber Lamadrid",
-"ruolo": "difensore",
-"importanza": "riserva",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-24
-],
-"fonte": "Keiber Lamadrid Still 'Unavailable' as West Ham Give No Return Timeline After Knee Surgery - 懂球帝"
 }
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Due difensori fuori per infortuni"
+"clima": "neutro",
+"note": "Due difensori infortunati, probabilmente assenti."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Nessuna restrizione di pubblico"
+"note": "Partita in stadio aperto."
 },
-"n_titoli": 26
+"n_titoli": 25
 }
 },
 "Boston Utd|Yeovil|2026-12-19": {
@@ -61616,6 +62163,56 @@
 "porte_chiuse": false,
 "campo_neutro": false,
 "note": ""
+},
+"n_titoli": 1
+}
+},
+"Amedspor|Goztep|2026-12-18": {
+"data": "2026-12-18",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Molte assenze per Amedspor, nessuna per Göztepe"
+},
+"n_titoli": 19
+}
+},
+"Antwerp|Oud-Heverlee Leuven|2026-12-18": {
+"data": "2026-12-18",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione disponibile."
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione disponibile."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessuna informazione rilevante nei titoli."
 },
 "n_titoli": 1
 }
@@ -68940,6 +69537,18 @@
 "data": "2026-12-18",
 "casa": {},
 "ospite": {
+"florian friedl": {
+"nome": "Florian Friedl",
+"ruolo": "portiere",
+"importanza": "titolare",
+"motivo": "squalifica",
+"certezza": "certo",
+"titoli": [
+26
+],
+"fonte": "Werder-Personal: Friedl gesperrt, Regeer fehlt bei Bayern - Internet Wetten",
+"visto": "2026-12-18"
+},
 "friedl": {
 "nome": "Friedl",
 "ruolo": "portiere",
@@ -68974,6 +69583,18 @@
 "fonte": "Hellas Verona - Cremonese, le probabili formazioni | Assente Ekuban, dubbi per Sarr e Bradaric - VeronaSera",
 "visto": "2026-12-18"
 },
+"amin sarr": {
+"nome": "Amin Sarr",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+6
+],
+"fonte": "Südtirol - Hellas Verona, le probabili formazioni | Sarr assente e Baroni riflette sul modulo - VeronaSera",
+"visto": "2026-12-18"
+},
 "sarr": {
 "nome": "Sarr",
 "ruolo": "difensore",
@@ -68988,6 +69609,30 @@
 }
 },
 "ospite": {
+"federico bonazzoli": {
+"nome": "Federico Bonazzoli",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+26
+],
+"fonte": "Convocati per Verona: Bonazzoli out. Cremo: 19 infortuni da agosto, le domande restano aperte - Sportgrigiorosso",
+"visto": "2026-12-18"
+},
+"collocolo": {
+"nome": "Collocolo",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+39
+],
+"fonte": "QUI CREMONESE | Out Bonazzoli e Collocolo, i due grigiorossi non ci saranno con l'Hellas - TgGialloblu",
+"visto": "2026-12-18"
+},
 "tommaso barbieri": {
 "nome": "Tommaso Barbieri",
 "ruolo": "difensore",
@@ -69015,7 +69660,21 @@
 "Lecce|Inter|2026-12-18": {
 "data": "2026-12-18",
 "casa": {},
-"ospite": {}
+"ospite": {
+"diouf": {
+"nome": "Diouf",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+12,
+27
+],
+"fonte": "Serie A, le probabili formazioni della 16ª giornata: l'Inter senza Diouf a Lecce, torna Kolo Muani, il Bologna perde Ferguson - WilliamHillNews",
+"visto": "2026-12-18"
+}
+}
 },
 "West Brom|Sheffield United|2026-12-18": {
 "data": "2026-12-18",
@@ -69193,11 +69852,11 @@
 "james beadle": {
 "nome": "James Beadle",
 "ruolo": "portiere",
-"importanza": "titolare",
+"importanza": "stella",
 "motivo": "squalifica",
 "certezza": "certo",
 "titoli": [
-2
+1
 ],
 "fonte": "Birmingham City news: Keeper James Beadle learns from suspension - BBC",
 "visto": "2026-12-18"
@@ -69207,25 +69866,13 @@
 "edvin austbo": {
 "nome": "Edvin Austbo",
 "ruolo": "difensore",
-"importanza": "riserva",
+"importanza": "stella",
 "motivo": "infortunio",
-"certezza": "certo",
+"certezza": "probabile",
 "titoli": [
-23
+22
 ],
 "fonte": "West Ham Face Austbo Injury Setback as Bowen Nears Return - cwibc.co.id",
-"visto": "2026-12-18"
-},
-"keiber lamadrid": {
-"nome": "Keiber Lamadrid",
-"ruolo": "difensore",
-"importanza": "riserva",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-24
-],
-"fonte": "Keiber Lamadrid Still 'Unavailable' as West Ham Give No Return Timeline After Knee Surgery - 懂球帝",
 "visto": "2026-12-18"
 }
 }
@@ -69520,6 +70167,16 @@
 },
 "Hornchurch|Harrogate|2026-12-19": {
 "data": "2026-12-19",
+"casa": {},
+"ospite": {}
+},
+"Amedspor|Goztep|2026-12-18": {
+"data": "2026-12-18",
+"casa": {},
+"ospite": {}
+},
+"Antwerp|Oud-Heverlee Leuven|2026-12-18": {
+"data": "2026-12-18",
 "casa": {},
 "ospite": {}
 }
