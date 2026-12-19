@@ -44192,6 +44192,606 @@
 "n_titoli": 50
 }
 },
+"702ae0b249a5a018f1354402bf80095e13a32b08": {
+"data": "2026-12-19",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione su assenti"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione su assenti"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessuna informazione su porte chiuse"
+},
+"n_titoli": 28
+}
+},
+"d23cd2f53c52f984de1ab122b123d6a7cc34c1e9": {
+"data": "2026-12-19",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 15
+}
+},
+"071f2b171a97aa63a55f0c11677fc549d308210e": {
+"data": "2026-12-19",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione su porte chiuse"
+},
+"n_titoli": 16
+}
+},
+"bf4d8c8fafb7fb76e86d9d6ccdb75371d0eb6d26": {
+"data": "2026-12-19",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenze"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenze"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione su porte chiuse"
+},
+"n_titoli": 16
+}
+},
+"2815872cf627eba62295c8c70da8fca8f9a00556": {
+"data": "2026-12-19",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Larkeche",
+"ruolo": "difensore",
+"importanza": "riserva",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+4
+],
+"fonte": "Reds assess Larkeche loan after injury - Barnsley Chronicle"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna info aggiuntiva"
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Ilias Bronkhorst",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+21
+],
+"fonte": "Huddersfield Town digest: Ilias Bronkhorst injury blow as three back in contention - We Are Terriers"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna info aggiuntiva"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione su porte chiuse"
+},
+"n_titoli": 24
+}
+},
+"b96689c3a73afebd83fcf802ba3516d2395d2fe9": {
+"data": "2026-12-19",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "James Beadle",
+"ruolo": "portiere",
+"importanza": "riserva",
+"motivo": "squalifica",
+"certezza": "certo",
+"titoli": [
+1
+],
+"fonte": "Birmingham City news: Keeper James Beadle learns from suspension - BBC"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Solo un portiere sospeso"
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Edvin Austbo",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "probabile",
+"titoli": [
+22
+],
+"fonte": "West Ham Face Austbo Injury Setback as Bowen Nears Return - cwibc.co.id"
+},
+{
+"nome": "Keiber Lamadrid",
+"ruolo": "centrocampista",
+"importanza": "riserva",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+24
+],
+"fonte": "Keiber Lamadrid Still 'Unavailable' as West Ham Give No Return Timeline After Knee Surgery - 懂球帝"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Due assenti per infortuni"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Entrambe le squadre con qualche assenza"
+},
+"n_titoli": 25
+}
+},
+"73574ec38d8740d3c37aa18df39dbc7f2b2a8a96": {
+"data": "2026-12-19",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Jannik Schuster",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+5,
+9
+],
+"fonte": "Brentford Confirm Schuster Surgery as Andrews Updates Squad - cwibc.co.id"
+},
+{
+"nome": "Hugo Larsson",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+21
+],
+"fonte": "Hugo Larsson out of Brentford London derby with injury, Alvaro Arbeloa says - 懂球帝"
+},
+{
+"nome": "Bassey",
+"ruolo": "difensore",
+"importanza": "riserva",
+"motivo": "squalifica",
+"certezza": "certo",
+"titoli": [
+22
+],
+"fonte": "Fulham v Brentford: Bassey suspended as Arbeloa makes four changes - 懂球帝"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Numerosi infortuni indeboliscono la squadra"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "positivo",
+"note": "Quasi al completo, solo Livramento assente"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessuna informazione aggiuntiva"
+},
+"n_titoli": 39
+}
+},
+"95ef1f1374a4179a5f173c8bcc1dbf1ad649f7c4": {
+"data": "2026-12-19",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Agyemang",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+12
+],
+"fonte": "Agyemang out for up to eight weeks with knee injury - Yahoo"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Infortuni preoccupanti, derby difficile"
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Calum Chambers",
+"ruolo": "difensore",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+13
+],
+"fonte": "Calum Chambers has surgery, as Dylan Lawlor and Isaak Davies return for Cardiff City - BBC"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Chambers fuori, altri tornano in forma"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Derby importante, entrambe le squadre con assenti chiave"
+},
+"n_titoli": 28
+}
+},
+"d233dee6144fd6bb11feea0ef998be5ce470df30": {
+"data": "2026-12-19",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessuna informazione su assenze o turnover"
+},
+"n_titoli": 4
+}
+},
+"2c177df786bc31ed1c709a21dddcf3abd7fd50bf": {
+"data": "2026-12-19",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna assenza confermata per Millwall"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna assenza confermata per Charlton"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita in stadio aperto"
+},
+"n_titoli": 16
+}
+},
+"8c094ae651b5455d9b4f38754c6b34bdb3151ac1": {
+"data": "2026-12-19",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Aggiornamento infortuni su tre giocatori, nessuna esclusione certa."
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Jack Fitzwater",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+18
+],
+"fonte": "Exeter City: Jack Fitzwater and Jake Doyle-Hayes out for months - BBC"
+},
+{
+"nome": "Jake Doyle-Hayes",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+18
+],
+"fonte": "Exeter City: Jack Fitzwater and Jake Doyle-Hayes out for months - BBC"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Due titolari out per mesi, grave emergenza difensiva e di centrocampo."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Molti titoli confusi con rugby (Saints/Chiefs); solo [7] e [18] pertinenti."
+},
+"n_titoli": 18
+}
+},
+"c05aa04d67ac815bb9e07e590ca5865a95e9f9f9": {
+"data": "2026-12-19",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Keeley",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+11
+],
+"fonte": "Luton's Keeley to miss most of season with knee injury - BBC"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 13
+}
+},
+"7f9fcf0bf826f7929373b9ea705e03aa0601b6db": {
+"data": "2026-12-19",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna assenza confermata per Swansea."
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Harry Clarke",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "probabile",
+"titoli": [
+15
+],
+"fonte": "PNE injury news on Harry Clarke, Liam Lindsay and Caleb Wiley - Lancashire Evening Post"
+},
+{
+"nome": "Liam Lindsay",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "probabile",
+"titoli": [
+15
+],
+"fonte": "PNE injury news on Harry Clarke, Liam Lindsay and Caleb Wiley - Lancashire Evening Post"
+},
+{
+"nome": "Caleb Wiley",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "probabile",
+"titoli": [
+15,
+17
+],
+"fonte": "PNE injury news on Harry Clarke, Liam Lindsay and Caleb Wiley - Lancashire Evening Post"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Preston ha tre infortunati."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita in stadio aperto."
+},
+"n_titoli": 21
+}
+},
+"322aa36519ee965d5eaf0c5ec6df2215589699f6": {
+"data": "2026-12-19",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 32
+}
+},
+"90434614dcc5832baad3bd5928bde855082863b9": {
+"data": "2026-12-19",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 10
+}
+},
+"152f2612975df937da573c49bca8063611db6976": {
+"data": "2026-12-19",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna notizia su infortuni o squalifiche dai titoli."
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Juanma Herzog",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "altro",
+"certezza": "in dubbio",
+"titoli": [
+14
+],
+"fonte": "Juanma Herzog, convocado con la Selección Española Sub-21 - UD Las Palmas"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Miyashiro out, Herzog in nazionale U21. Sandro e Rafa Cruz convocati."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Gara valida per la 19ª giornata di Segunda División."
+},
+"n_titoli": 14
+}
+},
 "_ultima": {
 "Konyaspor|Gaziantep|2026-12-05": {
 "data": "2026-12-05",
@@ -57684,27 +58284,29 @@
 "titoli": [
 5
 ],
-"fonte": "Konyaspor’da kadro dışı kalmıştı! Guilherme Sitya’nın yeni takımı belli oldu - Haber Dairesi"
+"fonte": "Konyaspor’da kadro dışı kalmıştı! Guilherme Sitya’nın yeni takımı belli oldu - Haber Dairesi",
+"visto": "2026-12-19",
+"memoria": true
 }
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione aggiuntiva"
+"note": "Nessuna informazione su assenti"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione aggiuntiva"
+"note": "Nessuna informazione su assenti"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "nessuna informazione aggiuntiva"
+"note": "Nessuna informazione su porte chiuse"
 },
-"n_titoli": 27
+"n_titoli": 28
 }
 },
 "Karlsruhe|Dresden|2026-12-19": {
@@ -57729,7 +58331,7 @@
 "campo_neutro": false,
 "note": ""
 },
-"n_titoli": 12
+"n_titoli": 15
 }
 },
 "St Pauli|Hertha|2026-12-19": {
@@ -57740,21 +58342,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": ""
+"note": "nessuna informazione su assenti"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": ""
+"note": "nessuna informazione su assenti"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": ""
+"note": "nessuna informazione su porte chiuse"
 },
-"n_titoli": 13
+"n_titoli": 16
 }
 },
 "Wolfsburg|Bielefeld|2026-12-19": {
@@ -57765,21 +58367,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna informazione su assenze"
+"note": "nessuna informazione su assenze"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna informazione su assenze"
+"note": "nessuna informazione su assenze"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Nessuna informazione su porte chiuse"
+"note": "nessuna informazione su porte chiuse"
 },
-"n_titoli": 12
+"n_titoli": 16
 }
 },
 "Barnsley|Huddersfield|2026-12-19": {
@@ -57790,7 +58392,7 @@
 {
 "nome": "Larkeche",
 "ruolo": "difensore",
-"importanza": "titolare",
+"importanza": "riserva",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
@@ -57802,7 +58404,7 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna novità rilevante"
+"note": "nessuna info aggiuntiva"
 },
 "ospite": {
 "assenti": [
@@ -57813,22 +58415,22 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-23
+21
 ],
 "fonte": "Huddersfield Town digest: Ilias Bronkhorst injury blow as three back in contention - We Are Terriers"
 }
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Infortunio chiave"
+"clima": "neutro",
+"note": "nessuna info aggiuntiva"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Partita regolare senza restrizioni"
+"note": "nessuna informazione su porte chiuse"
 },
-"n_titoli": 26
+"n_titoli": 24
 }
 },
 "Birmingham|West Ham|2026-12-19": {
@@ -57839,7 +58441,7 @@
 {
 "nome": "James Beadle",
 "ruolo": "portiere",
-"importanza": "stella",
+"importanza": "riserva",
 "motivo": "squalifica",
 "certezza": "certo",
 "titoli": [
@@ -57856,24 +58458,26 @@
 "titoli": [
 4
 ],
-"fonte": "Tomoki Iwata injury leaves Birmingham awaiting assessment before West Ham - Dave.Sport"
+"fonte": "Tomoki Iwata injury leaves Birmingham awaiting assessment before West Ham - Dave.Sport",
+"visto": "2026-12-19",
+"memoria": true
 }
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "negativo",
-"note": ""
+"clima": "neutro",
+"note": "Solo un portiere sospeso"
 },
 "ospite": {
 "assenti": [
 {
-"nome": "Edvin Austbø",
+"nome": "Edvin Austbo",
 "ruolo": "difensore",
 "importanza": "titolare",
 "motivo": "infortunio",
-"certezza": "certo",
+"certezza": "probabile",
 "titoli": [
-20
+22
 ],
 "fonte": "West Ham Face Austbo Injury Setback as Bowen Nears Return - cwibc.co.id"
 },
@@ -57884,35 +58488,35 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-22
+24
 ],
 "fonte": "Keiber Lamadrid Still 'Unavailable' as West Ham Give No Return Timeline After Knee Surgery - 懂球帝"
 },
 {
-"nome": "Edvin Austbo",
+"nome": "Edvin Austbø",
 "ruolo": "difensore",
-"importanza": "stella",
+"importanza": "titolare",
 "motivo": "infortunio",
-"certezza": "probabile",
+"certezza": "certo",
 "titoli": [
-22
+20
 ],
 "fonte": "West Ham Face Austbo Injury Setback as Bowen Nears Return - cwibc.co.id",
-"visto": "2026-12-18",
+"visto": "2026-12-19",
 "memoria": true
 }
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": ""
+"note": "Due assenti per infortuni"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Entrambe le squadre con assenze importanti"
+"note": "Entrambe le squadre con qualche assenza"
 },
-"n_titoli": 23
+"n_titoli": 25
 }
 },
 "Boston Utd|Yeovil|2026-12-19": {
@@ -57952,9 +58556,10 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-5
+5,
+9
 ],
-"fonte": "Brentford injury news: Keith Andrews reveals Jannik Schuster surgery in latest Bees fitness update - Sports Mole"
+"fonte": "Brentford Confirm Schuster Surgery as Andrews Updates Squad - cwibc.co.id"
 },
 {
 "nome": "Hugo Larsson",
@@ -57963,11 +58568,20 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-8
+21
 ],
-"fonte": "Hugo Larsson out of Brentford London derby with injury, Alvaro Arbeloa says - 懂球帝",
-"visto": "2026-12-18",
-"memoria": true
+"fonte": "Hugo Larsson out of Brentford London derby with injury, Alvaro Arbeloa says - 懂球帝"
+},
+{
+"nome": "Bassey",
+"ruolo": "difensore",
+"importanza": "riserva",
+"motivo": "squalifica",
+"certezza": "certo",
+"titoli": [
+22
+],
+"fonte": "Fulham v Brentford: Bassey suspended as Arbeloa makes four changes - 懂球帝"
 },
 {
 "nome": "Ethan Bassey",
@@ -57985,8 +58599,8 @@
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": "assenza per infortunio"
+"clima": "negativo",
+"note": "Numerosi infortuni indeboliscono la squadra"
 },
 "ospite": {
 "assenti": [
@@ -58006,15 +58620,15 @@
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna assenza nota"
+"clima": "positivo",
+"note": "Quasi al completo, solo Livramento assente"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "partita regolare"
+"note": "Nessuna informazione aggiuntiva"
 },
-"n_titoli": 35
+"n_titoli": 39
 }
 },
 "Bristol City|Cardiff|2026-12-19": {
@@ -58029,7 +58643,7 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-13
+12
 ],
 "fonte": "Agyemang out for up to eight weeks with knee injury - Yahoo"
 }
@@ -58037,18 +58651,18 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "assenze per infortuni"
+"note": "Infortuni preoccupanti, derby difficile"
 },
 "ospite": {
 "assenti": [
 {
 "nome": "Calum Chambers",
 "ruolo": "difensore",
-"importanza": "titolare",
+"importanza": "stella",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-14
+13
 ],
 "fonte": "Calum Chambers has surgery, as Dylan Lawlor and Isaak Davies return for Cardiff City - BBC"
 }
@@ -58056,14 +58670,14 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "un difensore fuori"
+"note": "Chambers fuori, altri tornano in forma"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "derby con assenze"
+"note": "Derby importante, entrambe le squadre con assenti chiave"
 },
-"n_titoli": 29
+"n_titoli": 28
 }
 },
 "Millwall|Charlton|2026-12-19": {
@@ -58101,7 +58715,7 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna assenza confermata"
+"note": "Nessuna assenza confermata per Millwall"
 },
 "ospite": {
 "assenti": [
@@ -58122,14 +58736,14 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna assenza confermata"
+"note": "Nessuna assenza confermata per Charlton"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "partita regolare"
+"note": "Partita in stadio aperto"
 },
-"n_titoli": 15
+"n_titoli": 16
 }
 },
 "Northampton|Exeter|2026-12-19": {
@@ -58146,7 +58760,9 @@
 "titoli": [
 7
 ],
-"fonte": "Cobblers injury update - latest on Wormleighton, Hoskins and Shaw - Northampton Chronicle and Echo"
+"fonte": "Cobblers injury update - latest on Wormleighton, Hoskins and Shaw - Northampton Chronicle and Echo",
+"visto": "2026-12-19",
+"memoria": true
 },
 {
 "nome": "Hoskins",
@@ -58157,7 +58773,9 @@
 "titoli": [
 7
 ],
-"fonte": "Cobblers injury update - latest on Wormleighton, Hoskins and Shaw - Northampton Chronicle and Echo"
+"fonte": "Cobblers injury update - latest on Wormleighton, Hoskins and Shaw - Northampton Chronicle and Echo",
+"visto": "2026-12-19",
+"memoria": true
 },
 {
 "nome": "Shaw",
@@ -58168,7 +58786,9 @@
 "titoli": [
 7
 ],
-"fonte": "Cobblers injury update - latest on Wormleighton, Hoskins and Shaw - Northampton Chronicle and Echo"
+"fonte": "Cobblers injury update - latest on Wormleighton, Hoskins and Shaw - Northampton Chronicle and Echo",
+"visto": "2026-12-19",
+"memoria": true
 },
 {
 "nome": "Dowson",
@@ -58186,8 +58806,8 @@
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Infortuni recenti indeboliscono la squadra"
+"clima": "neutro",
+"note": "Aggiornamento infortuni su tre giocatori, nessuna esclusione certa."
 },
 "ospite": {
 "assenti": [
@@ -58198,11 +58818,9 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-12
+18
 ],
-"fonte": "Exeter City: Jack Fitzwater and Jake Doyle-Hayes out for months - BBC",
-"visto": "2026-12-18",
-"memoria": true
+"fonte": "Exeter City: Jack Fitzwater and Jake Doyle-Hayes out for months - BBC"
 },
 {
 "nome": "Jake Doyle-Hayes",
@@ -58211,24 +58829,22 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-12
+18
 ],
-"fonte": "Exeter City: Jack Fitzwater and Jake Doyle-Hayes out for months - BBC",
-"visto": "2026-12-18",
-"memoria": true
+"fonte": "Exeter City: Jack Fitzwater and Jake Doyle-Hayes out for months - BBC"
 }
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Nessuna novità su assenze"
+"clima": "negativo",
+"note": "Due titolari out per mesi, grave emergenza difensiva e di centrocampo."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Partita regolare senza restrizioni"
+"note": "Molti titoli confusi con rugby (Saints/Chiefs); solo [7] e [18] pertinenti."
 },
-"n_titoli": 16
+"n_titoli": 18
 }
 },
 "Sheffield Weds|Luton|2026-12-19": {
@@ -58238,14 +58854,14 @@
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Nessuna assenza segnalata"
+"clima": "neutro",
+"note": ""
 },
 "ospite": {
 "assenti": [
 {
 "nome": "Keeley",
-"ruolo": "difensore",
+"ruolo": "centrocampista",
 "importanza": "titolare",
 "motivo": "infortunio",
 "certezza": "certo",
@@ -58258,12 +58874,12 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Infortunio di Keeley"
+"note": ""
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Partita regolare"
+"note": ""
 },
 "n_titoli": 13
 }
@@ -58300,19 +58916,19 @@
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "negativo",
-"note": "molti infortuni non specificati"
+"clima": "neutro",
+"note": "Nessuna assenza confermata per Swansea."
 },
 "ospite": {
 "assenti": [
 {
 "nome": "Harry Clarke",
-"ruolo": "difensore",
+"ruolo": "centrocampista",
 "importanza": "titolare",
 "motivo": "infortunio",
-"certezza": "certo",
+"certezza": "probabile",
 "titoli": [
-12
+15
 ],
 "fonte": "PNE injury news on Harry Clarke, Liam Lindsay and Caleb Wiley - Lancashire Evening Post"
 },
@@ -58321,9 +58937,9 @@
 "ruolo": "difensore",
 "importanza": "titolare",
 "motivo": "infortunio",
-"certezza": "certo",
+"certezza": "probabile",
 "titoli": [
-12
+15
 ],
 "fonte": "PNE injury news on Harry Clarke, Liam Lindsay and Caleb Wiley - Lancashire Evening Post"
 },
@@ -58332,9 +58948,10 @@
 "ruolo": "difensore",
 "importanza": "titolare",
 "motivo": "infortunio",
-"certezza": "certo",
+"certezza": "probabile",
 "titoli": [
-12
+15,
+17
 ],
 "fonte": "PNE injury news on Harry Clarke, Liam Lindsay and Caleb Wiley - Lancashire Evening Post"
 },
@@ -58347,20 +58964,22 @@
 "titoli": [
 14
 ],
-"fonte": "Preston North End injury updates on Ali McCann and Caleb Wiley - Lancashire Evening Post"
+"fonte": "Preston North End injury updates on Ali McCann and Caleb Wiley - Lancashire Evening Post",
+"visto": "2026-12-19",
+"memoria": true
 }
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "negativo",
-"note": "numerosi assenti chiave"
+"clima": "neutro",
+"note": "Preston ha tre infortunati."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "partita importante per entrambe le squadre"
+"note": "Partita in stadio aperto."
 },
-"n_titoli": 18
+"n_titoli": 21
 }
 },
 "Watford|Bolton|2026-12-19": {
@@ -58371,7 +58990,7 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna assenza segnalata"
+"note": ""
 },
 "ospite": {
 "assenti": [
@@ -58392,14 +59011,14 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna assenza segnalata"
+"note": ""
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "partita regolare"
+"note": ""
 },
-"n_titoli": 30
+"n_titoli": 32
 }
 },
 "Woking|Eastleigh|2026-12-19": {
@@ -58449,21 +59068,33 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Miyashiro assente, squadra senza grandi novità"
+"note": "Nessuna notizia su infortuni o squalifiche dai titoli."
 },
 "ospite": {
-"assenti": [],
+"assenti": [
+{
+"nome": "Juanma Herzog",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "altro",
+"certezza": "in dubbio",
+"titoli": [
+14
+],
+"fonte": "Juanma Herzog, convocado con la Selección Española Sub-21 - UD Las Palmas"
+}
+],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna assenza segnalata"
+"note": "Miyashiro out, Herzog in nazionale U21. Sandro e Rafa Cruz convocati."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Partita senza restrizioni né grandi cambi"
+"note": "Gara valida per la 19ª giornata di Segunda División."
 },
-"n_titoli": 13
+"n_titoli": 14
 }
 },
 "Sevilla|Santander|2026-12-19": {
@@ -58499,21 +59130,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione sugli assenti"
+"note": ""
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione sugli assenti"
+"note": ""
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "nessuna informazione aggiuntiva"
+"note": "Nessuna informazione su assenze o turnover"
 },
-"n_titoli": 3
+"n_titoli": 4
 }
 },
 "Amedspor|Goztep|2026-12-18": {
@@ -58641,21 +59272,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione"
+"note": ""
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione"
+"note": ""
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "nessuna informazione"
+"note": ""
 },
-"n_titoli": 7
+"n_titoli": 10
 }
 },
 "Benevento|Pisa|2026-12-19": {
@@ -65906,7 +66537,7 @@
 "larkeche": {
 "nome": "Larkeche",
 "ruolo": "difensore",
-"importanza": "titolare",
+"importanza": "riserva",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
@@ -65924,7 +66555,7 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-23
+21
 ],
 "fonte": "Huddersfield Town digest: Ilias Bronkhorst injury blow as three back in contention - We Are Terriers",
 "visto": "2026-12-19"
@@ -65937,7 +66568,7 @@
 "james beadle": {
 "nome": "James Beadle",
 "ruolo": "portiere",
-"importanza": "stella",
+"importanza": "riserva",
 "motivo": "squalifica",
 "certezza": "certo",
 "titoli": [
@@ -65960,14 +66591,14 @@
 }
 },
 "ospite": {
-"edvin austbø": {
-"nome": "Edvin Austbø",
+"edvin austbo": {
+"nome": "Edvin Austbo",
 "ruolo": "difensore",
 "importanza": "titolare",
 "motivo": "infortunio",
-"certezza": "certo",
+"certezza": "probabile",
 "titoli": [
-20
+22
 ],
 "fonte": "West Ham Face Austbo Injury Setback as Bowen Nears Return - cwibc.co.id",
 "visto": "2026-12-19"
@@ -65979,22 +66610,22 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-22
+24
 ],
 "fonte": "Keiber Lamadrid Still 'Unavailable' as West Ham Give No Return Timeline After Knee Surgery - 懂球帝",
 "visto": "2026-12-19"
 },
-"edvin austbo": {
-"nome": "Edvin Austbo",
+"edvin austbø": {
+"nome": "Edvin Austbø",
 "ruolo": "difensore",
-"importanza": "stella",
+"importanza": "titolare",
 "motivo": "infortunio",
-"certezza": "probabile",
+"certezza": "certo",
 "titoli": [
-22
+20
 ],
 "fonte": "West Ham Face Austbo Injury Setback as Bowen Nears Return - cwibc.co.id",
-"visto": "2026-12-18"
+"visto": "2026-12-19"
 }
 }
 },
@@ -66013,9 +66644,10 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-5
+5,
+9
 ],
-"fonte": "Brentford injury news: Keith Andrews reveals Jannik Schuster surgery in latest Bees fitness update - Sports Mole",
+"fonte": "Brentford Confirm Schuster Surgery as Andrews Updates Squad - cwibc.co.id",
 "visto": "2026-12-19"
 },
 "hugo larsson": {
@@ -66025,10 +66657,22 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-8
+21
 ],
 "fonte": "Hugo Larsson out of Brentford London derby with injury, Alvaro Arbeloa says - 懂球帝",
-"visto": "2026-12-18"
+"visto": "2026-12-19"
+},
+"bassey": {
+"nome": "Bassey",
+"ruolo": "difensore",
+"importanza": "riserva",
+"motivo": "squalifica",
+"certezza": "certo",
+"titoli": [
+22
+],
+"fonte": "Fulham v Brentford: Bassey suspended as Arbeloa makes four changes - 懂球帝",
+"visto": "2026-12-19"
 },
 "ethan bassey": {
 "nome": "Ethan Bassey",
@@ -66068,7 +66712,7 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-13
+12
 ],
 "fonte": "Agyemang out for up to eight weeks with knee injury - Yahoo",
 "visto": "2026-12-19"
@@ -66078,11 +66722,11 @@
 "calum chambers": {
 "nome": "Calum Chambers",
 "ruolo": "difensore",
-"importanza": "titolare",
+"importanza": "stella",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-14
+13
 ],
 "fonte": "Calum Chambers has surgery, as Dylan Lawlor and Isaak Davies return for Cardiff City - BBC",
 "visto": "2026-12-19"
@@ -66192,10 +66836,10 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-12
+18
 ],
 "fonte": "Exeter City: Jack Fitzwater and Jake Doyle-Hayes out for months - BBC",
-"visto": "2026-12-18"
+"visto": "2026-12-19"
 },
 "jake doyle-hayes": {
 "nome": "Jake Doyle-Hayes",
@@ -66204,10 +66848,10 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-12
+18
 ],
 "fonte": "Exeter City: Jack Fitzwater and Jake Doyle-Hayes out for months - BBC",
-"visto": "2026-12-18"
+"visto": "2026-12-19"
 }
 }
 },
@@ -66217,7 +66861,7 @@
 "ospite": {
 "keeley": {
 "nome": "Keeley",
-"ruolo": "difensore",
+"ruolo": "centrocampista",
 "importanza": "titolare",
 "motivo": "infortunio",
 "certezza": "certo",
@@ -66240,12 +66884,12 @@
 "ospite": {
 "harry clarke": {
 "nome": "Harry Clarke",
-"ruolo": "difensore",
+"ruolo": "centrocampista",
 "importanza": "titolare",
 "motivo": "infortunio",
-"certezza": "certo",
+"certezza": "probabile",
 "titoli": [
-12
+15
 ],
 "fonte": "PNE injury news on Harry Clarke, Liam Lindsay and Caleb Wiley - Lancashire Evening Post",
 "visto": "2026-12-19"
@@ -66255,9 +66899,9 @@
 "ruolo": "difensore",
 "importanza": "titolare",
 "motivo": "infortunio",
-"certezza": "certo",
+"certezza": "probabile",
 "titoli": [
-12
+15
 ],
 "fonte": "PNE injury news on Harry Clarke, Liam Lindsay and Caleb Wiley - Lancashire Evening Post",
 "visto": "2026-12-19"
@@ -66267,9 +66911,10 @@
 "ruolo": "difensore",
 "importanza": "titolare",
 "motivo": "infortunio",
-"certezza": "certo",
+"certezza": "probabile",
 "titoli": [
-12
+15,
+17
 ],
 "fonte": "PNE injury news on Harry Clarke, Liam Lindsay and Caleb Wiley - Lancashire Evening Post",
 "visto": "2026-12-19"
@@ -66327,7 +66972,20 @@
 "visto": "2026-12-19"
 }
 },
-"ospite": {}
+"ospite": {
+"juanma herzog": {
+"nome": "Juanma Herzog",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "altro",
+"certezza": "in dubbio",
+"titoli": [
+14
+],
+"fonte": "Juanma Herzog, convocado con la Selección Española Sub-21 - UD Las Palmas",
+"visto": "2026-12-19"
+}
+}
 },
 "Sevilla|Santander|2026-12-19": {
 "data": "2026-12-19",
