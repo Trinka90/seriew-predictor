@@ -45385,6 +45385,289 @@
 "n_titoli": 24
 }
 },
+"8c4ba24e37057e2df93b1fc9f16e8e4d88c9d9d0": {
+"data": "2026-12-19",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Titolo 4 menziona sakat e cezalılar ma senza nomi specifici."
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessun assente specifico citato per questa partita nei titoli."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Arbitro Yiğit Arslan (titolo 7)."
+},
+"n_titoli": 28
+}
+},
+"33d36ff8f95c484231bc3d7fab9cf55c1968517a": {
+"data": "2026-12-19",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione su assenti nei titoli."
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione su assenti nei titoli."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessuna informazione rilevante nei titoli."
+},
+"n_titoli": 14
+}
+},
+"2a2a8b84bfe77c9a567716e314bbf1ee5c346877": {
+"data": "2026-12-19",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Partita terminata 1-1, pareggio casalingo."
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione rilevante dai titoli."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Pareggio 1-1 nel 16. turno di 2. Bundeslig."
+},
+"n_titoli": 19
+}
+},
+"b07ee18e4977556d96f7226076e058281a09fc7e": {
+"data": "2026-12-19",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessun infortunio o squalifica segnalato per Barnsley."
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Ilias Bronkhorst",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "probabile",
+"titoli": [
+23
+],
+"fonte": "Huddersfield Town digest: Ilias Bronkhorst injury blow as three back in contention - We Are Terriers"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Ilias Bronkhorst fuori per infortunio, probabile assenza."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita di League One senza indicazioni di condizioni particolari."
+},
+"n_titoli": 26
+}
+},
+"3bbb3b5f5f82965e3dbc9717532626cf09b1192c": {
+"data": "2026-12-19",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 3
+}
+},
+"6d5423ad2d368e920d5af55f3c7bea4fc28e4843": {
+"data": "2026-12-19",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Jannik Schuster",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+6,
+9,
+10
+],
+"fonte": "Brentford Confirm Schuster Surgery as Andrews Updates Squad - cwibc.co.id"
+},
+{
+"nome": "Hugo Larsson",
+"ruolo": "attaccante",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+19
+],
+"fonte": "Hugo Larsson out of Brentford London derby with injury, Alvaro Arbeloa says - 懂球帝"
+},
+{
+"nome": "Bassey",
+"ruolo": "centrocampista",
+"importanza": "riserva",
+"motivo": "squalifica",
+"certezza": "certo",
+"titoli": [
+20
+],
+"fonte": "Fulham v Brentford: Bassey suspended as Arbeloa makes four changes - 懂球帝"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Brentford affronta la partita con tre assenti chiave."
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Dan Burn",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+21
+],
+"fonte": "Dan Burn delivers honest injury update as NUFC captain looks ahead to Man City - Shields Gazette"
+},
+{
+"nome": "Tino Livramento",
+"ruolo": "centrocampista",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+27
+],
+"fonte": "Newcastle United drop Tino Livramento return hint as £18m summer signing absent - Shields Gazette"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Newcastle manca di due giocatori chiave."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita regolare senza chiusura stadio."
+},
+"n_titoli": 35
+}
+},
+"911ee643aeeed487f9e89e0d6ceb03dd9284799e": {
+"data": "2026-12-19",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna assenza confermata per Bristol City."
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Calum Chambers",
+"ruolo": "difensore",
+"importanza": "stella",
+"motivo": "squalifica",
+"certezza": "certo",
+"titoli": [
+13
+],
+"fonte": "Calum Chambers has surgery, as Dylan Lawlor and Isaak Davies return for Cardiff City - BBC"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Chambers non disponibile per Cardiff."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita in stadio aperto."
+},
+"n_titoli": 27
+}
+},
+"7712752639ea0c721cb1c9c907579d540b863106": {
+"data": "2026-12-19",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 19
+}
+},
 "_ultima": {
 "Konyaspor|Gaziantep|2026-12-05": {
 "data": "2026-12-05",
@@ -58877,25 +59160,27 @@
 "titoli": [
 6
 ],
-"fonte": "Konyaspor’da kadro dışı kalmıştı! Guilherme Sitya’nın yeni takımı belli oldu - Haber Dairesi"
+"fonte": "Konyaspor’da kadro dışı kalmıştı! Guilherme Sitya’nın yeni takımı belli oldu - Haber Dairesi",
+"visto": "2026-12-19",
+"memoria": true
 }
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessun altro assente segnalato"
+"note": "Titolo 4 menziona sakat e cezalılar ma senza nomi specifici."
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessun infortunio o squalifica segnalati"
+"note": "Nessun assente specifico citato per questa partita nei titoli."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Partita senza restrizioni"
+"note": "Arbitro Yiğit Arslan (titolo 7)."
 },
 "n_titoli": 28
 }
@@ -58908,19 +59193,19 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione su assenti"
+"note": "Nessuna informazione su assenti nei titoli."
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione su assenti"
+"note": "Nessuna informazione su assenti nei titoli."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "nessuna informazione su porte chiuse"
+"note": "Nessuna informazione rilevante nei titoli."
 },
 "n_titoli": 14
 }
@@ -58958,19 +59243,19 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": ""
+"note": "Partita terminata 1-1, pareggio casalingo."
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": ""
+"note": "Nessuna informazione rilevante dai titoli."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": ""
+"note": "Pareggio 1-1 nel 16. turno di 2. Bundeslig."
 },
 "n_titoli": 19
 }
@@ -58989,7 +59274,9 @@
 "titoli": [
 5
 ],
-"fonte": "Reds assess Larkeche loan after injury - Barnsley Chronicle"
+"fonte": "Reds assess Larkeche loan after injury - Barnsley Chronicle",
+"visto": "2026-12-19",
+"memoria": true
 },
 {
 "nome": "Luca Connell",
@@ -59000,13 +59287,15 @@
 "titoli": [
 16
 ],
-"fonte": "Barnsley team news and predicted XI to face MK Dons as Luca Connell injury worries continue - Yahoo"
+"fonte": "Barnsley team news and predicted XI to face MK Dons as Luca Connell injury worries continue - Yahoo",
+"visto": "2026-12-19",
+"memoria": true
 }
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "negativo",
-"note": ""
+"clima": "neutro",
+"note": "Nessun infortunio o squalifica segnalato per Barnsley."
 },
 "ospite": {
 "assenti": [
@@ -59015,24 +59304,24 @@
 "ruolo": "difensore",
 "importanza": "titolare",
 "motivo": "infortunio",
-"certezza": "certo",
+"certezza": "probabile",
 "titoli": [
-24
+23
 ],
 "fonte": "Huddersfield Town digest: Ilias Bronkhorst injury blow as three back in contention - We Are Terriers"
 }
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "negativo",
-"note": ""
+"clima": "neutro",
+"note": "Ilias Bronkhorst fuori per infortunio, probabile assenza."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Entrambe le squadre con assenti per infortunio"
+"note": "Partita di League One senza indicazioni di condizioni particolari."
 },
-"n_titoli": 27
+"n_titoli": 26
 }
 },
 "Birmingham|West Ham|2026-12-19": {
@@ -59129,21 +59418,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna informazione sugli assenti"
+"note": ""
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna informazione sugli assenti"
+"note": ""
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Nessuna informazione su porte chiuse"
+"note": ""
 },
-"n_titoli": 2
+"n_titoli": 3
 }
 },
 "Brentford|Newcastle|2026-12-19": {
@@ -59153,38 +59442,38 @@
 "assenti": [
 {
 "nome": "Jannik Schuster",
-"ruolo": "difensore",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-5
-],
-"fonte": "Brentford Confirm Schuster Surgery as Andrews Updates Squad - cwibc.co.id"
-},
-{
-"nome": "Hugo Larsson",
 "ruolo": "centrocampista",
 "importanza": "titolare",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-18
+6,
+9,
+10
+],
+"fonte": "Brentford Confirm Schuster Surgery as Andrews Updates Squad - cwibc.co.id"
+},
+{
+"nome": "Hugo Larsson",
+"ruolo": "attaccante",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+19
 ],
 "fonte": "Hugo Larsson out of Brentford London derby with injury, Alvaro Arbeloa says - 懂球帝"
 },
 {
 "nome": "Bassey",
-"ruolo": "difensore",
+"ruolo": "centrocampista",
 "importanza": "riserva",
 "motivo": "squalifica",
 "certezza": "certo",
 "titoli": [
-22
+20
 ],
-"fonte": "Fulham v Brentford: Bassey suspended as Arbeloa makes four changes - 懂球帝",
-"visto": "2026-12-19",
-"memoria": true
+"fonte": "Fulham v Brentford: Bassey suspended as Arbeloa makes four changes - 懂球帝"
 },
 {
 "nome": "Ethan Bassey",
@@ -59200,13 +59489,35 @@
 "memoria": true
 }
 ],
-"turnover": "medio",
+"turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Numerosi assenti indeboliscono i Bees"
+"clima": "neutro",
+"note": "Brentford affronta la partita con tre assenti chiave."
 },
 "ospite": {
 "assenti": [
+{
+"nome": "Dan Burn",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+21
+],
+"fonte": "Dan Burn delivers honest injury update as NUFC captain looks ahead to Man City - Shields Gazette"
+},
+{
+"nome": "Tino Livramento",
+"ruolo": "centrocampista",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+27
+],
+"fonte": "Newcastle United drop Tino Livramento return hint as £18m summer signing absent - Shields Gazette"
+},
 {
 "nome": "Amar Dedic",
 "ruolo": "centrocampista",
@@ -59216,7 +59527,9 @@
 "titoli": [
 23
 ],
-"fonte": "Amar Dedic Newcastle United punishment continues after Sunderland ban as Matthias Jaissle makes late U-turn - Shields Gazette"
+"fonte": "Amar Dedic Newcastle United punishment continues after Sunderland ban as Matthias Jaissle makes late U-turn - Shields Gazette",
+"visto": "2026-12-19",
+"memoria": true
 },
 {
 "nome": "Yoane Wissa",
@@ -59227,33 +59540,22 @@
 "titoli": [
 24
 ],
-"fonte": "Man City handed early suspension boost for Newcastle clash after comical Yoane Wissa incident - Sports Mole"
-},
-{
-"nome": "Tino Livramento",
-"ruolo": "difensore",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "probabile",
-"titoli": [
-37
-],
-"fonte": "Tino Livramento injury timeline as Newcastle United provide fresh update after hamstring setback - Shields Gazette",
-"visto": "2026-12-18",
+"fonte": "Man City handed early suspension boost for Newcastle clash after comical Yoane Wissa incident - Sports Mole",
+"visto": "2026-12-19",
 "memoria": true
 }
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Assenti chiave per i Magpies"
+"clima": "neutro",
+"note": "Newcastle manca di due giocatori chiave."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Incontro con molte assenze"
+"note": "Partita regolare senza chiusura stadio."
 },
-"n_titoli": 34
+"n_titoli": 35
 }
 },
 "Bristol City|Cardiff|2026-12-19": {
@@ -59277,16 +59579,16 @@
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "negativo",
-"note": "nessuna assenza confermata"
+"clima": "neutro",
+"note": "Nessuna assenza confermata per Bristol City."
 },
 "ospite": {
 "assenti": [
 {
 "nome": "Calum Chambers",
 "ruolo": "difensore",
-"importanza": "titolare",
-"motivo": "infortunio",
+"importanza": "stella",
+"motivo": "squalifica",
 "certezza": "certo",
 "titoli": [
 13
@@ -59296,15 +59598,15 @@
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Chambers fuori per intervento chirurgico"
+"clima": "neutro",
+"note": "Chambers non disponibile per Cardiff."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "nessuna informazione su porte chiuse"
+"note": "Partita in stadio aperto."
 },
-"n_titoli": 26
+"n_titoli": 27
 }
 },
 "Millwall|Charlton|2026-12-19": {
@@ -59321,7 +59623,9 @@
 "titoli": [
 1
 ],
-"fonte": "Millwall injury update: Fresh setback for Coburn as Neil explains Sturge and Baggott absences - Southwark News"
+"fonte": "Millwall injury update: Fresh setback for Coburn as Neil explains Sturge and Baggott absences - Southwark News",
+"visto": "2026-12-19",
+"memoria": true
 },
 {
 "nome": "Baggott",
@@ -59332,7 +59636,9 @@
 "titoli": [
 1
 ],
-"fonte": "Millwall injury update: Fresh setback for Coburn as Neil explains Sturge and Baggott absences - Southwark News"
+"fonte": "Millwall injury update: Fresh setback for Coburn as Neil explains Sturge and Baggott absences - Southwark News",
+"visto": "2026-12-19",
+"memoria": true
 },
 {
 "nome": "Coburn",
@@ -59345,7 +59651,9 @@
 7,
 8
 ],
-"fonte": "Millwall injury update: Fresh setback for Coburn as Neil explains Sturge and Baggott absences - Southwark News"
+"fonte": "Millwall injury update: Fresh setback for Coburn as Neil explains Sturge and Baggott absences - Southwark News",
+"visto": "2026-12-19",
+"memoria": true
 },
 {
 "nome": "Daniel Kelly",
@@ -59377,7 +59685,7 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Allenatore Neil squalificato per il derby"
+"note": ""
 },
 "ospite": {
 "assenti": [
@@ -59403,9 +59711,9 @@
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Derby tra le due squadre"
+"note": ""
 },
-"n_titoli": 20
+"n_titoli": 19
 }
 },
 "Northampton|Exeter|2026-12-19": {
@@ -67249,9 +67557,9 @@
 "ruolo": "difensore",
 "importanza": "titolare",
 "motivo": "infortunio",
-"certezza": "certo",
+"certezza": "probabile",
 "titoli": [
-24
+23
 ],
 "fonte": "Huddersfield Town digest: Ilias Bronkhorst injury blow as three back in contention - We Are Terriers",
 "visto": "2026-12-19"
@@ -67335,36 +67643,38 @@
 "casa": {
 "jannik schuster": {
 "nome": "Jannik Schuster",
-"ruolo": "difensore",
+"ruolo": "centrocampista",
 "importanza": "titolare",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-5
+6,
+9,
+10
 ],
 "fonte": "Brentford Confirm Schuster Surgery as Andrews Updates Squad - cwibc.co.id",
 "visto": "2026-12-19"
 },
 "hugo larsson": {
 "nome": "Hugo Larsson",
-"ruolo": "centrocampista",
-"importanza": "titolare",
+"ruolo": "attaccante",
+"importanza": "stella",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-18
+19
 ],
 "fonte": "Hugo Larsson out of Brentford London derby with injury, Alvaro Arbeloa says - 懂球帝",
 "visto": "2026-12-19"
 },
 "bassey": {
 "nome": "Bassey",
-"ruolo": "difensore",
+"ruolo": "centrocampista",
 "importanza": "riserva",
 "motivo": "squalifica",
 "certezza": "certo",
 "titoli": [
-22
+20
 ],
 "fonte": "Fulham v Brentford: Bassey suspended as Arbeloa makes four changes - 懂球帝",
 "visto": "2026-12-19"
@@ -67383,6 +67693,30 @@
 }
 },
 "ospite": {
+"dan burn": {
+"nome": "Dan Burn",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+21
+],
+"fonte": "Dan Burn delivers honest injury update as NUFC captain looks ahead to Man City - Shields Gazette",
+"visto": "2026-12-19"
+},
+"tino livramento": {
+"nome": "Tino Livramento",
+"ruolo": "centrocampista",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+27
+],
+"fonte": "Newcastle United drop Tino Livramento return hint as £18m summer signing absent - Shields Gazette",
+"visto": "2026-12-19"
+},
 "amar dedic": {
 "nome": "Amar Dedic",
 "ruolo": "centrocampista",
@@ -67406,18 +67740,6 @@
 ],
 "fonte": "Man City handed early suspension boost for Newcastle clash after comical Yoane Wissa incident - Sports Mole",
 "visto": "2026-12-19"
-},
-"tino livramento": {
-"nome": "Tino Livramento",
-"ruolo": "difensore",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "probabile",
-"titoli": [
-37
-],
-"fonte": "Tino Livramento injury timeline as Newcastle United provide fresh update after hamstring setback - Shields Gazette",
-"visto": "2026-12-18"
 }
 }
 },
@@ -67441,8 +67763,8 @@
 "calum chambers": {
 "nome": "Calum Chambers",
 "ruolo": "difensore",
-"importanza": "titolare",
-"motivo": "infortunio",
+"importanza": "stella",
+"motivo": "squalifica",
 "certezza": "certo",
 "titoli": [
 13
