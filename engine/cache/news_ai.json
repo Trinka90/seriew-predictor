@@ -40583,6 +40583,514 @@
 "n_titoli": 35
 }
 },
+"2521f9e13c3cb38b4f14fcfacaa0fe8789d24059": {
+"data": "2026-12-20",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 17
+}
+},
+"dac8da58efd5e455b1746999be13857508313b04": {
+"data": "2026-12-20",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "tifosi infuriati, crisi squadra"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "positivo",
+"note": "vittoria convincente"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "derby dell'Appennino"
+},
+"n_titoli": 50
+}
+},
+"b29c0fd54d7f8b3ddd51e09a27c344ad96b8e681": {
+"data": "2026-12-20",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna assenza segnalata"
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Callum McGregor",
+"ruolo": "centrocampista",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+8,
+9,
+10
+],
+"fonte": "‘Grade one’ - Celtic reveal extent of Callum McGregor injury with Rangers clash looming - The Scotsman"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "McGregor fuori per infortunio"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita regolare senza restrizioni"
+},
+"n_titoli": 16
+}
+},
+"5a9ea86833881dce89db67199f7b3074ba761cfe": {
+"data": "2026-12-20",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione su assenti"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione su assenti"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessuna informazione su porte chiuse"
+},
+"n_titoli": 8
+}
+},
+"20ca089082c4ca13b809015dd45608c1d24fa901": {
+"data": "2026-12-20",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione su porte chiuse"
+},
+"n_titoli": 12
+}
+},
+"e0ffba4337bb642c5336a8e5dd4f6ec55d4420ab": {
+"data": "2026-12-20",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Chetauya fuori per infortunio"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna restrizione di pubblico"
+},
+"n_titoli": 19
+}
+},
+"b00aa56350eff462c3014cc789eba66336fa7671": {
+"data": "2026-12-20",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Teddy Bishop",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "probabile",
+"titoli": [
+9
+],
+"fonte": "Danny Cowley provides worrying Teddy Bishop injury update after Colchester win - Colchester Gazette"
+},
+{
+"nome": "Ellis Iandolo",
+"ruolo": "difensore",
+"importanza": "riserva",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+6
+],
+"fonte": "Ellis Iandolo Injury Timeline: When will the Colchester United star return? - news.bet365.com"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Numerosi infortuni limitano la rosa"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna notizia di assenze"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita regolare senza restrizioni"
+},
+"n_titoli": 31
+}
+},
+"81217555f3171b4cf255b72d173f773530a6ef2d": {
+"data": "2026-12-20",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione sugli assenti"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione sugli assenti"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione aggiuntiva"
+},
+"n_titoli": 29
+}
+},
+"da032ab72f82237225577438ed286e18b5d0057b": {
+"data": "2026-12-20",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Convocazione annunciata per l'ultima partita dell'anno."
+},
+"ospite": {
+"assenti": [],
+"turnover": "medio",
+"nuovo_allenatore": true,
+"clima": "neutro",
+"note": "Prima convocazione di Paco López; inseriti giocatori della cantera."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Ultima giornata dell'anno per entrambe le squadre."
+},
+"n_titoli": 27
+}
+},
+"22357f49dd34ba6e1bcb9a0dc1cd3f28585d063e": {
+"data": "2026-12-20",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Ismaël Baouf",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "squalifica",
+"certezza": "certo",
+"titoli": [
+4
+],
+"fonte": "Ismaël Baouf is voor 1 wedstrijd geschorst - Blessures en schorsingen"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 21
+}
+},
+"0bff52d6f15a6632d7672ac9ed3a92736f0b5799": {
+"data": "2026-12-20",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Valente",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "altro",
+"certezza": "certo",
+"titoli": [
+7,
+8,
+9
+],
+"fonte": "Hulshoff legt uit waarom Valente opnieuw ontbreekt in opstelling Feyenoord - Voetbalzone"
+}
+],
+"turnover": "medio",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Squadra in crisi, formazione molto cambiata in attacco."
+},
+"ospite": {
+"assenti": [],
+"turnover": "medio",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Molti infortuni recenti, ma Thorvaldsen torna disponibile."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Feyenoord cerca di chiudere positivamente un anno turbolento."
+},
+"n_titoli": 37
+}
+},
+"2b91204de24fa933debfe91fb0b16430b96a4057": {
+"data": "2026-12-20",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "medio",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Chema torna disponibile dopo squalifica. Dunk infortunato."
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Malattie nel gruppo e crisi infortuni."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita di Premier League."
+},
+"n_titoli": 24
+}
+},
+"0d07e8252d27cae90e22cea5c99babeaab061923": {
+"data": "2026-12-20",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "positivo",
+"note": "Scontro diretto per la salvezza, Pecorino recuperato e disponibile."
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "positivo",
+"note": "Punto prezioso nella corsa alla salvezza. Ardizzone annunciato nuovo allenatore."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Scontro diretto per la salvezza al Ceravolo, terminato 1-1."
+},
+"n_titoli": 50
+}
+},
+"27d59a010c7c15e5f04b6e547fb70503cd9bf585": {
+"data": "2026-12-20",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Glasner annuncia ulteriore infortunio oltre a Wood e Murillo."
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Moyes segnala sette giocatori a rischio per infortuni."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 28
+}
+},
+"2f17702e704ac6ef5feac721fd605653b9377930": {
+"data": "2026-12-20",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "medio",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Crisi infortuni grave: nove assenti e sette dubbi."
+},
+"ospite": {
+"assenti": [],
+"turnover": "medio",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Tre nuovi infortuni e calendario faticoso di 14 partite."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Sunderland in grave emergenza infortuni; Palace con calendario pesante."
+},
+"n_titoli": 50
+}
+},
+"a64ab68d8a4dc497eaca05896c4e87e348ba0ddb": {
+"data": "2026-12-20",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Ismajli",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+2
+],
+"fonte": "Infortunio per Ismajli in Torino-Cagliari: ecco perché ha lasciato il campo - Toro.it"
+},
+{
+"nome": "Mandragora",
+"ruolo": "centrocampista",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+3
+],
+"fonte": "Infortunio Mandragora: problema muscolare nel finale di Torino-Cagliari - Toro.it"
+},
+{
+"nome": "Vlasic",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "altro",
+"certezza": "certo",
+"titoli": [
+4
+],
+"fonte": "Le ultime dal Grande Torino: Oristanio titolare, ancora fuori Vlasic - Toro.it"
+},
+{
+"nome": "Zapata",
+"ruolo": "attaccante",
+"importanza": "riserva",
+"motivo": "altro",
+"certezza": "certo",
+"titoli": [
+7
+],
+"fonte": "Torino, allarme infermeria: Zapata verso il forfait. Cacciamani... - Toro News"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "positivo",
+"note": "Torino vince 1-0, squadra in forma"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Cagliari perde 0-1, squadra in difficoltà"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita a porte aperte, risultato 1-0 Torino"
+},
+"n_titoli": 50
+}
+},
 "_ultima": {
 "Erzurumspor|Kocaelispor|2026-12-06": {
 "data": "2026-12-06",
@@ -51837,7 +52345,9 @@
 "titoli": [
 10
 ],
-"fonte": "Fiorentina, infortunio per Pedro Gonçalves - Fantacalcio"
+"fonte": "Fiorentina, infortunio per Pedro Gonçalves - Fantacalcio",
+"visto": "2026-12-20",
+"memoria": true
 },
 {
 "nome": "Valdepeñas",
@@ -51856,7 +52366,7 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "Contestazione tifosi, sconfitta pesante"
+"note": "tifosi infuriati, crisi squadra"
 },
 "ospite": {
 "assenti": [
@@ -51890,12 +52400,12 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "positivo",
-"note": "Vittoria convincente, buona forma"
+"note": "vittoria convincente"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Partita finita 1-3 per il Bologna"
+"note": "derby dell'Appennino"
 },
 "n_titoli": 50
 }
@@ -51906,27 +52416,46 @@
 "casa": {
 "assenti": [
 {
-"nome": "Vlasic",
+"nome": "Ismajli",
 "ruolo": "difensore",
 "importanza": "titolare",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-1,
-2,
-5
+2
+],
+"fonte": "Infortunio per Ismajli in Torino-Cagliari: ecco perché ha lasciato il campo - Toro.it"
+},
+{
+"nome": "Mandragora",
+"ruolo": "centrocampista",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+3
+],
+"fonte": "Infortunio Mandragora: problema muscolare nel finale di Torino-Cagliari - Toro.it"
+},
+{
+"nome": "Vlasic",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "altro",
+"certezza": "certo",
+"titoli": [
+4
 ],
 "fonte": "Le ultime dal Grande Torino: Oristanio titolare, ancora fuori Vlasic - Toro.it"
 },
 {
 "nome": "Zapata",
 "ruolo": "attaccante",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "probabile",
+"importanza": "riserva",
+"motivo": "altro",
+"certezza": "certo",
 "titoli": [
-4,
-20
+7
 ],
 "fonte": "Torino, allarme infermeria: Zapata verso il forfait. Cacciamani... - Toro News"
 },
@@ -51946,20 +52475,20 @@
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Nessuna informazione sul clima"
+"clima": "positivo",
+"note": "Torino vince 1-0, squadra in forma"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Nessuna informazione sul clima"
+"clima": "negativo",
+"note": "Cagliari perde 0-1, squadra in difficoltà"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Nessuna informazione sul campo"
+"note": "Partita a porte aperte, risultato 1-0 Torino"
 },
 "n_titoli": 50
 }
@@ -53372,19 +53901,19 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione su assenti"
+"note": ""
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione su assenti"
+"note": ""
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "partita senza indicazioni particolari"
+"note": ""
 },
 "n_titoli": 17
 }
@@ -53428,7 +53957,9 @@
 "titoli": [
 6
 ],
-"fonte": "Aberdeen Kristers Tobers and Mats Knoester return timeline - Press and Journal"
+"fonte": "Aberdeen Kristers Tobers and Mats Knoester return timeline - Press and Journal",
+"visto": "2026-12-20",
+"memoria": true
 },
 {
 "nome": "Mats Knoester",
@@ -53439,16 +53970,31 @@
 "titoli": [
 6
 ],
-"fonte": "Aberdeen Kristers Tobers and Mats Knoester return timeline - Press and Journal"
+"fonte": "Aberdeen Kristers Tobers and Mats Knoester return timeline - Press and Journal",
+"visto": "2026-12-20",
+"memoria": true
 }
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Due difensori titolari out per infortunio con timeline di rientro."
+"note": "Nessuna assenza segnalata"
 },
 "ospite": {
 "assenti": [
+{
+"nome": "Callum McGregor",
+"ruolo": "centrocampista",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+8,
+9,
+10
+],
+"fonte": "‘Grade one’ - Celtic reveal extent of Callum McGregor injury with Rangers clash looming - The Scotsman"
+},
 {
 "nome": "Alistair Johnston",
 "ruolo": "difensore",
@@ -53466,14 +54012,14 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "Capitano McGregor out (grade one), Johnston in dubbio, 7 assenti totali."
+"note": "McGregor fuori per infortunio"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Celtic privo del capitano McGregor, Aberdeen senza due difensori."
+"note": "Partita regolare senza restrizioni"
 },
-"n_titoli": 14
+"n_titoli": 16
 }
 },
 "Halifax|Solihull|2026-12-20": {
@@ -53509,21 +54055,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Titolo [2] accenna a questioni di personale ma non nomina giocatori specifici."
+"note": "Nessuna informazione su assenti"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessun titolo con informazioni su assenze per questa partita."
+"note": "Nessuna informazione su assenti"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Nessuna informazione rilevante estratta dai titoli forniti."
+"note": "Nessuna informazione su porte chiuse"
 },
-"n_titoli": 6
+"n_titoli": 8
 }
 },
 "Hannover|Kaiserslautern|2026-12-20": {
@@ -53558,20 +54104,20 @@
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "positivo",
-"note": "Vittoria 3:2 contro Braunschweig"
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Sconfitta in trasferta, described as 'glücklos'"
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Nessuna informazione speciale nei titoli"
+"note": "nessuna informazione su porte chiuse"
 },
 "n_titoli": 12
 }
@@ -53609,7 +54155,7 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione su assenze"
+"note": "nessuna informazione su assenti"
 },
 "ospite": {
 "assenti": [
@@ -53630,14 +54176,14 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "un giocatore fuori per infortunio"
+"note": "Chetauya fuori per infortunio"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "nessuna informazione aggiuntiva"
+"note": "nessuna restrizione di pubblico"
 },
-"n_titoli": 18
+"n_titoli": 19
 }
 },
 "Colchester|Fleetwood Town|2026-12-20": {
@@ -53647,24 +54193,23 @@
 "assenti": [
 {
 "nome": "Teddy Bishop",
-"ruolo": "attaccante",
-"importanza": "stella",
+"ruolo": "centrocampista",
+"importanza": "titolare",
 "motivo": "infortunio",
-"certezza": "in dubbio",
+"certezza": "probabile",
 "titoli": [
-10
+9
 ],
 "fonte": "Danny Cowley provides worrying Teddy Bishop injury update after Colchester win - Colchester Gazette"
 },
 {
 "nome": "Ellis Iandolo",
-"ruolo": "attaccante",
-"importanza": "stella",
+"ruolo": "difensore",
+"importanza": "riserva",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-6,
-7
+6
 ],
 "fonte": "Ellis Iandolo Injury Timeline: When will the Colchester United star return? - news.bet365.com"
 }
@@ -53672,21 +54217,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "Allenatore chiede aiuto ai tifosi per coprire le assenze."
+"note": "Numerosi infortuni limitano la rosa"
 },
 "ospite": {
 "assenti": [],
-"turnover": "medio",
+"turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Rientro da partita di coppa contro l'Everton."
+"note": "Nessuna notizia di assenze"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Scontro diretto in League Two."
+"note": "Partita regolare senza restrizioni"
 },
-"n_titoli": 34
+"n_titoli": 31
 }
 },
 "Samsunspor|Gaziantep|2026-12-20": {
@@ -53697,19 +54242,19 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessun assente specifico citato nei titoli."
+"note": "nessuna informazione sugli assenti"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Titoli su assenti riferiti al match precedente con Beşiktaş."
+"note": "nessuna informazione sugli assenti"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Nessuna informazione specifica su assenti per questa partita."
+"note": "nessuna informazione aggiuntiva"
 },
 "n_titoli": 29
 }
@@ -53722,19 +54267,19 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Convocazione annunciata, nessuna assenza specifica nei titoli."
+"note": "Convocazione annunciata per l'ultima partita dell'anno."
 },
 "ospite": {
 "assenti": [],
-"turnover": "nessuno",
+"turnover": "medio",
 "nuovo_allenatore": true,
 "clima": "neutro",
-"note": "Prima convocazione di Paco López; cantera chiamata in aiuto."
+"note": "Prima convocazione di Paco López; inseriti giocatori della cantera."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Ultimo incontro dell'anno per entrambe le squadre."
+"note": "Ultima giornata dell'anno per entrambe le squadre."
 },
 "n_titoli": 27
 }
@@ -53759,21 +54304,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Baouf squalificato per una gara."
+"note": ""
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna assenza rilevante nei titoli."
+"note": ""
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Nessuna informazione particolare."
+"note": ""
 },
-"n_titoli": 20
+"n_titoli": 21
 }
 },
 "Feyenoord|Twente|2026-12-20": {
@@ -53784,17 +54329,15 @@
 {
 "nome": "Valente",
 "ruolo": "attaccante",
-"importanza": "stella",
+"importanza": "titolare",
 "motivo": "altro",
 "certezza": "certo",
 "titoli": [
-1,
-5,
-6
+7,
+8,
+9
 ],
-"fonte": "Opstelling Feyenoord: Valente en Ferri op de bank - Voetbalzone",
-"visto": "2026-12-20",
-"memoria": true
+"fonte": "Hulshoff legt uit waarom Valente opnieuw ontbreekt in opstelling Feyenoord - Voetbalzone"
 },
 {
 "nome": "Daan Rots",
@@ -53813,7 +54356,7 @@
 "turnover": "medio",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "Cambiamenti importanti in attacco, Valente in panchina, anno turbolento"
+"note": "Squadra in crisi, formazione molto cambiata in attacco."
 },
 "ospite": {
 "assenti": [
@@ -53831,17 +54374,17 @@
 "memoria": true
 }
 ],
-"turnover": "nessuno",
+"turnover": "medio",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": ""
+"note": "Molti infortuni recenti, ma Thorvaldsen torna disponibile."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": ""
+"note": "Feyenoord cerca di chiudere positivamente un anno turbolento."
 },
-"n_titoli": 35
+"n_titoli": 37
 }
 },
 "Brighton|Ipswich|2026-12-20": {
@@ -53849,22 +54392,22 @@
 "r": {
 "casa": {
 "assenti": [],
-"turnover": "nessuno",
+"turnover": "medio",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessun giocatore chiave assente per Brighton."
+"note": "Chema torna disponibile dopo squalifica. Dunk infortunato."
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Pascal Struijk in dubbio per Ipswich."
+"clima": "negativo",
+"note": "Malattie nel gruppo e crisi infortuni."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Partita in stadio aperto, nessuna informazione di chiusura."
+"note": "Partita di Premier League."
 },
 "n_titoli": 24
 }
@@ -53877,19 +54420,19 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "positivo",
-"note": "Pecorino recuperato, scontro diretto per la salvezza"
+"note": "Scontro diretto per la salvezza, Pecorino recuperato e disponibile."
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
-"nuovo_allenatore": true,
-"clima": "neutro",
-"note": "Nuovo allenatore Ardizzone, trasferta difficile per la salvezza"
+"nuovo_allenatore": false,
+"clima": "positivo",
+"note": "Punto prezioso nella corsa alla salvezza. Ardizzone annunciato nuovo allenatore."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Scontro diretto per la salvezza in Serie B"
+"note": "Scontro diretto per la salvezza al Ceravolo, terminato 1-1."
 },
 "n_titoli": 50
 }
@@ -53908,27 +54451,29 @@
 "titoli": [
 7
 ],
-"fonte": "Nottingham Forest’s Chris Wood out for up to three weeks with hamstring injury – Oliver Glasner - The New York Times"
+"fonte": "Nottingham Forest’s Chris Wood out for up to three weeks with hamstring injury – Oliver Glasner - The New York Times",
+"visto": "2026-12-20",
+"memoria": true
 }
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "Cinque assenze certe, Wood out tre settimane, Murillo squalificato."
+"note": "Glasner annuncia ulteriore infortunio oltre a Wood e Murillo."
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Branthwaite e Tarkowski disponibili, Jesus rientra. Due dubbi."
+"note": "Moyes segnala sette giocatori a rischio per infortuni."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Forest privi di Wood e Murillo, Everton con due dubbi."
+"note": ""
 },
-"n_titoli": 31
+"n_titoli": 28
 }
 },
 "Sunderland|Crystal Palace|2026-12-20": {
@@ -53976,24 +54521,24 @@
 "memoria": true
 }
 ],
-"turnover": "nessuno",
+"turnover": "medio",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": ""
+"clima": "negativo",
+"note": "Crisi infortuni grave: nove assenti e sette dubbi."
 },
 "ospite": {
 "assenti": [],
-"turnover": "nessuno",
+"turnover": "medio",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": ""
+"clima": "negativo",
+"note": "Tre nuovi infortuni e calendario faticoso di 14 partite."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": ""
+"note": "Sunderland in grave emergenza infortuni; Palace con calendario pesante."
 },
-"n_titoli": 46
+"n_titoli": 50
 }
 },
 "Venezia|Monza|2026-12-20": {
@@ -60446,16 +60991,38 @@
 "Torino|Cagliari|2026-12-20": {
 "data": "2026-12-20",
 "casa": {
-"vlasic": {
-"nome": "Vlasic",
+"ismajli": {
+"nome": "Ismajli",
 "ruolo": "difensore",
 "importanza": "titolare",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-1,
-2,
-5
+2
+],
+"fonte": "Infortunio per Ismajli in Torino-Cagliari: ecco perché ha lasciato il campo - Toro.it",
+"visto": "2026-12-20"
+},
+"mandragora": {
+"nome": "Mandragora",
+"ruolo": "centrocampista",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+3
+],
+"fonte": "Infortunio Mandragora: problema muscolare nel finale di Torino-Cagliari - Toro.it",
+"visto": "2026-12-20"
+},
+"vlasic": {
+"nome": "Vlasic",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "altro",
+"certezza": "certo",
+"titoli": [
+4
 ],
 "fonte": "Le ultime dal Grande Torino: Oristanio titolare, ancora fuori Vlasic - Toro.it",
 "visto": "2026-12-20"
@@ -60463,12 +61030,11 @@
 "zapata": {
 "nome": "Zapata",
 "ruolo": "attaccante",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "probabile",
+"importanza": "riserva",
+"motivo": "altro",
+"certezza": "certo",
 "titoli": [
-4,
-20
+7
 ],
 "fonte": "Torino, allarme infermeria: Zapata verso il forfait. Cacciamani... - Toro News",
 "visto": "2026-12-20"
@@ -61353,6 +61919,20 @@
 }
 },
 "ospite": {
+"callum mcgregor": {
+"nome": "Callum McGregor",
+"ruolo": "centrocampista",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+8,
+9,
+10
+],
+"fonte": "‘Grade one’ - Celtic reveal extent of Callum McGregor injury with Rangers clash looming - The Scotsman",
+"visto": "2026-12-20"
+},
 "alistair johnston": {
 "nome": "Alistair Johnston",
 "ruolo": "difensore",
@@ -61415,25 +61995,24 @@
 "casa": {
 "teddy bishop": {
 "nome": "Teddy Bishop",
-"ruolo": "attaccante",
-"importanza": "stella",
+"ruolo": "centrocampista",
+"importanza": "titolare",
 "motivo": "infortunio",
-"certezza": "in dubbio",
+"certezza": "probabile",
 "titoli": [
-10
+9
 ],
 "fonte": "Danny Cowley provides worrying Teddy Bishop injury update after Colchester win - Colchester Gazette",
 "visto": "2026-12-20"
 },
 "ellis iandolo": {
 "nome": "Ellis Iandolo",
-"ruolo": "attaccante",
-"importanza": "stella",
+"ruolo": "difensore",
+"importanza": "riserva",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-6,
-7
+6
 ],
 "fonte": "Ellis Iandolo Injury Timeline: When will the Colchester United star return? - news.bet365.com",
 "visto": "2026-12-20"
@@ -61475,15 +62054,15 @@
 "valente": {
 "nome": "Valente",
 "ruolo": "attaccante",
-"importanza": "stella",
+"importanza": "titolare",
 "motivo": "altro",
 "certezza": "certo",
 "titoli": [
-1,
-5,
-6
+7,
+8,
+9
 ],
-"fonte": "Opstelling Feyenoord: Valente en Ferri op de bank - Voetbalzone",
+"fonte": "Hulshoff legt uit waarom Valente opnieuw ontbreekt in opstelling Feyenoord - Voetbalzone",
 "visto": "2026-12-20"
 },
 "daan rots": {
