@@ -40212,6 +40212,377 @@
 "n_titoli": 50
 }
 },
+"451069db4e3679dcdc89a14b6b4c525313beabc6": {
+"data": "2026-12-20",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "partita senza indicazioni particolari"
+},
+"n_titoli": 17
+}
+},
+"2fd603d7b3bd08ec5ac24b9c615c1b7abec5d9e6": {
+"data": "2026-12-20",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Pedro Gonçalves",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+10
+],
+"fonte": "Fiorentina, infortunio per Pedro Gonçalves - Fantacalcio"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Contestazione tifosi, sconfitta pesante"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "positivo",
+"note": "Vittoria convincente, buona forma"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita finita 1-3 per il Bologna"
+},
+"n_titoli": 50
+}
+},
+"8e93738ea28f23f255a8eda700c338480b539ee6": {
+"data": "2026-12-20",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Kristers Tobers",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+6
+],
+"fonte": "Aberdeen Kristers Tobers and Mats Knoester return timeline - Press and Journal"
+},
+{
+"nome": "Mats Knoester",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+6
+],
+"fonte": "Aberdeen Kristers Tobers and Mats Knoester return timeline - Press and Journal"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Due difensori titolari out per infortunio con timeline di rientro."
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Capitano McGregor out (grade one), Johnston in dubbio, 7 assenti totali."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Celtic privo del capitano McGregor, Aberdeen senza due difensori."
+},
+"n_titoli": 14
+}
+},
+"d72ac396cd560629a47be180ae2efc256b41b793": {
+"data": "2026-12-20",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione rilevante nei titoli."
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessun titolo disponibile."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessuna informazione rilevante."
+},
+"n_titoli": 4
+}
+},
+"4045e7c1af72cb95ec28c49504d84a7f4624ddc3": {
+"data": "2026-12-20",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Titolo [2] accenna a questioni di personale ma non nomina giocatori specifici."
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessun titolo con informazioni su assenze per questa partita."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessuna informazione rilevante estratta dai titoli forniti."
+},
+"n_titoli": 6
+}
+},
+"a45e8209e9742a326a12533debb3b40376a6040f": {
+"data": "2026-12-20",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna assenza riportata"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessuna informazione"
+},
+"n_titoli": 7
+}
+},
+"e585992703de1c04ee06cdd830d5edfd5cda54ec": {
+"data": "2026-12-20",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "positivo",
+"note": "Vittoria 3:2 contro Braunschweig"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Sconfitta in trasferta, described as 'glücklos'"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessuna informazione speciale nei titoli"
+},
+"n_titoli": 12
+}
+},
+"cd22a691dcb48b083467d0825dcb1c5a17b01060": {
+"data": "2026-12-20",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "positivo",
+"note": "Rinforzo in extremis, probabili formazioni pubblicate."
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione rilevante per questa partita."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessuna informazione particolare."
+},
+"n_titoli": 4
+}
+},
+"6226ee46c170a1c1b922d345cb9cbf30b90d7a7e": {
+"data": "2026-12-20",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Teddy Bishop",
+"ruolo": "attaccante",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "in dubbio",
+"titoli": [
+10
+],
+"fonte": "Danny Cowley provides worrying Teddy Bishop injury update after Colchester win - Colchester Gazette"
+},
+{
+"nome": "Ellis Iandolo",
+"ruolo": "attaccante",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+6,
+7
+],
+"fonte": "Ellis Iandolo Injury Timeline: When will the Colchester United star return? - news.bet365.com"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Allenatore chiede aiuto ai tifosi per coprire le assenze."
+},
+"ospite": {
+"assenti": [],
+"turnover": "medio",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Rientro da partita di coppa contro l'Everton."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Scontro diretto in League Two."
+},
+"n_titoli": 34
+}
+},
+"2ad4c589656b3bce12cd13f1bcec809e0a712986": {
+"data": "2026-12-20",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessun assente specifico citato nei titoli."
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Titoli su assenti riferiti al match precedente con Beşiktaş."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessuna informazione specifica su assenti per questa partita."
+},
+"n_titoli": 29
+}
+},
+"505bc3399c6f58dab59a83d440b419fd794984fa": {
+"data": "2026-12-20",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Ismaël Baouf",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "squalifica",
+"certezza": "certo",
+"titoli": [
+4
+],
+"fonte": "Ismaël Baouf is voor 1 wedstrijd geschorst - Blessures en schorsingen"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Baouf squalificato per una gara."
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna assenza rilevante nei titoli."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessuna informazione particolare."
+},
+"n_titoli": 20
+}
+},
+"391ff44f8e45c3a9c3c402422d8b57283fb7ba88": {
+"data": "2026-12-20",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "medio",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Cambiamenti importanti in attacco, Valente in panchina, anno turbolento"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 35
+}
+},
 "_ultima": {
 "Erzurumspor|Kocaelispor|2026-12-06": {
 "data": "2026-12-06",
@@ -51464,7 +51835,7 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-5
+10
 ],
 "fonte": "Fiorentina, infortunio per Pedro Gonçalves - Fantacalcio"
 },
@@ -51485,7 +51856,7 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "Fiorentina in difficoltà, Vanoli a rischio"
+"note": "Contestazione tifosi, sconfitta pesante"
 },
 "ospite": {
 "assenti": [
@@ -51519,12 +51890,12 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "positivo",
-"note": "Bologna in forma, vittoria convincente"
+"note": "Vittoria convincente, buona forma"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Derby dell'Appennino, risultato 1-3"
+"note": "Partita finita 1-3 per il Bologna"
 },
 "n_titoli": 50
 }
@@ -53001,21 +53372,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione su assenze"
+"note": "nessuna informazione su assenti"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione su assenze"
+"note": "nessuna informazione su assenti"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "nessuna informazione su porte chiuse"
+"note": "partita senza indicazioni particolari"
 },
-"n_titoli": 20
+"n_titoli": 17
 }
 },
 "Nijmegen|Den Haag|2026-12-20": {
@@ -53047,11 +53418,34 @@
 "data": "2026-12-20",
 "r": {
 "casa": {
-"assenti": [],
+"assenti": [
+{
+"nome": "Kristers Tobers",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+6
+],
+"fonte": "Aberdeen Kristers Tobers and Mats Knoester return timeline - Press and Journal"
+},
+{
+"nome": "Mats Knoester",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+6
+],
+"fonte": "Aberdeen Kristers Tobers and Mats Knoester return timeline - Press and Journal"
+}
+],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Nessuna assenza segnalata"
+"clima": "neutro",
+"note": "Due difensori titolari out per infortunio con timeline di rientro."
 },
 "ospite": {
 "assenti": [
@@ -53064,18 +53458,20 @@
 "titoli": [
 12
 ],
-"fonte": "Celtic No 2 Shaun Maloney issues major Alistair Johnston injury update with Rangers clash on horizon - The Scottish Sun"
+"fonte": "Celtic No 2 Shaun Maloney issues major Alistair Johnston injury update with Rangers clash on horizon - The Scottish Sun",
+"visto": "2026-12-20",
+"memoria": true
 }
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "Infortunio difensore chiave"
+"note": "Capitano McGregor out (grade one), Johnston in dubbio, 7 assenti totali."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Partita con assenze per infortuni"
+"note": "Celtic privo del capitano McGregor, Aberdeen senza due difensori."
 },
 "n_titoli": 14
 }
@@ -53088,21 +53484,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": ""
+"note": "Nessuna informazione rilevante nei titoli."
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": ""
+"note": "Nessun titolo disponibile."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": ""
+"note": "Nessuna informazione rilevante."
 },
-"n_titoli": 3
+"n_titoli": 4
 }
 },
 "Darmstadt|Greuther Furth|2026-12-20": {
@@ -53113,21 +53509,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione rilevante"
+"note": "Titolo [2] accenna a questioni di personale ma non nomina giocatori specifici."
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione rilevante"
+"note": "Nessun titolo con informazioni su assenze per questa partita."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "nessuna informazione rilevante"
+"note": "Nessuna informazione rilevante estratta dai titoli forniti."
 },
-"n_titoli": 4
+"n_titoli": 6
 }
 },
 "Hannover|Kaiserslautern|2026-12-20": {
@@ -53138,21 +53534,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione su assenti"
+"note": "Nessuna assenza riportata"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione su assenti"
+"note": "Nessuna informazione"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "nessuna informazione su porte chiuse"
+"note": "Nessuna informazione"
 },
-"n_titoli": 5
+"n_titoli": 7
 }
 },
 "Heidenheim|Braunschweig|2026-12-20": {
@@ -53162,22 +53558,22 @@
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": ""
+"clima": "positivo",
+"note": "Vittoria 3:2 contro Braunschweig"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": ""
+"clima": "negativo",
+"note": "Sconfitta in trasferta, described as 'glücklos'"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": ""
+"note": "Nessuna informazione speciale nei titoli"
 },
-"n_titoli": 8
+"n_titoli": 12
 }
 },
 "Standard|Anderlecht|2026-12-20": {
@@ -53187,22 +53583,22 @@
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna informazione rilevante"
+"clima": "positivo",
+"note": "Rinforzo in extremis, probabili formazioni pubblicate."
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione rilevante"
+"note": "Nessuna informazione rilevante per questa partita."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "nessuna informazione su chiusura"
+"note": "Nessuna informazione particolare."
 },
-"n_titoli": 6
+"n_titoli": 4
 }
 },
 "Albacete|Mallorca|2026-12-20": {
@@ -53250,46 +53646,47 @@
 "casa": {
 "assenti": [
 {
-"nome": "Ellis Iandolo",
-"ruolo": "difensore",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-6
-],
-"fonte": "Ellis Iandolo Injury Timeline: When will the Colchester United star return? - news.bet365.com"
-},
-{
 "nome": "Teddy Bishop",
-"ruolo": "centrocampista",
-"importanza": "titolare",
+"ruolo": "attaccante",
+"importanza": "stella",
 "motivo": "infortunio",
-"certezza": "certo",
+"certezza": "in dubbio",
 "titoli": [
 10
 ],
 "fonte": "Danny Cowley provides worrying Teddy Bishop injury update after Colchester win - Colchester Gazette"
+},
+{
+"nome": "Ellis Iandolo",
+"ruolo": "attaccante",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+6,
+7
+],
+"fonte": "Ellis Iandolo Injury Timeline: When will the Colchester United star return? - news.bet365.com"
 }
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "Numerosi infortuni pregiudicano la formazione"
+"note": "Allenatore chiede aiuto ai tifosi per coprire le assenze."
 },
 "ospite": {
 "assenti": [],
-"turnover": "nessuno",
+"turnover": "medio",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna novità su assenze"
+"note": "Rientro da partita di coppa contro l'Everton."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Partita senza restrizioni"
+"note": "Scontro diretto in League Two."
 },
-"n_titoli": 32
+"n_titoli": 34
 }
 },
 "Samsunspor|Gaziantep|2026-12-20": {
@@ -53307,12 +53704,12 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Titoli riferiti al precedente match vs Beşiktaş, non a questa partita."
+"note": "Titoli su assenti riferiti al match precedente con Beşiktaş."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Nessuna informazione specifica sugli assenti per questa gara."
+"note": "Nessuna informazione specifica su assenti per questa partita."
 },
 "n_titoli": 29
 }
@@ -53354,7 +53751,7 @@
 "motivo": "squalifica",
 "certezza": "certo",
 "titoli": [
-3
+4
 ],
 "fonte": "Ismaël Baouf is voor 1 wedstrijd geschorst - Blessures en schorsingen"
 }
@@ -53362,21 +53759,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": ""
+"note": "Baouf squalificato per una gara."
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": ""
+"note": "Nessuna assenza rilevante nei titoli."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": ""
+"note": "Nessuna informazione particolare."
 },
-"n_titoli": 18
+"n_titoli": 20
 }
 },
 "Feyenoord|Twente|2026-12-20": {
@@ -53395,7 +53792,9 @@
 5,
 6
 ],
-"fonte": "Opstelling Feyenoord: Valente en Ferri op de bank - Voetbalzone"
+"fonte": "Opstelling Feyenoord: Valente en Ferri op de bank - Voetbalzone",
+"visto": "2026-12-20",
+"memoria": true
 },
 {
 "nome": "Daan Rots",
@@ -53406,13 +53805,15 @@
 "titoli": [
 24
 ],
-"fonte": "Daan Rots niet fit, twijfelgeval voor Feyenoord-uit - Blessures en schorsingen"
+"fonte": "Daan Rots niet fit, twijfelgeval voor Feyenoord-uit - Blessures en schorsingen",
+"visto": "2026-12-20",
+"memoria": true
 }
 ],
-"turnover": "nessuno",
+"turnover": "medio",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Valente e Rots fuori, resto stabile"
+"clima": "negativo",
+"note": "Cambiamenti importanti in attacco, Valente in panchina, anno turbolento"
 },
 "ospite": {
 "assenti": [
@@ -53433,14 +53834,14 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessun giocatore assente"
+"note": ""
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Partita regolare, nessuna chiusura"
+"note": ""
 },
-"n_titoli": 37
+"n_titoli": 35
 }
 },
 "Brighton|Ipswich|2026-12-20": {
@@ -59997,7 +60398,7 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-5
+10
 ],
 "fonte": "Fiorentina, infortunio per Pedro Gonçalves - Fantacalcio",
 "visto": "2026-12-20"
@@ -60925,7 +61326,32 @@
 },
 "Aberdeen|Celtic|2026-12-20": {
 "data": "2026-12-20",
-"casa": {},
+"casa": {
+"kristers tobers": {
+"nome": "Kristers Tobers",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+6
+],
+"fonte": "Aberdeen Kristers Tobers and Mats Knoester return timeline - Press and Journal",
+"visto": "2026-12-20"
+},
+"mats knoester": {
+"nome": "Mats Knoester",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+6
+],
+"fonte": "Aberdeen Kristers Tobers and Mats Knoester return timeline - Press and Journal",
+"visto": "2026-12-20"
+}
+},
 "ospite": {
 "alistair johnston": {
 "nome": "Alistair Johnston",
@@ -60987,28 +61413,29 @@
 "Colchester|Fleetwood Town|2026-12-20": {
 "data": "2026-12-20",
 "casa": {
-"ellis iandolo": {
-"nome": "Ellis Iandolo",
-"ruolo": "difensore",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-6
-],
-"fonte": "Ellis Iandolo Injury Timeline: When will the Colchester United star return? - news.bet365.com",
-"visto": "2026-12-20"
-},
 "teddy bishop": {
 "nome": "Teddy Bishop",
-"ruolo": "centrocampista",
-"importanza": "titolare",
+"ruolo": "attaccante",
+"importanza": "stella",
 "motivo": "infortunio",
-"certezza": "certo",
+"certezza": "in dubbio",
 "titoli": [
 10
 ],
 "fonte": "Danny Cowley provides worrying Teddy Bishop injury update after Colchester win - Colchester Gazette",
+"visto": "2026-12-20"
+},
+"ellis iandolo": {
+"nome": "Ellis Iandolo",
+"ruolo": "attaccante",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+6,
+7
+],
+"fonte": "Ellis Iandolo Injury Timeline: When will the Colchester United star return? - news.bet365.com",
 "visto": "2026-12-20"
 }
 },
@@ -61034,7 +61461,7 @@
 "motivo": "squalifica",
 "certezza": "certo",
 "titoli": [
-3
+4
 ],
 "fonte": "Ismaël Baouf is voor 1 wedstrijd geschorst - Blessures en schorsingen",
 "visto": "2026-12-20"
