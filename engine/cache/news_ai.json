@@ -38293,6 +38293,205 @@
 "n_titoli": 3
 }
 },
+"a59c1f9088ace1cbb0ca9dfca0c3a339c2aabc74": {
+"data": "2026-12-22",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione rilevante"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione rilevante"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione su chiusura o campo neutro"
+},
+"n_titoli": 15
+}
+},
+"9f0e527fb3009790b845ba0642476ce81267ed35": {
+"data": "2026-12-23",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione sugli assenti"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione sugli assenti"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessuna informazione aggiuntiva"
+},
+"n_titoli": 2
+}
+},
+"801a2a3277a397315c1791f56c47f3b6fcc31d4e": {
+"data": "2026-12-23",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Gladiator Sabre",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+1
+],
+"fonte": "Gladiator Sabre taken to hospital after suffering shoulder and bicep injury - Alloa Advertiser"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione aggiuntiva"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione aggiuntiva"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione aggiuntiva"
+},
+"n_titoli": 11
+}
+},
+"aabe543de730ee76d59a6f2bc85884a91ad3ed95": {
+"data": "2026-12-23",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna novità rilevante"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna novità rilevante"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "partita regolare"
+},
+"n_titoli": 13
+}
+},
+"6ceae5774f5c3c8ff3126126818ac67c8d154e8f": {
+"data": "2026-12-23",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna novità"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna novità"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione aggiuntiva"
+},
+"n_titoli": 1
+}
+},
+"f0bfe5e9bd61135fd507c02bd76b7a9832a1255d": {
+"data": "2026-12-23",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione"
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Lyons",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "squalifica",
+"certezza": "certo",
+"titoli": [
+4
+],
+"fonte": "Montrose 'extremely disappointed' at 10-match Lyons ban - AOL.com"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "bannato per 10 partite"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione"
+},
+"n_titoli": 4
+}
+},
+"28ac8d9bbb249cd3076714e23192b55e3508a02c": {
+"data": "2026-12-23",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione sugli assenti"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione sugli assenti"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessun dato su chiusura stadio"
+},
+"n_titoli": 4
+}
+},
 "_ultima": {
 "Benevento|Padova|2026-12-08": {
 "data": "2026-12-08",
@@ -50713,21 +50912,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": ""
+"note": "nessuna informazione rilevante"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": ""
+"note": "nessuna informazione rilevante"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": ""
+"note": "nessuna informazione su chiusura o campo neutro"
 },
-"n_titoli": 14
+"n_titoli": 15
 }
 },
 "Sp Lisbon|Estoril|2026-12-22": {
@@ -50788,21 +50987,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione su assenti"
+"note": "Nessuna informazione sugli assenti"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione su assenti"
+"note": "Nessuna informazione sugli assenti"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "nessuna informazione su porte chiuse"
+"note": "Nessuna informazione aggiuntiva"
 },
-"n_titoli": 3
+"n_titoli": 2
 }
 },
 "Ayr|Morton|2026-12-23": {
@@ -50834,23 +51033,35 @@
 "data": "2026-12-23",
 "r": {
 "casa": {
-"assenti": [],
+"assenti": [
+{
+"nome": "Gladiator Sabre",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+1
+],
+"fonte": "Gladiator Sabre taken to hospital after suffering shoulder and bicep injury - Alloa Advertiser"
+}
+],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": ""
+"note": "nessuna informazione aggiuntiva"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": ""
+"note": "nessuna informazione aggiuntiva"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": ""
+"note": "nessuna informazione aggiuntiva"
 },
 "n_titoli": 11
 }
@@ -50863,21 +51074,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna assenza segnalata"
+"note": "nessuna novità"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna assenza segnalata"
+"note": "nessuna novità"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Nessuna informazione aggiuntiva"
+"note": "nessuna informazione aggiuntiva"
 },
-"n_titoli": 3
+"n_titoli": 1
 }
 },
 "Ross County|Montrose|2026-12-23": {
@@ -50888,10 +51099,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione sugli assenti"
+"note": "nessuna informazione"
 },
 "ospite": {
 "assenti": [
+{
+"nome": "Lyons",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "squalifica",
+"certezza": "certo",
+"titoli": [
+4
+],
+"fonte": "Montrose 'extremely disappointed' at 10-match Lyons ban - AOL.com"
+},
 {
 "nome": "Blair Lyons",
 "ruolo": "centrocampista",
@@ -50901,18 +51123,20 @@
 "titoli": [
 4
 ],
-"fonte": "Montrose 'extremely disappointed' at 10-match Blair Lyons ban over language - BBC"
+"fonte": "Montrose 'extremely disappointed' at 10-match Blair Lyons ban over language - BBC",
+"visto": "2026-12-22",
+"memoria": true
 }
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "squalifica 10 partite"
+"note": "bannato per 10 partite"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "nessuna informazione su porte chiuse"
+"note": "nessuna informazione"
 },
 "n_titoli": 4
 }
@@ -50925,21 +51149,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna informazione su assenti"
+"note": "Nessuna informazione sugli assenti"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna informazione su assenti"
+"note": "Nessuna informazione sugli assenti"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
 "note": "Nessun dato su chiusura stadio"
 },
-"n_titoli": 3
+"n_titoli": 4
 }
 }
 },
@@ -57372,7 +57596,20 @@
 },
 "Alloa|East Fife|2026-12-23": {
 "data": "2026-12-23",
-"casa": {},
+"casa": {
+"gladiator sabre": {
+"nome": "Gladiator Sabre",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+1
+],
+"fonte": "Gladiator Sabre taken to hospital after suffering shoulder and bicep injury - Alloa Advertiser",
+"visto": "2026-12-22"
+}
+},
 "ospite": {}
 },
 "Elgin|Forfar|2026-12-23": {
@@ -57384,6 +57621,18 @@
 "data": "2026-12-23",
 "casa": {},
 "ospite": {
+"lyons": {
+"nome": "Lyons",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "squalifica",
+"certezza": "certo",
+"titoli": [
+4
+],
+"fonte": "Montrose 'extremely disappointed' at 10-match Lyons ban - AOL.com",
+"visto": "2026-12-22"
+},
 "blair lyons": {
 "nome": "Blair Lyons",
 "ruolo": "centrocampista",
