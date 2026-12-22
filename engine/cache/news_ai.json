@@ -38018,6 +38018,156 @@
 "n_titoli": 3
 }
 },
+"6fa301222cf61cf84baff8cce31a47068f5a0a63": {
+"data": "2026-12-22",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 1
+}
+},
+"9efd94cb17778e26c48bbdfd76e1dd3b95cc3f9c": {
+"data": "2026-12-22",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 13
+}
+},
+"cab148d9cdede3c0b1b7f1c4819f65e513951960": {
+"data": "2026-12-23",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Dorsey sospeso, assenza certa"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna assenza segnalata"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Derby senza pubblico chiuso"
+},
+"n_titoli": 5
+}
+},
+"d00cdae7952e4b91ebf978695d83c80434a98c49": {
+"data": "2026-12-23",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 10
+}
+},
+"773f1a0e76e8e37514149de06a2421f0e9c6f0c6": {
+"data": "2026-12-23",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna notizia su assenze o cambi di formazione"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna notizia su infortuni specifici dei giocatori"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessuna indicazione di partita a porte chiuse"
+},
+"n_titoli": 15
+}
+},
+"66e80b00b1700cdfcbb295c05d6ff87b98660d86": {
+"data": "2026-12-23",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna assenza segnalata"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna assenza segnalata"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "partita regolare"
+},
+"n_titoli": 2
+}
+},
 "_ultima": {
 "Benevento|Padova|2026-12-08": {
 "data": "2026-12-08",
@@ -50413,7 +50563,7 @@
 "campo_neutro": false,
 "note": ""
 },
-"n_titoli": 2
+"n_titoli": 1
 }
 },
 "Mansfield|Leyton Orient|2026-12-22": {
@@ -50430,27 +50580,29 @@
 "titoli": [
 6
 ],
-"fonte": "'I feel': George Abbott gives fitness update after injury setbacks with Mansfield Town - Mansfield and Ashfield Chad"
+"fonte": "'I feel': George Abbott gives fitness update after injury setbacks with Mansfield Town - Mansfield and Ashfield Chad",
+"visto": "2026-12-22",
+"memoria": true
 }
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna info aggiuntiva"
+"note": ""
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna info aggiuntiva"
+"note": ""
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "nessuna info aggiuntiva"
+"note": ""
 },
-"n_titoli": 14
+"n_titoli": 13
 }
 },
 "Sp Lisbon|Estoril|2026-12-22": {
@@ -50486,19 +50638,19 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "sospensione confermata"
+"note": "Dorsey sospeso, assenza certa"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna novità"
+"note": "Nessuna assenza segnalata"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "partita senza restrizioni"
+"note": "Derby senza pubblico chiuso"
 },
 "n_titoli": 5
 }
@@ -50536,21 +50688,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione sugli assenti"
+"note": "Nessuna notizia su assenze o cambi di formazione"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione sugli assenti"
+"note": "Nessuna notizia su infortuni specifici dei giocatori"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "nessuna informazione su porte chiuse"
+"note": "Nessuna indicazione di partita a porte chiuse"
 },
-"n_titoli": 16
+"n_titoli": 15
 }
 },
 "Alloa|East Fife|2026-12-23": {
@@ -50575,7 +50727,7 @@
 "campo_neutro": false,
 "note": ""
 },
-"n_titoli": 11
+"n_titoli": 10
 }
 },
 "Elgin|Forfar|2026-12-23": {
@@ -50586,21 +50738,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione rilevante"
+"note": "nessuna assenza segnalata"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione rilevante"
+"note": "nessuna assenza segnalata"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "nessuna informazione disponibile"
+"note": "partita regolare"
 },
-"n_titoli": 4
+"n_titoli": 2
 }
 },
 "Ross County|Montrose|2026-12-23": {
