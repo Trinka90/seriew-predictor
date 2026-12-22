@@ -1,303 +1,4 @@
 {
-"5e46769178a4ad81d1b56024f5b0c93476cd996c": {
-"data": "2026-12-07",
-"r": {
-"casa": {
-"assenti": [
-{
-"nome": "Taboada",
-"ruolo": "difensore",
-"importanza": "titolare",
-"motivo": "altro",
-"certezza": "certo",
-"titoli": [
-1
-],
-"fonte": "EN DIRECTO | Taboada se queda fuera de la convocatoria - Diario de Burgos"
-}
-],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "assenza difensore chiave"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": ""
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "nessuna informazione aggiuntiva"
-},
-"n_titoli": 14
-}
-},
-"48c1c01b18dc74878fbe9221f2bc6f9240c77192": {
-"data": "2026-12-07",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna informazione rilevante"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna informazione rilevante"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "nessuna informazione rilevante"
-},
-"n_titoli": 8
-}
-},
-"ebd92ac4c3bf6474b5a213290ef6b7251027b848": {
-"data": "2026-12-07",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna informazione su assenti"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna informazione su assenti"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "nessuna informazione su porte chiuse"
-},
-"n_titoli": 19
-}
-},
-"54b66c7fc892c4538b315f1f90f8401b1acc179c": {
-"data": "2026-12-07",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": ""
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": ""
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": ""
-},
-"n_titoli": 11
-}
-},
-"1f7535d69acd3cf8b3b55cbe47cbc4b9590001b4": {
-"data": "2026-12-07",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Nessuna assenza segnalata"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Nessuna assenza segnalata"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "Partita regolare senza restrizioni"
-},
-"n_titoli": 42
-}
-},
-"ca38f7df11ab0b5495062c585249fd00a8352294": {
-"data": "2026-12-07",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": ""
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": ""
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": ""
-},
-"n_titoli": 18
-}
-},
-"653350eb59aa8864567499b9d7932c81ddfdf0e0": {
-"data": "2026-12-07",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "positivo",
-"note": "Nessuna assenza segnalata"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "positivo",
-"note": "Nessuna assenza segnalata"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "Partita regolare senza restrizioni"
-},
-"n_titoli": 50
-}
-},
-"1bd40a3f87165c049f27dde1491957a61ad67608": {
-"data": "2026-12-07",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna informazione rilevante"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna informazione rilevante"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "nessuna informazione rilevante"
-},
-"n_titoli": 4
-}
-},
-"76f8e9046cdfba9347a7372bf4614092387ede67": {
-"data": "2026-12-07",
-"r": {
-"casa": {
-"assenti": [
-{
-"nome": "Djeidi Gassama",
-"ruolo": "centrocampista",
-"importanza": "riserva",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-2
-],
-"fonte": "Djeidi Gassama update emerges as 11 ruled out of Rangers vs Hibernian - Yahoo"
-}
-],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": ""
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": ""
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": ""
-},
-"n_titoli": 30
-}
-},
-"7a011eb2986ae888399d30ae78ea68377d23035d": {
-"data": "2026-12-07",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "medio",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Nessuna assenza confermata"
-},
-"ospite": {
-"assenti": [],
-"turnover": "medio",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Funes riposa, probabile assenza"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "Nessuna informazione su porte chiuse"
-},
-"n_titoli": 44
-}
-},
-"e7d0c4560aadbd87514797c3bbaddd66a2adef8e": {
-"data": "2026-12-07",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna informazione rilevante"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna informazione rilevante"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "nessuna informazione rilevante"
-},
-"n_titoli": 4
-}
-},
 "1ef63f5a5b97fd5535ca1bec1a499180ce57264a": {
 "data": "2026-12-08",
 "r": {
@@ -1375,398 +1076,6 @@
 "note": "Partita Champions League"
 },
 "n_titoli": 25
-}
-},
-"b70a34a45806cdc629e4ac70d7a02d205e5f1881": {
-"data": "2026-12-07",
-"r": {
-"casa": {
-"assenti": [
-{
-"nome": "Taboada",
-"ruolo": "difensore",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-1
-],
-"fonte": "EN DIRECTO | Taboada se queda fuera de la convocatoria - Diario de Burgos"
-}
-],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna informazione aggiuntiva"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna informazione aggiuntiva"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "nessuna informazione aggiuntiva"
-},
-"n_titoli": 11
-}
-},
-"4dcd35967cda5ec333f2988b410f1ebe2b32d6c7": {
-"data": "2026-12-07",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna informazione rilevante"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna informazione rilevante"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "nessuna informazione su assenze"
-},
-"n_titoli": 22
-}
-},
-"d91e8220e0e0dbb7bc7a4ca2adfdc1f653f58916": {
-"data": "2026-12-07",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna informazione su assenti"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna informazione su assenti"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "nessuna informazione su porte chiuse"
-},
-"n_titoli": 15
-}
-},
-"0b670fac9b1462c75ad2fce7a6d1307e986b16f4": {
-"data": "2026-12-07",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": ""
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": ""
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": ""
-},
-"n_titoli": 12
-}
-},
-"05712c156dba84fbb5f127616ebc271ee6f49d24": {
-"data": "2026-12-07",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": ""
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": ""
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": ""
-},
-"n_titoli": 42
-}
-},
-"1153d4c08fc5a019e5844bee1542e8677b94e90c": {
-"data": "2026-12-07",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": ""
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": ""
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": ""
-},
-"n_titoli": 22
-}
-},
-"060a3ea02f3d7906290358133cc1bd6b3b9b214b": {
-"data": "2026-12-07",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Fiorentina in crisi, cerca vittoria"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Cagliari vuole punti, pressione"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "Partita decisiva per entrambe le squadre"
-},
-"n_titoli": 50
-}
-},
-"120084618a4a735883a4bf62e468bd80f499284e": {
-"data": "2026-12-07",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna novità rilevante"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna novità rilevante"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "partita regolare"
-},
-"n_titoli": 6
-}
-},
-"732cf2835b4cf18c313b29be7cfd703d5d9c934f": {
-"data": "2026-12-07",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "medio",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna assenza confermata"
-},
-"ospite": {
-"assenti": [
-{
-"nome": "Sebastian Rozental",
-"ruolo": "attaccante",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-42
-],
-"fonte": "Sebastian Rozental: Rangers home debut knee injury one minute in, out two-and-a-half years - 懂球帝"
-}
-],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "un attaccante fuori per infortunio"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "partita regolare"
-},
-"n_titoli": 50
-}
-},
-"e3d333f944c220e3ca3a539bdf01d68acabcdc09": {
-"data": "2026-12-07",
-"r": {
-"casa": {
-"assenti": [
-{
-"nome": "Guridi",
-"ruolo": "difensore",
-"importanza": "riserva",
-"motivo": "altro",
-"certezza": "certo",
-"titoli": [
-23
-],
-"fonte": "Guridi, Fofana, Vargas y Castrín, fuera de la convocatoria del Sevilla para la Copa - FútbolFantasy"
-},
-{
-"nome": "Fofana",
-"ruolo": "centrocampista",
-"importanza": "riserva",
-"motivo": "altro",
-"certezza": "certo",
-"titoli": [
-23
-],
-"fonte": "Guridi, Fofana, Vargas y Castrín, fuera de la convocatoria del Sevilla para la Copa - FútbolFantasy"
-},
-{
-"nome": "Vargas",
-"ruolo": "attaccante",
-"importanza": "riserva",
-"motivo": "altro",
-"certezza": "certo",
-"titoli": [
-23
-],
-"fonte": "Guridi, Fofana, Vargas y Castrín, fuera de la convocatoria del Sevilla para la Copa - FútbolFantasy"
-},
-{
-"nome": "Castrín",
-"ruolo": "portiere",
-"importanza": "riserva",
-"motivo": "altro",
-"certezza": "certo",
-"titoli": [
-23
-],
-"fonte": "Guridi, Fofana, Vargas y Castrín, fuera de la convocatoria del Sevilla para la Copa - FútbolFantasy"
-}
-],
-"turnover": "medio",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "assenze per rotazione"
-},
-"ospite": {
-"assenti": [
-{
-"nome": "Aznou",
-"ruolo": "centrocampista",
-"importanza": "riserva",
-"motivo": "altro",
-"certezza": "certo",
-"titoli": [
-26,
-28
-],
-"fonte": "Aznou y Pastor, bajas junto a Dotor en la convocatoria del Málaga - Jornada Perfecta"
-},
-{
-"nome": "Pastor",
-"ruolo": "portiere",
-"importanza": "riserva",
-"motivo": "altro",
-"certezza": "certo",
-"titoli": [
-26,
-28
-],
-"fonte": "Aznou y Pastor, bajas junto a Dotor en la convocatoria del Málaga - Jornada Perfecta"
-},
-{
-"nome": "Dotor",
-"ruolo": "difensore",
-"importanza": "riserva",
-"motivo": "altro",
-"certezza": "certo",
-"titoli": [
-26,
-28
-],
-"fonte": "Aznou y Pastor, bajas junto a Dotor en la convocatoria del Málaga - Jornada Perfecta"
-},
-{
-"nome": "Haitam",
-"ruolo": "attaccante",
-"importanza": "riserva",
-"motivo": "altro",
-"certezza": "certo",
-"titoli": [
-28
-],
-"fonte": "Pastor, Haitam, Aznou se quedan fuera la lista del Málaga para Sevilla - FútbolFantasy"
-}
-],
-"turnover": "medio",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "quattro assenti per scelte tecniche"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "partita di Liga senza restrizioni"
-},
-"n_titoli": 50
-}
-},
-"4049f73b0a6d9ab3cbcc854ec9a07b9f4aed00d5": {
-"data": "2026-12-07",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": ""
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": ""
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": ""
-},
-"n_titoli": 3
 }
 },
 "d6a177516a3ea0417d2362d858cd0c6a80115fb0": {
@@ -38485,390 +37794,70 @@
 "n_titoli": 10
 }
 },
-"_ultima": {
-"Burgos|Cadiz|2026-12-07": {
-"data": "2026-12-07",
+"c04d483739b28ab1668d66581a231e9e1ec8655f": {
+"data": "2026-12-22",
 "r": {
 "casa": {
 "assenti": [
 {
-"nome": "Taboada",
-"ruolo": "difensore",
+"nome": "George Abbott",
+"ruolo": "centrocampista",
 "importanza": "titolare",
 "motivo": "infortunio",
-"certezza": "certo",
+"certezza": "in dubbio",
 "titoli": [
-1
+6
 ],
-"fonte": "EN DIRECTO | Taboada se queda fuera de la convocatoria - Diario de Burgos"
+"fonte": "'I feel': George Abbott gives fitness update after injury setbacks with Mansfield Town - Mansfield and Ashfield Chad"
 }
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione aggiuntiva"
+"note": "nessuna info aggiuntiva"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione aggiuntiva"
+"note": "nessuna info aggiuntiva"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "nessuna informazione aggiuntiva"
+"note": "nessuna info aggiuntiva"
 },
-"n_titoli": 11
+"n_titoli": 14
 }
 },
-"Kasimpasa|Goztep|2026-12-07": {
-"data": "2026-12-07",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna informazione rilevante"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna informazione rilevante"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "nessuna informazione su assenze"
-},
-"n_titoli": 22
-}
-},
-"Panetolikos|Atromitos|2026-12-07": {
-"data": "2026-12-07",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna informazione su assenti"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna informazione su assenti"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "nessuna informazione su porte chiuse"
-},
-"n_titoli": 15
-}
-},
-"Cordoba|Las Palmas|2026-12-07": {
-"data": "2026-12-07",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": ""
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": ""
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": ""
-},
-"n_titoli": 12
-}
-},
-"Venezia|Sassuolo|2026-12-07": {
-"data": "2026-12-07",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": ""
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": ""
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": ""
-},
-"n_titoli": 42
-}
-},
-"Guiseley|Notts County|2026-12-07": {
-"data": "2026-12-07",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": ""
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": ""
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": ""
-},
-"n_titoli": 22
-}
-},
-"Fiorentina|Cagliari|2026-12-07": {
-"data": "2026-12-07",
+"1b8b4090659972dc6cd660732df0dd6ba134a3bf": {
+"data": "2026-12-23",
 "r": {
 "casa": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "Fiorentina in crisi, cerca vittoria"
+"note": "sospensione confermata"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Cagliari vuole punti, pressione"
+"note": "nessuna novità"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Partita decisiva per entrambe le squadre"
+"note": "partita senza restrizioni"
 },
-"n_titoli": 50
+"n_titoli": 5
 }
 },
-"Rodez|Reims|2026-12-07": {
-"data": "2026-12-07",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna novità rilevante"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna novità rilevante"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "partita regolare"
-},
-"n_titoli": 6
-}
-},
-"Hibernian|Rangers|2026-12-07": {
-"data": "2026-12-07",
-"r": {
-"casa": {
-"assenti": [
-{
-"nome": "Djeidi Gassama",
-"ruolo": "centrocampista",
-"importanza": "riserva",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-2
-],
-"fonte": "Djeidi Gassama update emerges as 11 ruled out of Rangers vs Hibernian - Yahoo",
-"visto": "2026-12-07",
-"memoria": true
-}
-],
-"turnover": "medio",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna assenza confermata"
-},
-"ospite": {
-"assenti": [
-{
-"nome": "Sebastian Rozental",
-"ruolo": "attaccante",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-42
-],
-"fonte": "Sebastian Rozental: Rangers home debut knee injury one minute in, out two-and-a-half years - 懂球帝"
-}
-],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "un attaccante fuori per infortunio"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "partita regolare"
-},
-"n_titoli": 50
-}
-},
-"Sevilla|Malaga|2026-12-07": {
-"data": "2026-12-07",
-"r": {
-"casa": {
-"assenti": [
-{
-"nome": "Guridi",
-"ruolo": "difensore",
-"importanza": "riserva",
-"motivo": "altro",
-"certezza": "certo",
-"titoli": [
-23
-],
-"fonte": "Guridi, Fofana, Vargas y Castrín, fuera de la convocatoria del Sevilla para la Copa - FútbolFantasy"
-},
-{
-"nome": "Fofana",
-"ruolo": "centrocampista",
-"importanza": "riserva",
-"motivo": "altro",
-"certezza": "certo",
-"titoli": [
-23
-],
-"fonte": "Guridi, Fofana, Vargas y Castrín, fuera de la convocatoria del Sevilla para la Copa - FútbolFantasy"
-},
-{
-"nome": "Vargas",
-"ruolo": "attaccante",
-"importanza": "riserva",
-"motivo": "altro",
-"certezza": "certo",
-"titoli": [
-23
-],
-"fonte": "Guridi, Fofana, Vargas y Castrín, fuera de la convocatoria del Sevilla para la Copa - FútbolFantasy"
-},
-{
-"nome": "Castrín",
-"ruolo": "portiere",
-"importanza": "riserva",
-"motivo": "altro",
-"certezza": "certo",
-"titoli": [
-23
-],
-"fonte": "Guridi, Fofana, Vargas y Castrín, fuera de la convocatoria del Sevilla para la Copa - FútbolFantasy"
-}
-],
-"turnover": "medio",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "assenze per rotazione"
-},
-"ospite": {
-"assenti": [
-{
-"nome": "Aznou",
-"ruolo": "centrocampista",
-"importanza": "riserva",
-"motivo": "altro",
-"certezza": "certo",
-"titoli": [
-26,
-28
-],
-"fonte": "Aznou y Pastor, bajas junto a Dotor en la convocatoria del Málaga - Jornada Perfecta"
-},
-{
-"nome": "Pastor",
-"ruolo": "portiere",
-"importanza": "riserva",
-"motivo": "altro",
-"certezza": "certo",
-"titoli": [
-26,
-28
-],
-"fonte": "Aznou y Pastor, bajas junto a Dotor en la convocatoria del Málaga - Jornada Perfecta"
-},
-{
-"nome": "Dotor",
-"ruolo": "difensore",
-"importanza": "riserva",
-"motivo": "altro",
-"certezza": "certo",
-"titoli": [
-26,
-28
-],
-"fonte": "Aznou y Pastor, bajas junto a Dotor en la convocatoria del Málaga - Jornada Perfecta"
-},
-{
-"nome": "Haitam",
-"ruolo": "attaccante",
-"importanza": "riserva",
-"motivo": "altro",
-"certezza": "certo",
-"titoli": [
-28
-],
-"fonte": "Pastor, Haitam, Aznou se quedan fuera la lista del Málaga para Sevilla - FútbolFantasy"
-}
-],
-"turnover": "medio",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "quattro assenti per scelte tecniche"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "partita di Liga senza restrizioni"
-},
-"n_titoli": 50
-}
-},
-"Alverca|Moreirense|2026-12-07": {
-"data": "2026-12-07",
+"c24bb3d494913b1e0d571a2fce5669971b04bde5": {
+"data": "2026-12-23",
 "r": {
 "casa": {
 "assenti": [],
@@ -38892,6 +37881,144 @@
 "n_titoli": 3
 }
 },
+"65cfb90559409d9cd5a23e161c633d20a524adfa": {
+"data": "2026-12-23",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 11
+}
+},
+"3881ed8331995c942064de5861043212a2096548": {
+"data": "2026-12-23",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione sugli assenti"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione sugli assenti"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione su porte chiuse"
+},
+"n_titoli": 16
+}
+},
+"45485585cdf0c5ec9d95dd934d0012aae088bba9": {
+"data": "2026-12-23",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione rilevante"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione rilevante"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione disponibile"
+},
+"n_titoli": 4
+}
+},
+"79ba443fa30e9723f8afd6f0ba30e3240b3e9977": {
+"data": "2026-12-23",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione sugli assenti"
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Blair Lyons",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "squalifica",
+"certezza": "certo",
+"titoli": [
+4
+],
+"fonte": "Montrose 'extremely disappointed' at 10-match Blair Lyons ban over language - BBC"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "squalifica 10 partite"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione su porte chiuse"
+},
+"n_titoli": 4
+}
+},
+"473d8463d18fa7857fd99031c013eb198326223a": {
+"data": "2026-12-23",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione su assenti"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione su assenti"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessun dato su chiusura stadio"
+},
+"n_titoli": 3
+}
+},
+"_ultima": {
 "Benevento|Padova|2026-12-08": {
 "data": "2026-12-08",
 "r": {
@@ -51299,9 +50426,9 @@
 "ruolo": "centrocampista",
 "importanza": "titolare",
 "motivo": "infortunio",
-"certezza": "probabile",
+"certezza": "in dubbio",
 "titoli": [
-7
+6
 ],
 "fonte": "'I feel': George Abbott gives fitness update after injury setbacks with Mansfield Town - Mansfield and Ashfield Chad"
 }
@@ -51309,21 +50436,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": ""
+"note": "nessuna info aggiuntiva"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": ""
+"note": "nessuna info aggiuntiva"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "nessuna informazione aggiuntiva"
+"note": "nessuna info aggiuntiva"
 },
-"n_titoli": 15
+"n_titoli": 14
 }
 },
 "Sp Lisbon|Estoril|2026-12-22": {
@@ -51359,21 +50486,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "sospensione confermata, impatto titolare"
+"note": "sospensione confermata"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna novità su assenze"
+"note": "nessuna novità"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "derby importante, senza restrizioni"
+"note": "partita senza restrizioni"
 },
-"n_titoli": 10
+"n_titoli": 5
 }
 },
 "Arbroath|Inverness C|2026-12-23": {
@@ -51384,21 +50511,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione su assenti"
+"note": ""
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione su assenti"
+"note": ""
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "nessuna informazione su porte chiuse"
+"note": ""
 },
-"n_titoli": 2
+"n_titoli": 3
 }
 },
 "Ayr|Morton|2026-12-23": {
@@ -51408,221 +50535,138 @@
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Nessuna assenza segnalata"
+"clima": "neutro",
+"note": "nessuna informazione sugli assenti"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Nessuna assenza segnalata"
+"clima": "neutro",
+"note": "nessuna informazione sugli assenti"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Nessuna informazione su porte chiuse"
+"note": "nessuna informazione su porte chiuse"
 },
-"n_titoli": 10
+"n_titoli": 16
+}
+},
+"Alloa|East Fife|2026-12-23": {
+"data": "2026-12-23",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 11
+}
+},
+"Elgin|Forfar|2026-12-23": {
+"data": "2026-12-23",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione rilevante"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione rilevante"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione disponibile"
+},
+"n_titoli": 4
+}
+},
+"Ross County|Montrose|2026-12-23": {
+"data": "2026-12-23",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione sugli assenti"
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Blair Lyons",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "squalifica",
+"certezza": "certo",
+"titoli": [
+4
+],
+"fonte": "Montrose 'extremely disappointed' at 10-match Blair Lyons ban over language - BBC"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "squalifica 10 partite"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione su porte chiuse"
+},
+"n_titoli": 4
+}
+},
+"Stranraer|Annan Athletic|2026-12-23": {
+"data": "2026-12-23",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione su assenti"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione su assenti"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessun dato su chiusura stadio"
+},
+"n_titoli": 3
 }
 }
 },
 "_assenti": {
-"Burgos|Cadiz|2026-12-07": {
-"data": "2026-12-07",
-"casa": {
-"taboada": {
-"nome": "Taboada",
-"ruolo": "difensore",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-1
-],
-"fonte": "EN DIRECTO | Taboada se queda fuera de la convocatoria - Diario de Burgos",
-"visto": "2026-12-07"
-}
-},
-"ospite": {}
-},
-"Kasimpasa|Goztep|2026-12-07": {
-"data": "2026-12-07",
-"casa": {},
-"ospite": {}
-},
-"Panetolikos|Atromitos|2026-12-07": {
-"data": "2026-12-07",
-"casa": {},
-"ospite": {}
-},
-"Cordoba|Las Palmas|2026-12-07": {
-"data": "2026-12-07",
-"casa": {},
-"ospite": {}
-},
-"Venezia|Sassuolo|2026-12-07": {
-"data": "2026-12-07",
-"casa": {},
-"ospite": {}
-},
-"Guiseley|Notts County|2026-12-07": {
-"data": "2026-12-07",
-"casa": {},
-"ospite": {}
-},
-"Fiorentina|Cagliari|2026-12-07": {
-"data": "2026-12-07",
-"casa": {},
-"ospite": {}
-},
-"Rodez|Reims|2026-12-07": {
-"data": "2026-12-07",
-"casa": {},
-"ospite": {}
-},
-"Hibernian|Rangers|2026-12-07": {
-"data": "2026-12-07",
-"casa": {
-"djeidi gassama": {
-"nome": "Djeidi Gassama",
-"ruolo": "centrocampista",
-"importanza": "riserva",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-2
-],
-"fonte": "Djeidi Gassama update emerges as 11 ruled out of Rangers vs Hibernian - Yahoo",
-"visto": "2026-12-07"
-}
-},
-"ospite": {
-"sebastian rozental": {
-"nome": "Sebastian Rozental",
-"ruolo": "attaccante",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-42
-],
-"fonte": "Sebastian Rozental: Rangers home debut knee injury one minute in, out two-and-a-half years - 懂球帝",
-"visto": "2026-12-07"
-}
-}
-},
-"Sevilla|Malaga|2026-12-07": {
-"data": "2026-12-07",
-"casa": {
-"guridi": {
-"nome": "Guridi",
-"ruolo": "difensore",
-"importanza": "riserva",
-"motivo": "altro",
-"certezza": "certo",
-"titoli": [
-23
-],
-"fonte": "Guridi, Fofana, Vargas y Castrín, fuera de la convocatoria del Sevilla para la Copa - FútbolFantasy",
-"visto": "2026-12-07"
-},
-"fofana": {
-"nome": "Fofana",
-"ruolo": "centrocampista",
-"importanza": "riserva",
-"motivo": "altro",
-"certezza": "certo",
-"titoli": [
-23
-],
-"fonte": "Guridi, Fofana, Vargas y Castrín, fuera de la convocatoria del Sevilla para la Copa - FútbolFantasy",
-"visto": "2026-12-07"
-},
-"vargas": {
-"nome": "Vargas",
-"ruolo": "attaccante",
-"importanza": "riserva",
-"motivo": "altro",
-"certezza": "certo",
-"titoli": [
-23
-],
-"fonte": "Guridi, Fofana, Vargas y Castrín, fuera de la convocatoria del Sevilla para la Copa - FútbolFantasy",
-"visto": "2026-12-07"
-},
-"castrín": {
-"nome": "Castrín",
-"ruolo": "portiere",
-"importanza": "riserva",
-"motivo": "altro",
-"certezza": "certo",
-"titoli": [
-23
-],
-"fonte": "Guridi, Fofana, Vargas y Castrín, fuera de la convocatoria del Sevilla para la Copa - FútbolFantasy",
-"visto": "2026-12-07"
-}
-},
-"ospite": {
-"aznou": {
-"nome": "Aznou",
-"ruolo": "centrocampista",
-"importanza": "riserva",
-"motivo": "altro",
-"certezza": "certo",
-"titoli": [
-26,
-28
-],
-"fonte": "Aznou y Pastor, bajas junto a Dotor en la convocatoria del Málaga - Jornada Perfecta",
-"visto": "2026-12-07"
-},
-"pastor": {
-"nome": "Pastor",
-"ruolo": "portiere",
-"importanza": "riserva",
-"motivo": "altro",
-"certezza": "certo",
-"titoli": [
-26,
-28
-],
-"fonte": "Aznou y Pastor, bajas junto a Dotor en la convocatoria del Málaga - Jornada Perfecta",
-"visto": "2026-12-07"
-},
-"dotor": {
-"nome": "Dotor",
-"ruolo": "difensore",
-"importanza": "riserva",
-"motivo": "altro",
-"certezza": "certo",
-"titoli": [
-26,
-28
-],
-"fonte": "Aznou y Pastor, bajas junto a Dotor en la convocatoria del Málaga - Jornada Perfecta",
-"visto": "2026-12-07"
-},
-"haitam": {
-"nome": "Haitam",
-"ruolo": "attaccante",
-"importanza": "riserva",
-"motivo": "altro",
-"certezza": "certo",
-"titoli": [
-28
-],
-"fonte": "Pastor, Haitam, Aznou se quedan fuera la lista del Málaga para Sevilla - FútbolFantasy",
-"visto": "2026-12-07"
-}
-}
-},
-"Alverca|Moreirense|2026-12-07": {
-"data": "2026-12-07",
-"casa": {},
-"ospite": {}
-},
 "Benevento|Padova|2026-12-08": {
 "data": "2026-12-08",
 "casa": {
@@ -58019,12 +57063,12 @@
 "ruolo": "centrocampista",
 "importanza": "titolare",
 "motivo": "infortunio",
-"certezza": "probabile",
+"certezza": "in dubbio",
 "titoli": [
-7
+6
 ],
 "fonte": "'I feel': George Abbott gives fitness update after injury setbacks with Mansfield Town - Mansfield and Ashfield Chad",
-"visto": "2026-12-21"
+"visto": "2026-12-22"
 }
 },
 "ospite": {}
@@ -58045,6 +57089,39 @@
 "ospite": {}
 },
 "Ayr|Morton|2026-12-23": {
+"data": "2026-12-23",
+"casa": {},
+"ospite": {}
+},
+"Alloa|East Fife|2026-12-23": {
+"data": "2026-12-23",
+"casa": {},
+"ospite": {}
+},
+"Elgin|Forfar|2026-12-23": {
+"data": "2026-12-23",
+"casa": {},
+"ospite": {}
+},
+"Ross County|Montrose|2026-12-23": {
+"data": "2026-12-23",
+"casa": {},
+"ospite": {
+"blair lyons": {
+"nome": "Blair Lyons",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "squalifica",
+"certezza": "certo",
+"titoli": [
+4
+],
+"fonte": "Montrose 'extremely disappointed' at 10-match Blair Lyons ban over language - BBC",
+"visto": "2026-12-22"
+}
+}
+},
+"Stranraer|Annan Athletic|2026-12-23": {
 "data": "2026-12-23",
 "casa": {},
 "ospite": {}
