@@ -35626,6 +35626,504 @@
 "n_titoli": 17
 }
 },
+"b23222977966f4f28d73cab75b092296af02d068": {
+"data": "2026-12-23",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna assenza segnalata"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna assenza segnalata"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione aggiuntiva"
+},
+"n_titoli": 5
+}
+},
+"5ca3bcd2cd6528a0c7d9d9b97d87b88a23b7dc66": {
+"data": "2026-12-23",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 13
+}
+},
+"d311eebb9da301d71197797fbdf892c295cb1951": {
+"data": "2026-12-23",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Sabre",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+1
+],
+"fonte": "Gladiator Sabre taken to hospital after suffering shoulder and bicep injury - Ayr Advertiser"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Infortunio importante per Ayr"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna novità"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita regolare"
+},
+"n_titoli": 10
+}
+},
+"6b9ac7c0a735d26b237c03578cc68a9924601215": {
+"data": "2026-12-23",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione rilevante"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione rilevante"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione rilevante"
+},
+"n_titoli": 4
+}
+},
+"3350183406ebe406ada30e975f4465c346344f0f": {
+"data": "2026-12-26",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "João Gomes",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "squalifica",
+"certezza": "certo",
+"titoli": [
+12,
+14
+],
+"fonte": "Explained: How many matches Joao Gomes will miss after latest Aston Villa red card - Express and Star"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Squalifica di Gomes confermata dopo il rosso."
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Dominic Calvert-Lewin",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "probabile",
+"titoli": [
+28
+],
+"fonte": "Leeds will be in 'trouble' after Calvert-Lewin injury - expert - Football Insider"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Doppio colpo infortuni e Ampadu squalificato."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Boxing Day, matchweek 17."
+},
+"n_titoli": 43
+}
+},
+"0b4a6af0c24208346a6a6e8e97790aef2d7f09e6": {
+"data": "2026-12-26",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Sospensione difensore Richard Taylor"
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Reo Hatate",
+"ruolo": "centrocampista",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+26
+],
+"fonte": "Reo Hatate injury: Burnley midfielder out for ‘many weeks’ - Dave.Sport"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Reo Hatate fuori per infortunio"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita a porte aperte, clima neutro"
+},
+"n_titoli": 33
+}
+},
+"13d8f74b96f24df97a1f6e8a7789b4dfc863f3ff": {
+"data": "2026-12-26",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": true,
+"clima": "negativo",
+"note": "Crisi infortuni, cambio allenatore e possibile vendita del club."
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 7
+}
+},
+"94f57976f32da4b7fa96bf75ca08c09d7bdd9b2e": {
+"data": "2026-12-26",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "positivo",
+"note": "Rinforzo infortuni, squadra in crescita"
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Will Lankshear",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "probabile",
+"titoli": [
+15
+],
+"fonte": "Will Lankshear injury latest as Kim Hellberg says: 'This can't happen without him' - The Northern Echo"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 21
+}
+},
+"534a50a1570aa27eea632b5fd74266d53dddc4ab": {
+"data": "2026-12-26",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Crisi infortuni, aggiornamenti su diversi giocatori chiave."
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna notizia rilevante sugli assenti per questa partita."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessuna informazione specifica su porte chiuse o campo neutro."
+},
+"n_titoli": 30
+}
+},
+"1aa635fd8a579d07e6190a4cb6226044e67530f0": {
+"data": "2026-12-26",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione rilevante nei titoli."
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione rilevante nei titoli."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessuna informazione rilevante nei titoli."
+},
+"n_titoli": 4
+}
+},
+"a0ee5317be961f7b0bdbebb2aabc10201333f96d": {
+"data": "2026-12-26",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione rilevante nei titoli."
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione rilevante nei titoli."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessuna informazione specifica nei titoli."
+},
+"n_titoli": 12
+}
+},
+"dcbcaebf1ec6157419c8026a4cb4a57b7c3421f9": {
+"data": "2026-12-26",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna notizia di infortuni o squalifiche."
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Infortunio di un giocatore chiave."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Stadio aperto, nessuna restrizione."
+},
+"n_titoli": 16
+}
+},
+"fb5335f6142396c0bf566b9a4e2b84c416765cd5": {
+"data": "2026-12-26",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Dylan Lawlor",
+"ruolo": "difensore",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+1,
+3,
+4
+],
+"fonte": "Dylan Lawlor: devastating setback means 8 more weeks out - Dave.Sport"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Lawlor out 8 settimane; 4 sconfitte consecutive recenti"
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Coburn",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "probabile",
+"titoli": [
+15
+],
+"fonte": "Millwall injury update: Fresh setback for Coburn as Neil explains Sturge and Baggott absences - Southwark News"
+},
+{
+"nome": "Sturge",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+15
+],
+"fonte": "Millwall injury update: Fresh setback for Coburn as Neil explains Sturge and Baggott absences - Southwark News"
+},
+{
+"nome": "Baggott",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+15
+],
+"fonte": "Millwall injury update: Fresh setback for Coburn as Neil explains Sturge and Baggott absences - Southwark News"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Tre assenze per infortunio; Coburn nuovo problema"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Entrambe le squadre in difficoltà per infortuni"
+},
+"n_titoli": 18
+}
+},
+"77fc1a57cf801a53a0ba0564dc3855c4d7a13724": {
+"data": "2026-12-26",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "medio",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "8 assenti e 2 dubbi; stagione descritta come incubo"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Crisi infortuni ma nessun giocatore specifico nominato nei titoli"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Celtic con 8 assenti; Motherwell in difficoltà per infortuni"
+},
+"n_titoli": 34
+}
+},
+"59325ae3145b25b2d8fd9745f2a657cb8fff575b": {
+"data": "2026-12-26",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna assenza confermata per Charlton."
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Welington",
+"ruolo": "centrocampista",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+3,
+4,
+5
+],
+"fonte": "Welington set for four weeks out - Southampton FC Official Site"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Welington indisponibile per 4 settimane."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita in programma senza chiusura stadio."
+},
+"n_titoli": 11
+}
+},
 "_ultima": {
 "Betis|Como|2026-12-09": {
 "data": "2026-12-09",
@@ -46406,22 +46904,22 @@
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "negativo",
-"note": "sospensione di Dorsey"
+"clima": "neutro",
+"note": "nessuna assenza segnalata"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": ""
+"note": "nessuna assenza segnalata"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
 "note": "nessuna informazione aggiuntiva"
 },
-"n_titoli": 4
+"n_titoli": 5
 }
 },
 "Arbroath|Inverness C|2026-12-23": {
@@ -46453,25 +46951,37 @@
 "data": "2026-12-23",
 "r": {
 "casa": {
-"assenti": [],
+"assenti": [
+{
+"nome": "Sabre",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+1
+],
+"fonte": "Gladiator Sabre taken to hospital after suffering shoulder and bicep injury - Ayr Advertiser"
+}
+],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": ""
+"clima": "negativo",
+"note": "Infortunio importante per Ayr"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": ""
+"note": "Nessuna novità"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": ""
+"note": "Partita regolare"
 },
-"n_titoli": 12
+"n_titoli": 10
 }
 },
 "Alloa|East Fife|2026-12-23": {
@@ -46496,7 +47006,7 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna novità su assenze"
+"note": ""
 },
 "ospite": {
 "assenti": [
@@ -46517,14 +47027,14 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna novità su assenze"
+"note": ""
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "partita senza info su assenze"
+"note": ""
 },
-"n_titoli": 14
+"n_titoli": 13
 }
 },
 "Elgin|Forfar|2026-12-23": {
@@ -46535,21 +47045,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": ""
+"note": "nessuna informazione rilevante"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": ""
+"note": "nessuna informazione rilevante"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": ""
+"note": "nessuna informazione rilevante"
 },
-"n_titoli": 2
+"n_titoli": 4
 }
 },
 "Ross County|Montrose|2026-12-23": {
@@ -46660,6 +47170,18 @@
 "casa": {
 "assenti": [
 {
+"nome": "João Gomes",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "squalifica",
+"certezza": "certo",
+"titoli": [
+12,
+14
+],
+"fonte": "Explained: How many matches Joao Gomes will miss after latest Aston Villa red card - Express and Star"
+},
+{
 "nome": "Ethan Ampadu",
 "ruolo": "difensore",
 "importanza": "titolare",
@@ -46668,18 +47190,9 @@
 "titoli": [
 7
 ],
-"fonte": "Aston Villa Faces Leeds Without Suspended Ampadu - cwibc.co.id"
-},
-{
-"nome": "João Gomes",
-"ruolo": "centrocampista",
-"importanza": "titolare",
-"motivo": "squalifica",
-"certezza": "certo",
-"titoli": [
-11
-],
-"fonte": "Explained: How many matches Joao Gomes will miss after latest Aston Villa red card - Express and Star"
+"fonte": "Aston Villa Faces Leeds Without Suspended Ampadu - cwibc.co.id",
+"visto": "2026-12-23",
+"memoria": true
 },
 {
 "nome": "Ampadu",
@@ -46697,17 +47210,17 @@
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Assenze per squalifica e infortunio"
+"clima": "neutro",
+"note": "Squalifica di Gomes confermata dopo il rosso."
 },
 "ospite": {
 "assenti": [
 {
 "nome": "Dominic Calvert-Lewin",
 "ruolo": "attaccante",
-"importanza": "stella",
+"importanza": "titolare",
 "motivo": "infortunio",
-"certezza": "certo",
+"certezza": "probabile",
 "titoli": [
 28
 ],
@@ -46717,12 +47230,12 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "Infortunio attaccante chiave"
+"note": "Doppio colpo infortuni e Ampadu squalificato."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Nessuna restrizione di pubblico"
+"note": "Boxing Day, matchweek 17."
 },
 "n_titoli": 43
 }
@@ -46734,22 +47247,34 @@
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Nessuna altra assenza segnalata"
+"clima": "neutro",
+"note": "Sospensione difensore Richard Taylor"
 },
 "ospite": {
-"assenti": [],
+"assenti": [
+{
+"nome": "Reo Hatate",
+"ruolo": "centrocampista",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+26
+],
+"fonte": "Reo Hatate injury: Burnley midfielder out for ‘many weeks’ - Dave.Sport"
+}
+],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Nessuna assenza rilevata"
+"clima": "negativo",
+"note": "Reo Hatate fuori per infortunio"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Partita regolare senza restrizioni"
+"note": "Partita a porte aperte, clima neutro"
 },
-"n_titoli": 30
+"n_titoli": 33
 }
 },
 "Club Brugge|Charleroi|2026-12-26": {
@@ -46783,21 +47308,21 @@
 "casa": {
 "assenti": [],
 "turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna informazione su assenti"
+"nuovo_allenatore": true,
+"clima": "negativo",
+"note": "Crisi infortuni, cambio allenatore e possibile vendita del club."
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione su assenti"
+"note": ""
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "nessuna informazione su porte chiuse"
+"note": ""
 },
 "n_titoli": 7
 }
@@ -46807,24 +47332,36 @@
 "r": {
 "casa": {
 "assenti": [],
-"turnover": "medio",
+"turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna novità rilevante"
+"clima": "positivo",
+"note": "Rinforzo infortuni, squadra in crescita"
 },
 "ospite": {
-"assenti": [],
-"turnover": "medio",
+"assenti": [
+{
+"nome": "Will Lankshear",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "probabile",
+"titoli": [
+15
+],
+"fonte": "Will Lankshear injury latest as Kim Hellberg says: 'This can't happen without him' - The Northern Echo"
+}
+],
+"turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "assenze per infortuni"
+"note": ""
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "match di Boxing Day"
+"note": ""
 },
-"n_titoli": 22
+"n_titoli": 21
 }
 },
 "Barnet|Colchester|2026-12-26": {
@@ -46914,7 +47451,9 @@
 "titoli": [
 1
 ],
-"fonte": "Blackburn Rovers injury latest with Gudjohnsen, Montgomery and Atcheson updates - Lancashire Telegraph"
+"fonte": "Blackburn Rovers injury latest with Gudjohnsen, Montgomery and Atcheson updates - Lancashire Telegraph",
+"visto": "2026-12-23",
+"memoria": true
 },
 {
 "nome": "Montgomery",
@@ -46925,7 +47464,9 @@
 "titoli": [
 1
 ],
-"fonte": "Blackburn Rovers injury latest with Gudjohnsen, Montgomery and Atcheson updates - Lancashire Telegraph"
+"fonte": "Blackburn Rovers injury latest with Gudjohnsen, Montgomery and Atcheson updates - Lancashire Telegraph",
+"visto": "2026-12-23",
+"memoria": true
 },
 {
 "nome": "Atcheson",
@@ -46936,25 +47477,27 @@
 "titoli": [
 1
 ],
-"fonte": "Blackburn Rovers injury latest with Gudjohnsen, Montgomery and Atcheson updates - Lancashire Telegraph"
+"fonte": "Blackburn Rovers injury latest with Gudjohnsen, Montgomery and Atcheson updates - Lancashire Telegraph",
+"visto": "2026-12-23",
+"memoria": true
 }
 ],
-"turnover": "alto",
+"turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": ""
+"note": "Crisi infortuni, aggiornamenti su diversi giocatori chiave."
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": ""
+"note": "Nessuna notizia rilevante sugli assenti per questa partita."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Nessuna informazione su porte chiuse"
+"note": "Nessuna informazione specifica su porte chiuse o campo neutro."
 },
 "n_titoli": 30
 }
@@ -46967,21 +47510,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna informazione su assenti"
+"note": "Nessuna informazione rilevante nei titoli."
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna informazione su assenti"
+"note": "Nessuna informazione rilevante nei titoli."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Nessun dato su porte chiuse"
+"note": "Nessuna informazione rilevante nei titoli."
 },
-"n_titoli": 3
+"n_titoli": 4
 }
 },
 "Bradford|Stockport|2026-12-26": {
@@ -46992,7 +47535,7 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna novità rilevante"
+"note": "Nessuna informazione rilevante nei titoli."
 },
 "ospite": {
 "assenti": [
@@ -47005,20 +47548,22 @@
 "titoli": [
 7
 ],
-"fonte": "Blow for Barnett as Gilbey suffers calf injury ahead of Stockport game - Milton Keynes Citizen"
+"fonte": "Blow for Barnett as Gilbey suffers calf injury ahead of Stockport game - Milton Keynes Citizen",
+"visto": "2026-12-23",
+"memoria": true
 }
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "calf injury per Gilbey"
+"note": "Nessuna informazione rilevante nei titoli."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "partita regolare"
+"note": "Nessuna informazione specifica nei titoli."
 },
-"n_titoli": 11
+"n_titoli": 12
 }
 },
 "Bristol Rvs|Walsall|2026-12-26": {
@@ -47054,21 +47599,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna assenza confermata"
+"note": "Nessuna notizia di infortuni o squalifiche."
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna assenza confermata"
+"clima": "negativo",
+"note": "Infortunio di un giocatore chiave."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "partita regolare"
+"note": "Stadio aperto, nessuna restrizione."
 },
-"n_titoli": 15
+"n_titoli": 16
 }
 },
 "Cardiff|Millwall|2026-12-26": {
@@ -47083,7 +47628,9 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-1
+1,
+3,
+4
 ],
 "fonte": "Dylan Lawlor: devastating setback means 8 more weeks out - Dave.Sport"
 }
@@ -47091,16 +47638,16 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "Numerosi infortuni, squadra indebolita"
+"note": "Lawlor out 8 settimane; 4 sconfitte consecutive recenti"
 },
 "ospite": {
 "assenti": [
 {
 "nome": "Coburn",
 "ruolo": "difensore",
-"importanza": "riserva",
+"importanza": "titolare",
 "motivo": "infortunio",
-"certezza": "certo",
+"certezza": "probabile",
 "titoli": [
 15
 ],
@@ -47109,7 +47656,7 @@
 {
 "nome": "Sturge",
 "ruolo": "centrocampista",
-"importanza": "riserva",
+"importanza": "titolare",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
@@ -47119,8 +47666,8 @@
 },
 {
 "nome": "Baggott",
-"ruolo": "attaccante",
-"importanza": "riserva",
+"ruolo": "difensore",
+"importanza": "titolare",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
@@ -47131,13 +47678,13 @@
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Assenze per infortuni, impatto limitato"
+"clima": "negativo",
+"note": "Tre assenze per infortunio; Coburn nuovo problema"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Partita regolare senza restrizioni"
+"note": "Entrambe le squadre in difficoltà per infortuni"
 },
 "n_titoli": 18
 }
@@ -47147,24 +47694,24 @@
 "r": {
 "casa": {
 "assenti": [],
-"turnover": "nessuno",
+"turnover": "medio",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "Numerosi dubbi in centrocampo"
+"note": "8 assenti e 2 dubbi; stagione descritta come incubo"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "Assenze per infortuni"
+"note": "Crisi infortuni ma nessun giocatore specifico nominato nei titoli"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Partita a Parkhead senza grandi novità"
+"note": "Celtic con 8 assenti; Motherwell in difficoltà per infortuni"
 },
-"n_titoli": 35
+"n_titoli": 34
 }
 },
 "Charlton|Southampton|2026-12-26": {
@@ -47175,35 +47722,35 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": ""
+"note": "Nessuna assenza confermata per Charlton."
 },
 "ospite": {
 "assenti": [
 {
 "nome": "Welington",
-"ruolo": "difensore",
-"importanza": "titolare",
+"ruolo": "centrocampista",
+"importanza": "stella",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
 3,
 4,
-10
+5
 ],
-"fonte": "Southampton defender Welington to miss four weeks - BBC"
+"fonte": "Welington set for four weeks out - Southampton FC Official Site"
 }
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": ""
+"note": "Welington indisponibile per 4 settimane."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": ""
+"note": "Partita in programma senza chiusura stadio."
 },
-"n_titoli": 10
+"n_titoli": 11
 }
 },
 "Cheltenham|Port Vale|2026-12-26": {
@@ -53773,7 +54320,20 @@
 },
 "Ayr|Morton|2026-12-23": {
 "data": "2026-12-23",
-"casa": {},
+"casa": {
+"sabre": {
+"nome": "Sabre",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+1
+],
+"fonte": "Gladiator Sabre taken to hospital after suffering shoulder and bicep injury - Ayr Advertiser",
+"visto": "2026-12-23"
+}
+},
 "ospite": {}
 },
 "Alloa|East Fife|2026-12-23": {
@@ -53855,6 +54415,19 @@
 "Aston Villa|Leeds|2026-12-26": {
 "data": "2026-12-26",
 "casa": {
+"joão gomes": {
+"nome": "João Gomes",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "squalifica",
+"certezza": "certo",
+"titoli": [
+12,
+14
+],
+"fonte": "Explained: How many matches Joao Gomes will miss after latest Aston Villa red card - Express and Star",
+"visto": "2026-12-23"
+},
 "ethan ampadu": {
 "nome": "Ethan Ampadu",
 "ruolo": "difensore",
@@ -53865,18 +54438,6 @@
 7
 ],
 "fonte": "Aston Villa Faces Leeds Without Suspended Ampadu - cwibc.co.id",
-"visto": "2026-12-23"
-},
-"joão gomes": {
-"nome": "João Gomes",
-"ruolo": "centrocampista",
-"importanza": "titolare",
-"motivo": "squalifica",
-"certezza": "certo",
-"titoli": [
-11
-],
-"fonte": "Explained: How many matches Joao Gomes will miss after latest Aston Villa red card - Express and Star",
 "visto": "2026-12-23"
 },
 "ampadu": {
@@ -53896,9 +54457,9 @@
 "dominic calvert-lewin": {
 "nome": "Dominic Calvert-Lewin",
 "ruolo": "attaccante",
-"importanza": "stella",
+"importanza": "titolare",
 "motivo": "infortunio",
-"certezza": "certo",
+"certezza": "probabile",
 "titoli": [
 28
 ],
@@ -53910,7 +54471,20 @@
 "Bolton|Burnley|2026-12-26": {
 "data": "2026-12-26",
 "casa": {},
-"ospite": {}
+"ospite": {
+"reo hatate": {
+"nome": "Reo Hatate",
+"ruolo": "centrocampista",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+26
+],
+"fonte": "Reo Hatate injury: Burnley midfielder out for ‘many weeks’ - Dave.Sport",
+"visto": "2026-12-23"
+}
+}
 },
 "Club Brugge|Charleroi|2026-12-26": {
 "data": "2026-12-26",
@@ -53925,7 +54499,20 @@
 "Sheffield United|Middlesbrough|2026-12-26": {
 "data": "2026-12-26",
 "casa": {},
-"ospite": {}
+"ospite": {
+"will lankshear": {
+"nome": "Will Lankshear",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "probabile",
+"titoli": [
+15
+],
+"fonte": "Will Lankshear injury latest as Kim Hellberg says: 'This can't happen without him' - The Northern Echo",
+"visto": "2026-12-23"
+}
+}
 },
 "Barnet|Colchester|2026-12-26": {
 "data": "2026-12-26",
@@ -54047,7 +54634,9 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-1
+1,
+3,
+4
 ],
 "fonte": "Dylan Lawlor: devastating setback means 8 more weeks out - Dave.Sport",
 "visto": "2026-12-23"
@@ -54057,9 +54646,9 @@
 "coburn": {
 "nome": "Coburn",
 "ruolo": "difensore",
-"importanza": "riserva",
+"importanza": "titolare",
 "motivo": "infortunio",
-"certezza": "certo",
+"certezza": "probabile",
 "titoli": [
 15
 ],
@@ -54069,7 +54658,7 @@
 "sturge": {
 "nome": "Sturge",
 "ruolo": "centrocampista",
-"importanza": "riserva",
+"importanza": "titolare",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
@@ -54080,8 +54669,8 @@
 },
 "baggott": {
 "nome": "Baggott",
-"ruolo": "attaccante",
-"importanza": "riserva",
+"ruolo": "difensore",
+"importanza": "titolare",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
@@ -54103,16 +54692,16 @@
 "ospite": {
 "welington": {
 "nome": "Welington",
-"ruolo": "difensore",
-"importanza": "titolare",
+"ruolo": "centrocampista",
+"importanza": "stella",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
 3,
 4,
-10
+5
 ],
-"fonte": "Southampton defender Welington to miss four weeks - BBC",
+"fonte": "Welington set for four weeks out - Southampton FC Official Site",
 "visto": "2026-12-23"
 }
 }
