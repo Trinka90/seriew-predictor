@@ -39334,6 +39334,494 @@
 "n_titoli": 7
 }
 },
+"7476eb91b776745362ca71aa002a546c218343bc": {
+"data": "2026-12-26",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Alysson",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "squalifica",
+"certezza": "certo",
+"titoli": [
+9,
+10
+],
+"fonte": "Unai Emery explains Alysson absence against Leeds in Aston Villa blow - The Independent"
+},
+{
+"nome": "Gomes",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "squalifica",
+"certezza": "certo",
+"titoli": [
+4,
+25
+],
+"fonte": "Aston Villa Injury Update: Goretzka and Lindelöf latest as Gomes suspended for Leeds - Dave.Sport"
+}
+],
+"turnover": "medio",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Numerosi titolari assenti per squalifiche e infortuni"
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Calvert-Lewin",
+"ruolo": "attaccante",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+38
+],
+"fonte": "Leeds will be in 'trouble' after Calvert-Lewin injury - expert - Football Insider"
+}
+],
+"turnover": "alto",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Sette assenti, capitano sospeso"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita decisiva con molte assenze"
+},
+"n_titoli": 38
+}
+},
+"30c25b94d77fbf7f24ade9a3cf8b2385d47694b9": {
+"data": "2026-12-26",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione su porte chiuse"
+},
+"n_titoli": 6
+}
+},
+"0b80e621407186f1da7a81eff181e26d5857a1e6": {
+"data": "2026-12-26",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Cooper",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+2
+],
+"fonte": "SUFC News: United facing anxious Cooper wait as after freak injury pre-Boro - The Star"
+},
+{
+"nome": "Tahith Chong",
+"ruolo": "centrocampista",
+"importanza": "riserva",
+"motivo": "infortunio",
+"certezza": "in dubbio",
+"titoli": [
+9
+],
+"fonte": "SUFC News: Injury update on Tahith Chong and Ollie Arblaster ahead of Boro clash - The Star"
+}
+],
+"turnover": "medio",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Infortuni chiave, squadra preoccupata"
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Lankshear",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "in dubbio",
+"titoli": [
+22
+],
+"fonte": "Will Lankshear comeback date clearer as Hellberg identifies 'key period' for striker - The Northern Echo"
+},
+{
+"nome": "Brittain",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "probabile",
+"titoli": [
+25
+],
+"fonte": "Injury updates on Brittain, Conway and McGree after Boro's win over Portsmouth - The Northern Echo"
+},
+{
+"nome": "Conway",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "probabile",
+"titoli": [
+25
+],
+"fonte": "Injury updates on Brittain, Conway and McGree after Boro's win over Portsmouth - The Northern Echo"
+},
+{
+"nome": "McGree",
+"ruolo": "centrocampista",
+"importanza": "riserva",
+"motivo": "infortunio",
+"certezza": "probabile",
+"titoli": [
+25
+],
+"fonte": "Injury updates on Brittain, Conway and McGree after Boro's win over Portsmouth - The Northern Echo"
+}
+],
+"turnover": "medio",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Diversi assenti, ma nessuna crisi evidente"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita importante per la classifica"
+},
+"n_titoli": 27
+}
+},
+"859cb3c83779aea59e1ab671477b7096a44e0e8d": {
+"data": "2026-12-26",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Crisi infortuni, Tshimanga in rientro, rinforzo attacco atteso per Natale"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Rosa segnata dagli infortuni, Cowley chiede aiuto ai tifosi"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita di Natale in League Two"
+},
+"n_titoli": 21
+}
+},
+"5e5329b6ff81ce4ccbd6e4c17855a184130e0bc6": {
+"data": "2026-12-26",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 1
+}
+},
+"654aa88358699897af2f7375e5916319a19f427d": {
+"data": "2026-12-26",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Crisi infortuni citata ma 5 rinforzi di formazione annunciati."
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Osayi-Samuel titolare a destra; Iwata in corsa per una maglia."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita di Boxing Day in Championship."
+},
+"n_titoli": 27
+}
+},
+"1ba4da8facf53639f942265a2944bbcf0b78642c": {
+"data": "2026-12-26",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione rilevante sui titolari."
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione rilevante sui titolari."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessuna informazione specifica disponibile."
+},
+"n_titoli": 5
+}
+},
+"f3506f662063dfe90b63e6d7ca6b10231a8f25e2": {
+"data": "2026-12-26",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione rilevante sui titolari."
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Louie Barry",
+"ruolo": "centrocampista",
+"importanza": "riserva",
+"motivo": "infortunio",
+"certezza": "in dubbio",
+"titoli": [
+5
+],
+"fonte": "SWFC: Louie Barry injury latest as Sheffield Wednesday look to keep him fit - The Star"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Barry infortunato, club cerca di recuperarlo."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessuna informazione particolare sulla partita."
+},
+"n_titoli": 7
+}
+},
+"e47eefe766675d9d3176f9b3f735f22bc624f361": {
+"data": "2026-12-26",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Dylan Lawlor",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+6,
+8,
+9
+],
+"fonte": "Dylan Lawlor: devastating setback means 8 more weeks out - Dave.Sport"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Diversi infortuni difensivi e a centrocampo preoccupano Bellamy."
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Coburn",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+17
+],
+"fonte": "Millwall injury update: Fresh setback for Coburn as Neil explains Sturge and Baggott absences - Southwark News"
+},
+{
+"nome": "Zak Sturge",
+"ruolo": "attaccante",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+2,
+17
+],
+"fonte": "Millwall injury update: Fresh setback for Coburn as Neil explains Sturge and Baggott absences - Southwark News"
+},
+{
+"nome": "Baggott",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+17
+],
+"fonte": "Millwall injury update: Fresh setback for Coburn as Neil explains Sturge and Baggott absences - Southwark News"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Assenze pesanti in difesa e attacco per Neil."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Boxing Day con entrambe le squadre penalizzate dagli infortuni."
+},
+"n_titoli": 18
+}
+},
+"a8ef8ef227622ed51eb908c1372e91fe47ba80b9": {
+"data": "2026-12-26",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Nygren",
+"ruolo": "difensore",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+5
+],
+"fonte": "CONFIRMED: NYGREN, HOGH MISS OUT - Celtic Quick News"
+},
+{
+"nome": "Hogh",
+"ruolo": "difensore",
+"importanza": "riserva",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+5
+],
+"fonte": "CONFIRMED: NYGREN, HOGH MISS OUT - Celtic Quick News"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Tre giocatori chiave assenti per la partita"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessun giocatore assente indicato"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita regolare senza chiusura stadio"
+},
+"n_titoli": 31
+}
+},
+"d499c909f8980df9b001b5385f42b747a7aff4f2": {
+"data": "2026-12-26",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Tyler Bindon",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "squalifica",
+"certezza": "certo",
+"titoli": [
+3
+],
+"fonte": "Charlton injury news – 3 options after Tyler Bindon ban - Dave.Sport"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Partita in condizioni normali, nessun dettaglio di clima."
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Welington",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+8
+],
+"fonte": "Southampton injury news: Welington ruled out for four weeks as Eckert faces full-back shortage - Dave.Sport"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Partita in condizioni normali, nessun dettaglio di clima."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessuna informazione su porte chiuse o campo neutro."
+},
+"n_titoli": 18
+}
+},
 "_ultima": {
 "Braunschweig|Karlsruhe|2026-12-12": {
 "data": "2026-12-12",
@@ -47750,12 +48238,25 @@
 "nome": "Alysson",
 "ruolo": "difensore",
 "importanza": "titolare",
-"motivo": "infortunio",
+"motivo": "squalifica",
 "certezza": "certo",
 "titoli": [
-8
+9,
+10
 ],
 "fonte": "Unai Emery explains Alysson absence against Leeds in Aston Villa blow - The Independent"
+},
+{
+"nome": "Gomes",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "squalifica",
+"certezza": "certo",
+"titoli": [
+4,
+25
+],
+"fonte": "Aston Villa Injury Update: Goretzka and Lindelöf latest as Gomes suspended for Leeds - Dave.Sport"
 },
 {
 "nome": "Gudmundsson",
@@ -47766,7 +48267,9 @@
 "titoli": [
 10
 ],
-"fonte": "Aston Villa v Leeds team news: No Alysson or Gudmundsson - Fantasy Football Scout"
+"fonte": "Aston Villa v Leeds team news: No Alysson or Gudmundsson - Fantasy Football Scout",
+"visto": "2026-12-26",
+"memoria": true
 },
 {
 "nome": "João Gomes",
@@ -47810,11 +48313,22 @@
 ],
 "turnover": "medio",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": ""
+"clima": "negativo",
+"note": "Numerosi titolari assenti per squalifiche e infortuni"
 },
 "ospite": {
 "assenti": [
+{
+"nome": "Calvert-Lewin",
+"ruolo": "attaccante",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+38
+],
+"fonte": "Leeds will be in 'trouble' after Calvert-Lewin injury - expert - Football Insider"
+},
 {
 "nome": "Joao Gomes",
 "ruolo": "centrocampista",
@@ -47824,7 +48338,9 @@
 "titoli": [
 34
 ],
-"fonte": "Aston Villa Face Leeds Without Gomes and Three Injured Players - cwibc.co.id"
+"fonte": "Aston Villa Face Leeds Without Gomes and Three Injured Players - cwibc.co.id",
+"visto": "2026-12-26",
+"memoria": true
 },
 {
 "nome": "Ethan Ampadu",
@@ -47853,15 +48369,15 @@
 "memoria": true
 }
 ],
-"turnover": "medio",
+"turnover": "alto",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": ""
+"clima": "negativo",
+"note": "Sette assenti, capitano sospeso"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Nessuna informazione su porte chiuse"
+"note": "Partita decisiva con molte assenze"
 },
 "n_titoli": 38
 }
@@ -47951,21 +48467,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione rilevante"
+"note": "nessuna informazione su assenti"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "assenza confermata"
+"note": "nessuna informazione su assenti"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
 "note": "nessuna informazione su porte chiuse"
 },
-"n_titoli": 5
+"n_titoli": 6
 }
 },
 "Eastleigh|Worthing|2026-12-26": {
@@ -47999,24 +48515,79 @@
 "casa": {
 "assenti": [
 {
+"nome": "Cooper",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+2
+],
+"fonte": "SUFC News: United facing anxious Cooper wait as after freak injury pre-Boro - The Star"
+},
+{
 "nome": "Tahith Chong",
 "ruolo": "centrocampista",
-"importanza": "titolare",
+"importanza": "riserva",
 "motivo": "infortunio",
 "certezza": "in dubbio",
 "titoli": [
-6
+9
 ],
 "fonte": "SUFC News: Injury update on Tahith Chong and Ollie Arblaster ahead of Boro clash - The Star"
 }
 ],
 "turnover": "medio",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Nessuna assenza confermata, solo dubbio su Chong"
+"clima": "negativo",
+"note": "Infortuni chiave, squadra preoccupata"
 },
 "ospite": {
 "assenti": [
+{
+"nome": "Lankshear",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "in dubbio",
+"titoli": [
+22
+],
+"fonte": "Will Lankshear comeback date clearer as Hellberg identifies 'key period' for striker - The Northern Echo"
+},
+{
+"nome": "Brittain",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "probabile",
+"titoli": [
+25
+],
+"fonte": "Injury updates on Brittain, Conway and McGree after Boro's win over Portsmouth - The Northern Echo"
+},
+{
+"nome": "Conway",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "probabile",
+"titoli": [
+25
+],
+"fonte": "Injury updates on Brittain, Conway and McGree after Boro's win over Portsmouth - The Northern Echo"
+},
+{
+"nome": "McGree",
+"ruolo": "centrocampista",
+"importanza": "riserva",
+"motivo": "infortunio",
+"certezza": "probabile",
+"titoli": [
+25
+],
+"fonte": "Injury updates on Brittain, Conway and McGree after Boro's win over Portsmouth - The Northern Echo"
+},
 {
 "nome": "Will Lankshear",
 "ruolo": "attaccante",
@@ -48027,45 +48598,6 @@
 17
 ],
 "fonte": "Will Lankshear comeback date clearer as Hellberg identifies 'key period' for striker - The Northern Echo",
-"visto": "2026-12-25",
-"memoria": true
-},
-{
-"nome": "Brittain",
-"ruolo": "difensore",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "in dubbio",
-"titoli": [
-20
-],
-"fonte": "Injury updates on Brittain, Conway and McGree after Boro's win over Portsmouth - The Northern Echo",
-"visto": "2026-12-25",
-"memoria": true
-},
-{
-"nome": "Conway",
-"ruolo": "difensore",
-"importanza": "riserva",
-"motivo": "infortunio",
-"certezza": "in dubbio",
-"titoli": [
-20
-],
-"fonte": "Injury updates on Brittain, Conway and McGree after Boro's win over Portsmouth - The Northern Echo",
-"visto": "2026-12-25",
-"memoria": true
-},
-{
-"nome": "McGree",
-"ruolo": "centrocampista",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "in dubbio",
-"titoli": [
-20
-],
-"fonte": "Injury updates on Brittain, Conway and McGree after Boro's win over Portsmouth - The Northern Echo",
 "visto": "2026-12-25",
 "memoria": true
 },
@@ -48086,14 +48618,14 @@
 "turnover": "medio",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna assenza segnalata"
+"note": "Diversi assenti, ma nessuna crisi evidente"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Match di Boxing Day senza restrizioni"
+"note": "Partita importante per la classifica"
 },
-"n_titoli": 24
+"n_titoli": 27
 }
 },
 "Barnet|Colchester|2026-12-26": {
@@ -48104,7 +48636,7 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "Nessuna assenza confermata"
+"note": "Crisi infortuni, Tshimanga in rientro, rinforzo attacco atteso per Natale"
 },
 "ospite": {
 "assenti": [
@@ -48138,12 +48670,12 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "Nessuna assenza confermata"
+"note": "Rosa segnata dagli infortuni, Cowley chiede aiuto ai tifosi"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Nessuna informazione su porte chiuse"
+"note": "Partita di Natale in League Two"
 },
 "n_titoli": 21
 }
@@ -48156,21 +48688,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione rilevante"
+"note": ""
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione rilevante"
+"note": ""
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "nessuna informazione rilevante"
+"note": ""
 },
-"n_titoli": 2
+"n_titoli": 1
 }
 },
 "Blackburn|Birmingham|2026-12-26": {
@@ -48187,7 +48719,9 @@
 "titoli": [
 7
 ],
-"fonte": "Blackburn Rovers injury latest with Gudjohnsen, Montgomery and Atcheson updates - Lancashire Telegraph"
+"fonte": "Blackburn Rovers injury latest with Gudjohnsen, Montgomery and Atcheson updates - Lancashire Telegraph",
+"visto": "2026-12-26",
+"memoria": true
 },
 {
 "nome": "Montgomery",
@@ -48198,7 +48732,9 @@
 "titoli": [
 7
 ],
-"fonte": "Blackburn Rovers injury latest with Gudjohnsen, Montgomery and Atcheson updates - Lancashire Telegraph"
+"fonte": "Blackburn Rovers injury latest with Gudjohnsen, Montgomery and Atcheson updates - Lancashire Telegraph",
+"visto": "2026-12-26",
+"memoria": true
 },
 {
 "nome": "Atcheson",
@@ -48209,7 +48745,9 @@
 "titoli": [
 7
 ],
-"fonte": "Blackburn Rovers injury latest with Gudjohnsen, Montgomery and Atcheson updates - Lancashire Telegraph"
+"fonte": "Blackburn Rovers injury latest with Gudjohnsen, Montgomery and Atcheson updates - Lancashire Telegraph",
+"visto": "2026-12-26",
+"memoria": true
 },
 {
 "nome": "Eidur Gudjohnsen",
@@ -48240,8 +48778,8 @@
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "negativo",
-"note": "crisi infortuni colpisce titolari"
+"clima": "neutro",
+"note": "Crisi infortuni citata ma 5 rinforzi di formazione annunciati."
 },
 "ospite": {
 "assenti": [
@@ -48262,14 +48800,14 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna novità su assenze"
+"note": "Osayi-Samuel titolare a destra; Iwata in corsa per una maglia."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "partita regolare senza restrizioni"
+"note": "Partita di Boxing Day in Championship."
 },
-"n_titoli": 26
+"n_titoli": 27
 }
 },
 "Boreham Wood|Wealdstone|2026-12-26": {
@@ -48305,7 +48843,7 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione rilevante"
+"note": "Nessuna informazione rilevante sui titolari."
 },
 "ospite": {
 "assenti": [
@@ -48318,20 +48856,22 @@
 "titoli": [
 4
 ],
-"fonte": "Blow for Barnett as Gilbey suffers calf injury ahead of Stockport game - Milton Keynes Citizen"
+"fonte": "Blow for Barnett as Gilbey suffers calf injury ahead of Stockport game - Milton Keynes Citizen",
+"visto": "2026-12-26",
+"memoria": true
 }
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "calf injury ahead of game"
+"note": "Nessuna informazione rilevante sui titolari."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "nessuna restrizione"
+"note": "Nessuna informazione specifica disponibile."
 },
-"n_titoli": 4
+"n_titoli": 5
 }
 },
 "Bristol Rvs|Walsall|2026-12-26": {
@@ -48367,35 +48907,33 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna informazione su assenze"
+"note": "Nessuna informazione rilevante sui titolari."
 },
 "ospite": {
 "assenti": [
 {
 "nome": "Louie Barry",
-"ruolo": "attaccante",
-"importanza": "stella",
+"ruolo": "centrocampista",
+"importanza": "riserva",
 "motivo": "infortunio",
 "certezza": "in dubbio",
 "titoli": [
 5
 ],
-"fonte": "SWFC: Louie Barry injury latest as Sheffield Wednesday look to keep him fit - The Star",
-"visto": "2026-12-26",
-"memoria": true
+"fonte": "SWFC: Louie Barry injury latest as Sheffield Wednesday look to keep him fit - The Star"
 }
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna informazione su assenze"
+"note": "Barry infortunato, club cerca di recuperarlo."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Nessuna informazione su porte chiuse"
+"note": "Nessuna informazione particolare sulla partita."
 },
-"n_titoli": 8
+"n_titoli": 7
 }
 },
 "Cardiff|Millwall|2026-12-26": {
@@ -48410,7 +48948,9 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-8
+6,
+8,
+9
 ],
 "fonte": "Dylan Lawlor: devastating setback means 8 more weeks out - Dave.Sport"
 },
@@ -48431,7 +48971,7 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "Infortuni limitano la formazione"
+"note": "Diversi infortuni difensivi e a centrocampo preoccupano Bellamy."
 },
 "ospite": {
 "assenti": [
@@ -48448,18 +48988,19 @@
 },
 {
 "nome": "Zak Sturge",
-"ruolo": "centrocampista",
-"importanza": "titolare",
+"ruolo": "attaccante",
+"importanza": "stella",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
+2,
 17
 ],
 "fonte": "Millwall injury update: Fresh setback for Coburn as Neil explains Sturge and Baggott absences - Southwark News"
 },
 {
 "nome": "Baggott",
-"ruolo": "attaccante",
+"ruolo": "difensore",
 "importanza": "titolare",
 "motivo": "infortunio",
 "certezza": "certo",
@@ -48485,12 +49026,12 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "Assenze per infortuni"
+"note": "Assenze pesanti in difesa e attacco per Neil."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Nessuna restrizione di pubblico"
+"note": "Boxing Day con entrambe le squadre penalizzate dagli infortuni."
 },
 "n_titoli": 18
 }
@@ -48503,7 +49044,7 @@
 {
 "nome": "Nygren",
 "ruolo": "difensore",
-"importanza": "titolare",
+"importanza": "stella",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
@@ -48514,7 +49055,7 @@
 {
 "nome": "Hogh",
 "ruolo": "difensore",
-"importanza": "titolare",
+"importanza": "riserva",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
@@ -48536,24 +49077,24 @@
 "memoria": true
 }
 ],
-"turnover": "medio",
+"turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Celtic colpita da infortuni, tre assenti"
+"clima": "neutro",
+"note": "Tre giocatori chiave assenti per la partita"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna assenza segnalata"
+"note": "Nessun giocatore assente indicato"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Partita regolare senza restrizioni"
+"note": "Partita regolare senza chiusura stadio"
 },
-"n_titoli": 30
+"n_titoli": 31
 }
 },
 "Charlton|Southampton|2026-12-26": {
@@ -48568,7 +49109,7 @@
 "motivo": "squalifica",
 "certezza": "certo",
 "titoli": [
-4
+3
 ],
 "fonte": "Charlton injury news – 3 options after Tyler Bindon ban - Dave.Sport"
 }
@@ -48576,33 +49117,31 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Tre opzioni per rimpiazzare Bindon in difesa."
+"note": "Partita in condizioni normali, nessun dettaglio di clima."
 },
 "ospite": {
 "assenti": [
 {
 "nome": "Welington",
-"ruolo": "difensore",
-"importanza": "stella",
+"ruolo": "centrocampista",
+"importanza": "titolare",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-7,
-8,
-10
+8
 ],
 "fonte": "Southampton injury news: Welington ruled out for four weeks as Eckert faces full-back shortage - Dave.Sport"
 }
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Welington out 4 settimane, carenza a terzino."
+"clima": "neutro",
+"note": "Partita in condizioni normali, nessun dettaglio di clima."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Match di Boxing Day in Championship."
+"note": "Nessuna informazione su porte chiuse o campo neutro."
 },
 "n_titoli": 18
 }
@@ -54484,12 +55023,26 @@
 "nome": "Alysson",
 "ruolo": "difensore",
 "importanza": "titolare",
-"motivo": "infortunio",
+"motivo": "squalifica",
 "certezza": "certo",
 "titoli": [
-8
+9,
+10
 ],
 "fonte": "Unai Emery explains Alysson absence against Leeds in Aston Villa blow - The Independent",
+"visto": "2026-12-26"
+},
+"gomes": {
+"nome": "Gomes",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "squalifica",
+"certezza": "certo",
+"titoli": [
+4,
+25
+],
+"fonte": "Aston Villa Injury Update: Goretzka and Lindelöf latest as Gomes suspended for Leeds - Dave.Sport",
 "visto": "2026-12-26"
 },
 "gudmundsson": {
@@ -54542,6 +55095,18 @@
 }
 },
 "ospite": {
+"calvert-lewin": {
+"nome": "Calvert-Lewin",
+"ruolo": "attaccante",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+38
+],
+"fonte": "Leeds will be in 'trouble' after Calvert-Lewin injury - expert - Football Insider",
+"visto": "2026-12-26"
+},
 "joao gomes": {
 "nome": "Joao Gomes",
 "ruolo": "centrocampista",
@@ -54648,20 +55213,80 @@
 "Sheffield United|Middlesbrough|2026-12-26": {
 "data": "2026-12-26",
 "casa": {
+"cooper": {
+"nome": "Cooper",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+2
+],
+"fonte": "SUFC News: United facing anxious Cooper wait as after freak injury pre-Boro - The Star",
+"visto": "2026-12-26"
+},
 "tahith chong": {
 "nome": "Tahith Chong",
 "ruolo": "centrocampista",
-"importanza": "titolare",
+"importanza": "riserva",
 "motivo": "infortunio",
 "certezza": "in dubbio",
 "titoli": [
-6
+9
 ],
 "fonte": "SUFC News: Injury update on Tahith Chong and Ollie Arblaster ahead of Boro clash - The Star",
 "visto": "2026-12-26"
 }
 },
 "ospite": {
+"lankshear": {
+"nome": "Lankshear",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "in dubbio",
+"titoli": [
+22
+],
+"fonte": "Will Lankshear comeback date clearer as Hellberg identifies 'key period' for striker - The Northern Echo",
+"visto": "2026-12-26"
+},
+"brittain": {
+"nome": "Brittain",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "probabile",
+"titoli": [
+25
+],
+"fonte": "Injury updates on Brittain, Conway and McGree after Boro's win over Portsmouth - The Northern Echo",
+"visto": "2026-12-26"
+},
+"conway": {
+"nome": "Conway",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "probabile",
+"titoli": [
+25
+],
+"fonte": "Injury updates on Brittain, Conway and McGree after Boro's win over Portsmouth - The Northern Echo",
+"visto": "2026-12-26"
+},
+"mcgree": {
+"nome": "McGree",
+"ruolo": "centrocampista",
+"importanza": "riserva",
+"motivo": "infortunio",
+"certezza": "probabile",
+"titoli": [
+25
+],
+"fonte": "Injury updates on Brittain, Conway and McGree after Boro's win over Portsmouth - The Northern Echo",
+"visto": "2026-12-26"
+},
 "will lankshear": {
 "nome": "Will Lankshear",
 "ruolo": "attaccante",
@@ -54672,42 +55297,6 @@
 17
 ],
 "fonte": "Will Lankshear comeback date clearer as Hellberg identifies 'key period' for striker - The Northern Echo",
-"visto": "2026-12-25"
-},
-"brittain": {
-"nome": "Brittain",
-"ruolo": "difensore",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "in dubbio",
-"titoli": [
-20
-],
-"fonte": "Injury updates on Brittain, Conway and McGree after Boro's win over Portsmouth - The Northern Echo",
-"visto": "2026-12-25"
-},
-"conway": {
-"nome": "Conway",
-"ruolo": "difensore",
-"importanza": "riserva",
-"motivo": "infortunio",
-"certezza": "in dubbio",
-"titoli": [
-20
-],
-"fonte": "Injury updates on Brittain, Conway and McGree after Boro's win over Portsmouth - The Northern Echo",
-"visto": "2026-12-25"
-},
-"mcgree": {
-"nome": "McGree",
-"ruolo": "centrocampista",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "in dubbio",
-"titoli": [
-20
-],
-"fonte": "Injury updates on Brittain, Conway and McGree after Boro's win over Portsmouth - The Northern Echo",
 "visto": "2026-12-25"
 },
 "liam lankshear": {
@@ -54872,8 +55461,8 @@
 "ospite": {
 "louie barry": {
 "nome": "Louie Barry",
-"ruolo": "attaccante",
-"importanza": "stella",
+"ruolo": "centrocampista",
+"importanza": "riserva",
 "motivo": "infortunio",
 "certezza": "in dubbio",
 "titoli": [
@@ -54894,7 +55483,9 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-8
+6,
+8,
+9
 ],
 "fonte": "Dylan Lawlor: devastating setback means 8 more weeks out - Dave.Sport",
 "visto": "2026-12-26"
@@ -54927,11 +55518,12 @@
 },
 "zak sturge": {
 "nome": "Zak Sturge",
-"ruolo": "centrocampista",
-"importanza": "titolare",
+"ruolo": "attaccante",
+"importanza": "stella",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
+2,
 17
 ],
 "fonte": "Millwall injury update: Fresh setback for Coburn as Neil explains Sturge and Baggott absences - Southwark News",
@@ -54939,7 +55531,7 @@
 },
 "baggott": {
 "nome": "Baggott",
-"ruolo": "attaccante",
+"ruolo": "difensore",
 "importanza": "titolare",
 "motivo": "infortunio",
 "certezza": "certo",
@@ -54969,7 +55561,7 @@
 "nygren": {
 "nome": "Nygren",
 "ruolo": "difensore",
-"importanza": "titolare",
+"importanza": "stella",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
@@ -54981,7 +55573,7 @@
 "hogh": {
 "nome": "Hogh",
 "ruolo": "difensore",
-"importanza": "titolare",
+"importanza": "riserva",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
@@ -55015,7 +55607,7 @@
 "motivo": "squalifica",
 "certezza": "certo",
 "titoli": [
-4
+3
 ],
 "fonte": "Charlton injury news – 3 options after Tyler Bindon ban - Dave.Sport",
 "visto": "2026-12-26"
@@ -55024,14 +55616,12 @@
 "ospite": {
 "welington": {
 "nome": "Welington",
-"ruolo": "difensore",
-"importanza": "stella",
+"ruolo": "centrocampista",
+"importanza": "titolare",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-7,
-8,
-10
+8
 ],
 "fonte": "Southampton injury news: Welington ruled out for four weeks as Eckert faces full-back shortage - Dave.Sport",
 "visto": "2026-12-26"
