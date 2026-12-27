@@ -37458,6 +37458,379 @@
 "n_titoli": 9
 }
 },
+"89c8015e4026d06f0290fa48610a93543d990e2e": {
+"data": "2026-12-27",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione rilevante"
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Dennis Johnsen",
+"ruolo": "attaccante",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+26,
+29
+],
+"fonte": "Palermo, infortunio per Johnsen: costretto a lasciare il campo contro il Modena - Gianluca Di Marzio"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "assenza per infortunio"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "partita conclusa 1-1"
+},
+"n_titoli": 50
+}
+},
+"e6cc193ea7e32244f511f609a66e3fd84c499f2d": {
+"data": "2026-12-27",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Calvin Miller",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "in dubbio",
+"titoli": [
+8,
+9
+],
+"fonte": "Two Hearts injury questions v Hibs, Miller timeline & 3 recovery essentials - Hearts Standard"
+},
+{
+"nome": "Blair Spittal",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "in dubbio",
+"titoli": [
+14,
+15
+],
+"fonte": "Hearts injury update on Blair Spittal for Hibs as Wouter Vrancken explains reasons for defeat at Rangers - Edinburgh News"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Derby con molte incognite per Hearts"
+},
+"n_titoli": 21
+}
+},
+"aa95002aa20f70c0d9f88cd068ed434b9c963873": {
+"data": "2026-12-27",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna nota"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna nota"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna nota"
+},
+"n_titoli": 6
+}
+},
+"eb6f250f75c27a410873c6ff149b7170fb469c9e": {
+"data": "2026-12-27",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Lane",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+3
+],
+"fonte": "Verso Arezzo-Vicenza, Dionigi (a rischio esonero): «Gara intensa». Lane decimato dagli infortuni - Il Giornale di Vicenza"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessuna informazione su porte chiuse"
+},
+"n_titoli": 50
+}
+},
+"3dcf8f5f2e0629d658ae00afea9bbff740f3a4b7": {
+"data": "2026-12-27",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Pafundi",
+"ruolo": "attaccante",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+3
+],
+"fonte": "Catanzaro-Empoli, le probabili formazioni: Pafundi out, Pecorino favorito - Bottadiculo"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Lutto per la morte di Gregorio Mauro, ex bandiera del club"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Tonelli lascia dopo questa partita; squadra in crisi ma reduce da vittoria"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Ultima del girone d'andata; ultimo match di Tonelli sulla panchina azzurra"
+},
+"n_titoli": 36
+}
+},
+"b8227056a7e820601da115388e8e40cafcc83766": {
+"data": "2026-12-27",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Due infortuni e una squalifica citati ma senza nomi specifici."
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Levi Colwill",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "squalifica",
+"certezza": "certo",
+"titoli": [
+32
+],
+"fonte": "Why Levi Colwill Is Suspended For Coventry vs Chelsea As Alonso's Replacements Identified - Yahoo Sports"
+},
+{
+"nome": "Emmanuel Emegha",
+"ruolo": "attaccante",
+"importanza": "riserva",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+26
+],
+"fonte": "Alonso reveals new timeline for Emegha return in Chelsea injury update - London Evening Standard"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 40
+}
+},
+"2a8b80a8dd74e2a87434bdb763bf0ba42962cd6c": {
+"data": "2026-12-27",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Pecchia cerca riscatto dopo periodo difficile, Bonazzoli e Collocolo convocati."
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Gori",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+24,
+26,
+30
+],
+"fonte": "Tomei carica l’Ascoli: “A Cremona per chiudere al meglio un anno bellissimo”. Gori out, recuperati De Pieri e Nicoletti - Gazzetta di Ascoli"
+},
+{
+"nome": "Rizzo",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+30
+],
+"fonte": "L’Ascoli vuole finire in bellezza. A Cremona senza Rizzo e Gori ma con la carica di 1.233 tifosi e la voglia di continuare a stupire - Il Resto del Carlino"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "positivo",
+"note": "Tomei elogia la stagione, De Pieri e Nicoletti recuperati, 1233 tifosi al seguito."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Ultima giornata del 2026, Cremonese in difficoltà, Ascoli in gran forma."
+},
+"n_titoli": 49
+}
+},
+"bb379b5457088b424811ea577860c5946e100f2f": {
+"data": "2026-12-27",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "positivo",
+"note": "Squadra in forma, favorita per chiudere il 2026 con una vittoria."
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Carissoni",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+15,
+43
+],
+"fonte": "PADOVA | I convocati per la sfida di Mantova: ancora out Carissoni, tornerà in gruppo a gennaio - TgBiancoscudato"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Carissoni out fino a gennaio, Longo chiede concretezza alla squadra."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Ultima giornata del 2026, Mantova favorita a 1,50."
+},
+"n_titoli": 50
+}
+},
+"00918f4cd41bf4fa50660cddf8e5a6f16fe51690": {
+"data": "2026-12-27",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna assenza riportata"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna assenza riportata"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita in stadio Druso, nessuna indicazione di chiusura"
+},
+"n_titoli": 33
+}
+},
+"4f44ca237f6e83f6e098a77ab5641dedf4a6121b": {
+"data": "2026-12-27",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessun infortunio o squalifica segnalato, formazioni attese"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessun infortunio o squalifica segnalato, formazioni attese"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita prevista con formazioni ufficiali, clima neutro"
+},
+"n_titoli": 43
+}
+},
 "_ultima": {
 "Kocaelispor|Genclerbirligi|2026-12-13": {
 "data": "2026-12-13",
@@ -47081,22 +47454,35 @@
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "positivo",
-"note": "partita molto attesa"
+"clima": "neutro",
+"note": "nessuna informazione rilevante"
 },
 "ospite": {
-"assenti": [],
+"assenti": [
+{
+"nome": "Dennis Johnsen",
+"ruolo": "attaccante",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+26,
+29
+],
+"fonte": "Palermo, infortunio per Johnsen: costretto a lasciare il campo contro il Modena - Gianluca Di Marzio"
+}
+],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "positivo",
-"note": "partita molto attesa"
+"clima": "neutro",
+"note": "assenza per infortunio"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "big match per la vetta"
+"note": "partita conclusa 1-1"
 },
-"n_titoli": 47
+"n_titoli": 50
 }
 },
 "Hearts|Hibernian|2026-12-27": {
@@ -47105,14 +47491,26 @@
 "casa": {
 "assenti": [
 {
-"nome": "Blair Spittal",
+"nome": "Calvin Miller",
 "ruolo": "centrocampista",
 "importanza": "titolare",
 "motivo": "infortunio",
 "certezza": "in dubbio",
 "titoli": [
-15,
-16
+8,
+9
+],
+"fonte": "Two Hearts injury questions v Hibs, Miller timeline & 3 recovery essentials - Hearts Standard"
+},
+{
+"nome": "Blair Spittal",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "in dubbio",
+"titoli": [
+14,
+15
 ],
 "fonte": "Hearts injury update on Blair Spittal for Hibs as Wouter Vrancken explains reasons for defeat at Rangers - Edinburgh News"
 }
@@ -47120,19 +47518,19 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "Numerosi infortuni, dubbio su Spittal"
+"note": ""
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna assenza segnalata"
+"note": ""
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Derby con molte incognite"
+"note": "Derby con molte incognite per Hearts"
 },
 "n_titoli": 21
 }
@@ -47145,21 +47543,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": ""
+"note": "nessuna nota"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": ""
+"note": "nessuna nota"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": ""
+"note": "nessuna nota"
 },
-"n_titoli": 5
+"n_titoli": 6
 }
 },
 "Arezzo|Vicenza|2026-12-27": {
@@ -47208,9 +47606,9 @@
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": ""
+"note": "Nessuna informazione su porte chiuse"
 },
-"n_titoli": 46
+"n_titoli": 50
 }
 },
 "Catanzaro|Empoli|2026-12-27": {
@@ -47220,8 +47618,8 @@
 "assenti": [
 {
 "nome": "Pafundi",
-"ruolo": "difensore",
-"importanza": "titolare",
+"ruolo": "attaccante",
+"importanza": "stella",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
@@ -47232,22 +47630,22 @@
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Nessuna altra assenza segnalata"
+"clima": "negativo",
+"note": "Lutto per la morte di Gregorio Mauro, ex bandiera del club"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Nessuna assenza segnalata"
+"clima": "negativo",
+"note": "Tonelli lascia dopo questa partita; squadra in crisi ma reduce da vittoria"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Partita regolare senza restrizioni"
+"note": "Ultima del girone d'andata; ultimo match di Tonelli sulla panchina azzurra"
 },
-"n_titoli": 37
+"n_titoli": 36
 }
 },
 "Coventry|Chelsea|2026-12-27": {
@@ -47264,7 +47662,9 @@
 "titoli": [
 25
 ],
-"fonte": "Coventry City boss Frank Lampard details Jack Rudoni blow as Haji Wright injury update issued - Coventry Telegraph"
+"fonte": "Coventry City boss Frank Lampard details Jack Rudoni blow as Haji Wright injury update issued - Coventry Telegraph",
+"visto": "2026-12-27",
+"memoria": true
 },
 {
 "nome": "Haji Wright",
@@ -47275,22 +47675,35 @@
 "titoli": [
 25
 ],
-"fonte": "Coventry City boss Frank Lampard details Jack Rudoni blow as Haji Wright injury update issued - Coventry Telegraph"
+"fonte": "Coventry City boss Frank Lampard details Jack Rudoni blow as Haji Wright injury update issued - Coventry Telegraph",
+"visto": "2026-12-27",
+"memoria": true
 }
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Due assenti per infortuni"
+"note": "Due infortuni e una squalifica citati ma senza nomi specifici."
 },
 "ospite": {
 "assenti": [
 {
+"nome": "Levi Colwill",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "squalifica",
+"certezza": "certo",
+"titoli": [
+32
+],
+"fonte": "Why Levi Colwill Is Suspended For Coventry vs Chelsea As Alonso's Replacements Identified - Yahoo Sports"
+},
+{
 "nome": "Emmanuel Emegha",
 "ruolo": "attaccante",
-"importanza": "titolare",
+"importanza": "riserva",
 "motivo": "infortunio",
-"certezza": "probabile",
+"certezza": "certo",
 "titoli": [
 26
 ],
@@ -47305,18 +47718,20 @@
 "titoli": [
 34
 ],
-"fonte": "Chelsea injury update: Reece James, Emmanuel Emegha, Jamie Gittens latest news and return dates - NewsBreak: Local News & Alerts"
+"fonte": "Chelsea injury update: Reece James, Emmanuel Emegha, Jamie Gittens latest news and return dates - NewsBreak: Local News & Alerts",
+"visto": "2026-12-27",
+"memoria": true
 }
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Quattro assenti per infortuni e squalifica"
+"note": ""
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Nessuna restrizione di stadio"
+"note": ""
 },
 "n_titoli": 40
 }
@@ -47327,69 +47742,71 @@
 "casa": {
 "assenti": [],
 "turnover": "nessuno",
-"nuovo_allenatore": true,
-"clima": "positivo",
-"note": "Impegno a vincere, atmosfera positiva"
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Pecchia cerca riscatto dopo periodo difficile, Bonazzoli e Collocolo convocati."
 },
 "ospite": {
 "assenti": [
 {
 "nome": "Gori",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+24,
+26,
+30
+],
+"fonte": "Tomei carica l’Ascoli: “A Cremona per chiudere al meglio un anno bellissimo”. Gori out, recuperati De Pieri e Nicoletti - Gazzetta di Ascoli"
+},
+{
+"nome": "Rizzo",
 "ruolo": "difensore",
 "importanza": "titolare",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-26
+30
 ],
-"fonte": "Tomei carica l’Ascoli: “A Cremona per chiudere al meglio un anno bellissimo”. Gori out, recuperati De Pieri e Nicoletti - Gazzetta di Ascoli"
+"fonte": "L’Ascoli vuole finire in bellezza. A Cremona senza Rizzo e Gori ma con la carica di 1.233 tifosi e la voglia di continuare a stupire - Il Resto del Carlino"
 }
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "positivo",
-"note": "Motivazione alta, pronto a chiudere l'anno"
+"note": "Tomei elogia la stagione, De Pieri e Nicoletti recuperati, 1233 tifosi al seguito."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Partita decisiva per entrambe le squadre"
+"note": "Ultima giornata del 2026, Cremonese in difficoltà, Ascoli in gran forma."
 },
-"n_titoli": 50
+"n_titoli": 49
 }
 },
 "Mantova|Padova|2026-12-27": {
 "data": "2026-12-27",
 "r": {
 "casa": {
-"assenti": [
-{
-"nome": "Carissoni",
-"ruolo": "difensore",
-"importanza": "titolare",
-"motivo": "altro",
-"certezza": "certo",
-"titoli": [
-13
-],
-"fonte": "Mantova-Padova, Longo chiede concretezza alla vigilia: Carissoni fuori, Moro e Artistico disponibili - Padova24Ore"
-}
-],
+"assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "positivo",
-"note": "team motivato"
+"note": "Squadra in forma, favorita per chiudere il 2026 con una vittoria."
 },
 "ospite": {
 "assenti": [
 {
 "nome": "Carissoni",
-"ruolo": "difensore",
+"ruolo": "centrocampista",
 "importanza": "titolare",
-"motivo": "altro",
+"motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-41
+15,
+43
 ],
 "fonte": "PADOVA | I convocati per la sfida di Mantova: ancora out Carissoni, tornerà in gruppo a gennaio - TgBiancoscudato"
 }
@@ -47397,12 +47814,12 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "senza tifosi"
+"note": "Carissoni out fino a gennaio, Longo chiede concretezza alla squadra."
 },
 "partita": {
-"porte_chiuse": true,
+"porte_chiuse": false,
 "campo_neutro": false,
-"note": "match a porte chiuse"
+"note": "Ultima giornata del 2026, Mantova favorita a 1,50."
 },
 "n_titoli": 50
 }
@@ -47415,21 +47832,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna novità rilevante"
+"note": "Nessuna assenza riportata"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna novità rilevante"
+"note": "Nessuna assenza riportata"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "partita regolare"
+"note": "Partita in stadio Druso, nessuna indicazione di chiusura"
 },
-"n_titoli": 31
+"n_titoli": 33
 }
 },
 "Virtus Entella|Benevento|2026-12-27": {
@@ -47440,21 +47857,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna assenza segnalata"
+"note": "Nessun infortunio o squalifica segnalato, formazioni attese"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna assenza segnalata"
+"note": "Nessun infortunio o squalifica segnalato, formazioni attese"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Partita senza info su assenze"
+"note": "Partita prevista con formazioni ufficiali, clima neutro"
 },
-"n_titoli": 44
+"n_titoli": 43
 }
 },
 "Genk|Lommel SK|2026-12-27": {
@@ -53350,20 +53767,47 @@
 "Modena|Palermo|2026-12-27": {
 "data": "2026-12-27",
 "casa": {},
-"ospite": {}
+"ospite": {
+"dennis johnsen": {
+"nome": "Dennis Johnsen",
+"ruolo": "attaccante",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+26,
+29
+],
+"fonte": "Palermo, infortunio per Johnsen: costretto a lasciare il campo contro il Modena - Gianluca Di Marzio",
+"visto": "2026-12-27"
+}
+}
 },
 "Hearts|Hibernian|2026-12-27": {
 "data": "2026-12-27",
 "casa": {
-"blair spittal": {
-"nome": "Blair Spittal",
+"calvin miller": {
+"nome": "Calvin Miller",
 "ruolo": "centrocampista",
 "importanza": "titolare",
 "motivo": "infortunio",
 "certezza": "in dubbio",
 "titoli": [
-15,
-16
+8,
+9
+],
+"fonte": "Two Hearts injury questions v Hibs, Miller timeline & 3 recovery essentials - Hearts Standard",
+"visto": "2026-12-27"
+},
+"blair spittal": {
+"nome": "Blair Spittal",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "in dubbio",
+"titoli": [
+14,
+15
 ],
 "fonte": "Hearts injury update on Blair Spittal for Hibs as Wouter Vrancken explains reasons for defeat at Rangers - Edinburgh News",
 "visto": "2026-12-27"
@@ -53412,8 +53856,8 @@
 "casa": {
 "pafundi": {
 "nome": "Pafundi",
-"ruolo": "difensore",
-"importanza": "titolare",
+"ruolo": "attaccante",
+"importanza": "stella",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
@@ -53454,12 +53898,24 @@
 }
 },
 "ospite": {
+"levi colwill": {
+"nome": "Levi Colwill",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "squalifica",
+"certezza": "certo",
+"titoli": [
+32
+],
+"fonte": "Why Levi Colwill Is Suspended For Coventry vs Chelsea As Alonso's Replacements Identified - Yahoo Sports",
+"visto": "2026-12-27"
+},
 "emmanuel emegha": {
 "nome": "Emmanuel Emegha",
 "ruolo": "attaccante",
-"importanza": "titolare",
+"importanza": "riserva",
 "motivo": "infortunio",
-"certezza": "probabile",
+"certezza": "certo",
 "titoli": [
 26
 ],
@@ -53486,43 +53942,45 @@
 "ospite": {
 "gori": {
 "nome": "Gori",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+24,
+26,
+30
+],
+"fonte": "Tomei carica l’Ascoli: “A Cremona per chiudere al meglio un anno bellissimo”. Gori out, recuperati De Pieri e Nicoletti - Gazzetta di Ascoli",
+"visto": "2026-12-27"
+},
+"rizzo": {
+"nome": "Rizzo",
 "ruolo": "difensore",
 "importanza": "titolare",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-26
+30
 ],
-"fonte": "Tomei carica l’Ascoli: “A Cremona per chiudere al meglio un anno bellissimo”. Gori out, recuperati De Pieri e Nicoletti - Gazzetta di Ascoli",
+"fonte": "L’Ascoli vuole finire in bellezza. A Cremona senza Rizzo e Gori ma con la carica di 1.233 tifosi e la voglia di continuare a stupire - Il Resto del Carlino",
 "visto": "2026-12-27"
 }
 }
 },
 "Mantova|Padova|2026-12-27": {
 "data": "2026-12-27",
-"casa": {
-"carissoni": {
-"nome": "Carissoni",
-"ruolo": "difensore",
-"importanza": "titolare",
-"motivo": "altro",
-"certezza": "certo",
-"titoli": [
-13
-],
-"fonte": "Mantova-Padova, Longo chiede concretezza alla vigilia: Carissoni fuori, Moro e Artistico disponibili - Padova24Ore",
-"visto": "2026-12-27"
-}
-},
+"casa": {},
 "ospite": {
 "carissoni": {
 "nome": "Carissoni",
-"ruolo": "difensore",
+"ruolo": "centrocampista",
 "importanza": "titolare",
-"motivo": "altro",
+"motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-41
+15,
+43
 ],
 "fonte": "PADOVA | I convocati per la sfida di Mantova: ancora out Carissoni, tornerà in gruppo a gennaio - TgBiancoscudato",
 "visto": "2026-12-27"
