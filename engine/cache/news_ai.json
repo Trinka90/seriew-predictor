@@ -38472,6 +38472,624 @@
 "n_titoli": 10
 }
 },
+"385348090e9bf98f8e2104edece9fb14dddcbd2e": {
+"data": "2026-12-27",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna assenza segnalata"
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Johnsen",
+"ruolo": "attaccante",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+26
+],
+"fonte": "Palermo, infortunio per Johnsen: costretto a lasciare il campo contro il Modena - Gianluca Di Marzio"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "infortuni chiave per Palermo"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "match conclusosi 1-1"
+},
+"n_titoli": 50
+}
+},
+"ceb047a4d60ac52e62ff0a3dbf7bf48dbaa3b583": {
+"data": "2026-12-27",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Blair Spittal",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+15,
+16
+],
+"fonte": "Hearts injury update on Blair Spittal for Hibs as Wouter Vrancken explains reasons for defeat at Rangers - Edinburgh News"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Molti infortuni ma nessun turnover"
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Nathan Lowe",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "probabile",
+"titoli": [
+30
+],
+"fonte": "Hibs handed fresh Felix Passlack derby hope as Nathan Lowe injury fears persist - Hibs Observer"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Infortuni limitati"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Derby con assenti da entrambe le parti"
+},
+"n_titoli": 31
+}
+},
+"4245c5b4f0d524b83171ed07679ed0890696dd67": {
+"data": "2026-12-27",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna assenza segnalata"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna assenza segnalata"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita regolare senza restrizioni"
+},
+"n_titoli": 40
+}
+},
+"d4386d8a4891b3fd006d6216055c872a048bc798": {
+"data": "2026-12-27",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna assenza segnalata"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna assenza segnalata"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "partita finita 0-0"
+},
+"n_titoli": 36
+}
+},
+"7d1362c9f5c6601a4236ec021454839a7a127874": {
+"data": "2026-12-27",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Jack Rudoni",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "probabile",
+"titoli": [
+9
+],
+"fonte": "Frank Lampard issues Jack Rudoni injury update as Coventry City handed Brentford worry - Coventry Telegraph"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Rudoni incerto per infortunio"
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Levi Colwill",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "squalifica",
+"certezza": "certo",
+"titoli": [
+34
+],
+"fonte": "Why Levi Colwill Is Suspended For Coventry vs Chelsea As Alonso's Replacements Identified - Yahoo Sports"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "positivo",
+"note": "Diversi assenti per infortuni e squalifica"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita regolare senza restrizioni"
+},
+"n_titoli": 41
+}
+},
+"ae030b06a243bfd082b60255d44f31d18486c803": {
+"data": "2026-12-27",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna assenza segnalata"
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Gori",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "squalifica",
+"certezza": "certo",
+"titoli": [
+26,
+38
+],
+"fonte": "Tomei carica l’Ascoli: “A Cremona per chiudere al meglio un anno bellissimo”. Gori out, recuperati De Pieri e Nicoletti - Gazzetta di Ascoli"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "positivo",
+"note": "Gori fuori, altri titolari disponibili"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita senza restrizioni"
+},
+"n_titoli": 50
+}
+},
+"3d20c649bc92a36fd4c9f1b91746abc8133831fd": {
+"data": "2026-12-27",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna assenza segnalata"
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Carissoni",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+40
+],
+"fonte": "PADOVA | I convocati per la sfida di Mantova: ancora out Carissoni, tornerà in gruppo a gennaio - TgBiancoscudato"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "solo Carissoni fuori"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "partita regolare"
+},
+"n_titoli": 49
+}
+},
+"9f32c287ef82dff6e9e8be2b715b6d0ef336309e": {
+"data": "2026-12-27",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Sconfitta pesante, squadra demoralizzata"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "positivo",
+"note": "Vittoria convincente, squadra in forma"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Match decisivo per la classifica"
+},
+"n_titoli": 38
+}
+},
+"22cd7486199ea708d00c00cc4de7647f4feee5ee": {
+"data": "2026-12-27",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "positivo",
+"note": "Arbitro Mazzoni infortunato in campo, sostituito da Pairetto."
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Prestazione molto negativa, Floro Flores chiede scusa ai tifosi."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Scontro diretto salvezza, decide Franzoni per l'1-0."
+},
+"n_titoli": 48
+}
+},
+"05d722c89479108f670775e0cb9de9e35df2f0f2": {
+"data": "2026-12-27",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "positivo",
+"note": "Esce da 4 sconfitte di fila, Frabotta rientra dall'inizio"
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Correia",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+26
+],
+"fonte": "Pisa, emergenza infortuni a Cesena: cinque assenti, non ci sono nemmeno Correia e Marras. Ecco il motivo - SestaPorta.News Pisa"
+},
+{
+"nome": "Marras",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+26
+],
+"fonte": "Pisa, emergenza infortuni a Cesena: cinque assenti, non ci sono nemmeno Correia e Marras. Ecco il motivo - SestaPorta.News Pisa"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Quarta sconfitta in sei gare, club cerca nuovo allenatore"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita interrotta per un malore sugli spalti"
+},
+"n_titoli": 46
+}
+},
+"cb906ef2084fb16e47b3e71eb0b7d9e9a05cd1a8": {
+"data": "2026-12-27",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Matheus Cunha",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+5,
+6,
+10
+],
+"fonte": "Why Cunha is absent for the Forest game - Manchester United"
+},
+{
+"nome": "Sesko",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+1,
+4,
+18
+],
+"fonte": "Baleba, Yoro, Sesko, De Ligt - Man United injury news and return dates before Nottingham Forest - Manchester Evening News"
+},
+{
+"nome": "Yoro",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+1
+],
+"fonte": "Baleba, Yoro, Sesko, De Ligt - Man United injury news and return dates before Nottingham Forest - Manchester Evening News"
+},
+{
+"nome": "De Ligt",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+1
+],
+"fonte": "Baleba, Yoro, Sesko, De Ligt - Man United injury news and return dates before Nottingham Forest - Manchester Evening News"
+},
+{
+"nome": "Baleba",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+1
+],
+"fonte": "Baleba, Yoro, Sesko, De Ligt - Man United injury news and return dates before Nottingham Forest - Manchester Evening News"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Doppio colpo infortuni confermato da Pochettino, sei giocatori out."
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "positivo",
+"note": "Murillo torna titolare, nessuna notizia negativa rilevante."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Paura proteste a Old Trafford, cambio programma drastico."
+},
+"n_titoli": 33
+}
+},
+"b3efd7b89797cd64ac663bc54535d46b77b3b760": {
+"data": "2026-12-27",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione rilevante nei titoli."
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione rilevante nei titoli."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessuna informazione rilevante nei titoli."
+},
+"n_titoli": 3
+}
+},
+"67808386e25337773f4a0195c8228226e074f527": {
+"data": "2026-12-27",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Clima teso, squadra in lotta per i playoff"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Chiudono il 2026 a Marassi, Mosquera riferimento offensivo"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Scontro tra scudettate di Serie B al Ferraris"
+},
+"n_titoli": 45
+}
+},
+"829007a4ef863089749590daffc24f21fe382628": {
+"data": "2026-12-27",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Mateta",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+12
+],
+"fonte": "Crystal Palace News: Frank Ready for ‘Massive Challenge’ of Arsenal as Mateta Ruled Out - Dave.Sport"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Crisi infortuni, Frank parla di sfida enorme"
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Mosquera",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+33
+],
+"fonte": "Arsenal injury update: Saka, Lewis-Skelly, Mosquera latest return dates - London Evening Standard"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "positivo",
+"note": "Possono staccare di 6 punti, Saka in recupero"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Sfida chiave per la corsa al titolo"
+},
+"n_titoli": 33
+}
+},
+"16e16e8ee3c659afcb05c0475da7633aeb59f9cd": {
+"data": "2026-12-28",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 14
+}
+},
+"73c10ae3c40a7f9af02cb31de676df44a5e6925a": {
+"data": "2026-12-28",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna assenza confermata per Carlisle."
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna assenza confermata per Hartlepool."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita in programma senza indicazioni di chiusura."
+},
+"n_titoli": 9
+}
+},
+"e8c27cbe1b42503eb9be0985e19b2fb497fabbb2": {
+"data": "2026-12-28",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione su assenze o cambiamenti."
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione su assenze o cambiamenti."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessuna informazione su chiusura porte."
+},
+"n_titoli": 3
+}
+},
 "_ultima": {
 "Kocaelispor|Genclerbirligi|2026-12-13": {
 "data": "2026-12-13",
@@ -48096,14 +48714,14 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna novità rilevante"
+"note": "nessuna assenza segnalata"
 },
 "ospite": {
 "assenti": [
 {
 "nome": "Johnsen",
 "ruolo": "attaccante",
-"importanza": "titolare",
+"importanza": "stella",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
@@ -48128,13 +48746,13 @@
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": "infortunio di Johnsen"
+"clima": "negativo",
+"note": "infortuni chiave per Palermo"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "partita conclusa 1-1"
+"note": "match conclusosi 1-1"
 },
 "n_titoli": 50
 }
@@ -48144,6 +48762,18 @@
 "r": {
 "casa": {
 "assenti": [
+{
+"nome": "Blair Spittal",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+15,
+16
+],
+"fonte": "Hearts injury update on Blair Spittal for Hibs as Wouter Vrancken explains reasons for defeat at Rangers - Edinburgh News"
+},
 {
 "nome": "Calvin Miller",
 "ruolo": "centrocampista",
@@ -48157,37 +48787,23 @@
 "fonte": "Two Hearts injury questions v Hibs, Miller timeline & 3 recovery essentials - Hearts Standard",
 "visto": "2026-12-27",
 "memoria": true
-},
-{
-"nome": "Blair Spittal",
-"ruolo": "difensore",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "in dubbio",
-"titoli": [
-14,
-15
-],
-"fonte": "Hearts injury update on Blair Spittal for Hibs as Wouter Vrancken explains reasons for defeat at Rangers - Edinburgh News",
-"visto": "2026-12-27",
-"memoria": true
 }
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna assenza confermata"
+"note": "Molti infortuni ma nessun turnover"
 },
 "ospite": {
 "assenti": [
 {
 "nome": "Nathan Lowe",
-"ruolo": "attaccante",
+"ruolo": "difensore",
 "importanza": "titolare",
 "motivo": "infortunio",
-"certezza": "in dubbio",
+"certezza": "probabile",
 "titoli": [
-23
+30
 ],
 "fonte": "Hibs handed fresh Felix Passlack derby hope as Nathan Lowe injury fears persist - Hibs Observer"
 }
@@ -48195,14 +48811,14 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Lowe incerto per infortunio"
+"note": "Infortuni limitati"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "derby di Edimburgo"
+"note": "Derby con assenti da entrambe le parti"
 },
-"n_titoli": 23
+"n_titoli": 31
 }
 },
 "Anderlecht|St Truiden|2026-12-27": {
@@ -48252,7 +48868,7 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna assenza segnalata"
+"note": "Nessuna assenza segnalata"
 },
 "ospite": {
 "assenti": [
@@ -48273,14 +48889,14 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna assenza segnalata"
+"note": "Nessuna assenza segnalata"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "partita regolare"
+"note": "Partita regolare senza restrizioni"
 },
-"n_titoli": 43
+"n_titoli": 40
 }
 },
 "Catanzaro|Empoli|2026-12-27": {
@@ -48319,7 +48935,7 @@
 "campo_neutro": false,
 "note": "partita finita 0-0"
 },
-"n_titoli": 38
+"n_titoli": 36
 }
 },
 "Coventry|Chelsea|2026-12-27": {
@@ -48332,13 +48948,11 @@
 "ruolo": "centrocampista",
 "importanza": "titolare",
 "motivo": "infortunio",
-"certezza": "certo",
+"certezza": "probabile",
 "titoli": [
-25
+9
 ],
-"fonte": "Coventry City boss Frank Lampard details Jack Rudoni blow as Haji Wright injury update issued - Coventry Telegraph",
-"visto": "2026-12-27",
-"memoria": true
+"fonte": "Frank Lampard issues Jack Rudoni injury update as Coventry City handed Brentford worry - Coventry Telegraph"
 },
 {
 "nome": "Haji Wright",
@@ -48357,10 +48971,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna assenza segnalata"
+"note": "Rudoni incerto per infortunio"
 },
 "ospite": {
 "assenti": [
+{
+"nome": "Levi Colwill",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "squalifica",
+"certezza": "certo",
+"titoli": [
+34
+],
+"fonte": "Why Levi Colwill Is Suspended For Coventry vs Chelsea As Alonso's Replacements Identified - Yahoo Sports"
+},
 {
 "nome": "João Pedro",
 "ruolo": "attaccante",
@@ -48370,18 +48995,9 @@
 "titoli": [
 26
 ],
-"fonte": "Chelsea injury scare as Joao Pedro forced off after sealing hat-trick - London Evening Standard"
-},
-{
-"nome": "Levi Colwill",
-"ruolo": "difensore",
-"importanza": "titolare",
-"motivo": "squalifica",
-"certezza": "certo",
-"titoli": [
-32
-],
-"fonte": "Why Levi Colwill Is Suspended For Coventry vs Chelsea As Alonso's Replacements Identified - Yahoo Sports"
+"fonte": "Chelsea injury scare as Joao Pedro forced off after sealing hat-trick - London Evening Standard",
+"visto": "2026-12-27",
+"memoria": true
 },
 {
 "nome": "Emmanuel Emegha",
@@ -48412,15 +49028,15 @@
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "negativo",
-"note": "due assenti per infortunio e squalifica"
+"clima": "positivo",
+"note": "Diversi assenti per infortuni e squalifica"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "partita regolare senza restrizioni"
+"note": "Partita regolare senza restrizioni"
 },
-"n_titoli": 40
+"n_titoli": 41
 }
 },
 "Cremonese|Ascoli|2026-12-27": {
@@ -48430,8 +49046,8 @@
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "negativo",
-"note": "tifosi delusi, cerca la vittoria"
+"clima": "neutro",
+"note": "Nessuna assenza segnalata"
 },
 "ospite": {
 "assenti": [
@@ -48439,11 +49055,11 @@
 "nome": "Gori",
 "ruolo": "difensore",
 "importanza": "titolare",
-"motivo": "altro",
+"motivo": "squalifica",
 "certezza": "certo",
 "titoli": [
 26,
-35
+38
 ],
 "fonte": "Tomei carica l’Ascoli: “A Cremona per chiudere al meglio un anno bellissimo”. Gori out, recuperati De Pieri e Nicoletti - Gazzetta di Ascoli"
 },
@@ -48464,12 +49080,12 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "positivo",
-"note": "carica dell'allenatore, vuole chiudere in bellezza"
+"note": "Gori fuori, altri titolari disponibili"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "sfida decisiva per entrambe le squadre"
+"note": "Partita senza restrizioni"
 },
 "n_titoli": 50
 }
@@ -48481,8 +49097,8 @@
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "positivo",
-"note": "Mantova in forma, vittoria convincente"
+"clima": "neutro",
+"note": "nessuna assenza segnalata"
 },
 "ospite": {
 "assenti": [
@@ -48493,22 +49109,22 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-39
+40
 ],
 "fonte": "PADOVA | I convocati per la sfida di Mantova: ancora out Carissoni, tornerà in gruppo a gennaio - TgBiancoscudato"
 }
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Padova penalizzato da assenza"
+"clima": "neutro",
+"note": "solo Carissoni fuori"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Partita regolare, senza restrizioni"
+"note": "partita regolare"
 },
-"n_titoli": 47
+"n_titoli": 49
 }
 },
 "Sudtirol|Carrarese|2026-12-27": {
@@ -48519,21 +49135,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "sconfitta netta in casa"
+"note": "Sconfitta pesante, squadra demoralizzata"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "positivo",
-"note": "vittoria convincente"
+"note": "Vittoria convincente, squadra in forma"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "match decisivo per classifica"
+"note": "Match decisivo per la classifica"
 },
-"n_titoli": 36
+"n_titoli": 38
 }
 },
 "Virtus Entella|Benevento|2026-12-27": {
@@ -48543,22 +49159,22 @@
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna assenza segnalata"
+"clima": "positivo",
+"note": "Arbitro Mazzoni infortunato in campo, sostituito da Pairetto."
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna assenza segnalata"
+"clima": "negativo",
+"note": "Prestazione molto negativa, Floro Flores chiede scusa ai tifosi."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "partita regolare"
+"note": "Scontro diretto salvezza, decide Franzoni per l'1-0."
 },
-"n_titoli": 49
+"n_titoli": 48
 }
 },
 "Genk|Lommel SK|2026-12-27": {
@@ -48618,8 +49234,8 @@
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Squadra in crisi, Frabotta torna disponibile"
+"clima": "positivo",
+"note": "Esce da 4 sconfitte di fila, Frabotta rientra dall'inizio"
 },
 "ospite": {
 "assenti": [
@@ -48636,7 +49252,7 @@
 },
 {
 "nome": "Marras",
-"ruolo": "attaccante",
+"ruolo": "difensore",
 "importanza": "titolare",
 "motivo": "infortunio",
 "certezza": "certo",
@@ -48649,14 +49265,14 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "Emergenza infortuni, cinque assenti totali"
+"note": "Quarta sconfitta in sei gare, club cerca nuovo allenatore"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Partita interrotta per malore sugli spalti"
+"note": "Partita interrotta per un malore sugli spalti"
 },
-"n_titoli": 43
+"n_titoli": 46
 }
 },
 "Man United|Nott'm Forest|2026-12-27": {
@@ -48665,6 +49281,19 @@
 "casa": {
 "assenti": [
 {
+"nome": "Matheus Cunha",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+5,
+6,
+10
+],
+"fonte": "Why Cunha is absent for the Forest game - Manchester United"
+},
+{
 "nome": "Sesko",
 "ruolo": "attaccante",
 "importanza": "titolare",
@@ -48672,19 +49301,8 @@
 "certezza": "certo",
 "titoli": [
 1,
-2,
-16
-],
-"fonte": "Man Utd dealt fresh injury blow as Sesko ‘return timeline revealed’ - London Evening Standard"
-},
-{
-"nome": "Baleba",
-"ruolo": "centrocampista",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-2
+4,
+18
 ],
 "fonte": "Baleba, Yoro, Sesko, De Ligt - Man United injury news and return dates before Nottingham Forest - Manchester Evening News"
 },
@@ -48695,7 +49313,7 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-2
+1
 ],
 "fonte": "Baleba, Yoro, Sesko, De Ligt - Man United injury news and return dates before Nottingham Forest - Manchester Evening News"
 },
@@ -48706,7 +49324,18 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-2
+1
+],
+"fonte": "Baleba, Yoro, Sesko, De Ligt - Man United injury news and return dates before Nottingham Forest - Manchester Evening News"
+},
+{
+"nome": "Baleba",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+1
 ],
 "fonte": "Baleba, Yoro, Sesko, De Ligt - Man United injury news and return dates before Nottingham Forest - Manchester Evening News"
 },
@@ -48752,22 +49381,22 @@
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": ""
+"clima": "negativo",
+"note": "Doppio colpo infortuni confermato da Pochettino, sei giocatori out."
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": ""
+"clima": "positivo",
+"note": "Murillo torna titolare, nessuna notizia negativa rilevante."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": ""
+"note": "Paura proteste a Old Trafford, cambio programma drastico."
 },
-"n_titoli": 34
+"n_titoli": 33
 }
 },
 "Gent|Antwerp|2026-12-27": {
@@ -48815,21 +49444,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna informazione su assenti"
+"note": "Nessuna informazione rilevante nei titoli."
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna informazione su assenti"
+"note": "Nessuna informazione rilevante nei titoli."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Nessuna informazione su porte chiuse"
+"note": "Nessuna informazione rilevante nei titoli."
 },
-"n_titoli": 2
+"n_titoli": 3
 }
 },
 "Sampdoria|Verona|2026-12-27": {
@@ -48839,22 +49468,22 @@
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Cordoglio per Agnoletto, squadra in corsa per i playoff"
+"clima": "negativo",
+"note": "Clima teso, squadra in lotta per i playoff"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Mai vinto a Genova in Serie B nei precedenti"
+"note": "Chiudono il 2026 a Marassi, Mosquera riferimento offensivo"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Ultima giornata del 2026, Samp cerca aggancio playoff"
+"note": "Scontro tra scudettate di Serie B al Ferraris"
 },
-"n_titoli": 39
+"n_titoli": 45
 }
 },
 "Crystal Palace|Arsenal|2026-12-27": {
@@ -48865,11 +49494,11 @@
 {
 "nome": "Mateta",
 "ruolo": "attaccante",
-"importanza": "stella",
+"importanza": "titolare",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-9
+12
 ],
 "fonte": "Crystal Palace News: Frank Ready for ‘Massive Challenge’ of Arsenal as Mateta Ruled Out - Dave.Sport"
 },
@@ -48890,20 +49519,32 @@
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Infortunio Mateta, squadra in difficoltà"
+"clima": "negativo",
+"note": "Crisi infortuni, Frank parla di sfida enorme"
 },
 "ospite": {
-"assenti": [],
+"assenti": [
+{
+"nome": "Mosquera",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+33
+],
+"fonte": "Arsenal injury update: Saka, Lewis-Skelly, Mosquera latest return dates - London Evening Standard"
+}
+],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Saka infortunato, Arsenal in difficoltà"
+"clima": "positivo",
+"note": "Possono staccare di 6 punti, Saka in recupero"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Partita in programma, nessuna chiusura stadio"
+"note": "Sfida chiave per la corsa al titolo"
 },
 "n_titoli": 33
 }
@@ -48916,21 +49557,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna notizia rilevante trovata."
+"note": ""
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna notizia rilevante trovata."
+"note": ""
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Nessuna informazione disponibile."
+"note": ""
 },
-"n_titoli": 10
+"n_titoli": 14
 }
 },
 "Carlisle|Hartlepool|2026-12-28": {
@@ -48967,9 +49608,9 @@
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Partita in programma senza segnalazioni di chiusura."
+"note": "Partita in programma senza indicazioni di chiusura."
 },
-"n_titoli": 11
+"n_titoli": 9
 }
 },
 "Fylde|Gateshead|2026-12-28": {
@@ -49004,22 +49645,22 @@
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Nessuna informazione su giocatori o allenatore."
+"clima": "neutro",
+"note": "Nessuna informazione su assenze o cambiamenti."
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna informazione disponibile."
+"note": "Nessuna informazione su assenze o cambiamenti."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
 "note": "Nessuna informazione su chiusura porte."
 },
-"n_titoli": 4
+"n_titoli": 3
 }
 },
 "Hornchurch|Boreham Wood|2026-12-28": {
@@ -54487,7 +55128,7 @@
 "johnsen": {
 "nome": "Johnsen",
 "ruolo": "attaccante",
-"importanza": "titolare",
+"importanza": "stella",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
@@ -54514,6 +55155,19 @@
 "Hearts|Hibernian|2026-12-27": {
 "data": "2026-12-27",
 "casa": {
+"blair spittal": {
+"nome": "Blair Spittal",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+15,
+16
+],
+"fonte": "Hearts injury update on Blair Spittal for Hibs as Wouter Vrancken explains reasons for defeat at Rangers - Edinburgh News",
+"visto": "2026-12-27"
+},
 "calvin miller": {
 "nome": "Calvin Miller",
 "ruolo": "centrocampista",
@@ -54526,30 +55180,17 @@
 ],
 "fonte": "Two Hearts injury questions v Hibs, Miller timeline & 3 recovery essentials - Hearts Standard",
 "visto": "2026-12-27"
-},
-"blair spittal": {
-"nome": "Blair Spittal",
-"ruolo": "difensore",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "in dubbio",
-"titoli": [
-14,
-15
-],
-"fonte": "Hearts injury update on Blair Spittal for Hibs as Wouter Vrancken explains reasons for defeat at Rangers - Edinburgh News",
-"visto": "2026-12-27"
 }
 },
 "ospite": {
 "nathan lowe": {
 "nome": "Nathan Lowe",
-"ruolo": "attaccante",
+"ruolo": "difensore",
 "importanza": "titolare",
 "motivo": "infortunio",
-"certezza": "in dubbio",
+"certezza": "probabile",
 "titoli": [
-23
+30
 ],
 "fonte": "Hibs handed fresh Felix Passlack derby hope as Nathan Lowe injury fears persist - Hibs Observer",
 "visto": "2026-12-27"
@@ -54618,11 +55259,11 @@
 "ruolo": "centrocampista",
 "importanza": "titolare",
 "motivo": "infortunio",
-"certezza": "certo",
+"certezza": "probabile",
 "titoli": [
-25
+9
 ],
-"fonte": "Coventry City boss Frank Lampard details Jack Rudoni blow as Haji Wright injury update issued - Coventry Telegraph",
+"fonte": "Frank Lampard issues Jack Rudoni injury update as Coventry City handed Brentford worry - Coventry Telegraph",
 "visto": "2026-12-27"
 },
 "haji wright": {
@@ -54639,6 +55280,18 @@
 }
 },
 "ospite": {
+"levi colwill": {
+"nome": "Levi Colwill",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "squalifica",
+"certezza": "certo",
+"titoli": [
+34
+],
+"fonte": "Why Levi Colwill Is Suspended For Coventry vs Chelsea As Alonso's Replacements Identified - Yahoo Sports",
+"visto": "2026-12-27"
+},
 "joão pedro": {
 "nome": "João Pedro",
 "ruolo": "attaccante",
@@ -54649,18 +55302,6 @@
 26
 ],
 "fonte": "Chelsea injury scare as Joao Pedro forced off after sealing hat-trick - London Evening Standard",
-"visto": "2026-12-27"
-},
-"levi colwill": {
-"nome": "Levi Colwill",
-"ruolo": "difensore",
-"importanza": "titolare",
-"motivo": "squalifica",
-"certezza": "certo",
-"titoli": [
-32
-],
-"fonte": "Why Levi Colwill Is Suspended For Coventry vs Chelsea As Alonso's Replacements Identified - Yahoo Sports",
 "visto": "2026-12-27"
 },
 "emmanuel emegha": {
@@ -54697,11 +55338,11 @@
 "nome": "Gori",
 "ruolo": "difensore",
 "importanza": "titolare",
-"motivo": "altro",
+"motivo": "squalifica",
 "certezza": "certo",
 "titoli": [
 26,
-35
+38
 ],
 "fonte": "Tomei carica l’Ascoli: “A Cremona per chiudere al meglio un anno bellissimo”. Gori out, recuperati De Pieri e Nicoletti - Gazzetta di Ascoli",
 "visto": "2026-12-27"
@@ -54731,7 +55372,7 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-39
+40
 ],
 "fonte": "PADOVA | I convocati per la sfida di Mantova: ancora out Carissoni, tornerà in gruppo a gennaio - TgBiancoscudato",
 "visto": "2026-12-27"
@@ -54776,7 +55417,7 @@
 },
 "marras": {
 "nome": "Marras",
-"ruolo": "attaccante",
+"ruolo": "difensore",
 "importanza": "titolare",
 "motivo": "infortunio",
 "certezza": "certo",
@@ -54791,6 +55432,20 @@
 "Man United|Nott'm Forest|2026-12-27": {
 "data": "2026-12-27",
 "casa": {
+"matheus cunha": {
+"nome": "Matheus Cunha",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+5,
+6,
+10
+],
+"fonte": "Why Cunha is absent for the Forest game - Manchester United",
+"visto": "2026-12-27"
+},
 "sesko": {
 "nome": "Sesko",
 "ruolo": "attaccante",
@@ -54799,20 +55454,8 @@
 "certezza": "certo",
 "titoli": [
 1,
-2,
-16
-],
-"fonte": "Man Utd dealt fresh injury blow as Sesko ‘return timeline revealed’ - London Evening Standard",
-"visto": "2026-12-27"
-},
-"baleba": {
-"nome": "Baleba",
-"ruolo": "centrocampista",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-2
+4,
+18
 ],
 "fonte": "Baleba, Yoro, Sesko, De Ligt - Man United injury news and return dates before Nottingham Forest - Manchester Evening News",
 "visto": "2026-12-27"
@@ -54824,7 +55467,7 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-2
+1
 ],
 "fonte": "Baleba, Yoro, Sesko, De Ligt - Man United injury news and return dates before Nottingham Forest - Manchester Evening News",
 "visto": "2026-12-27"
@@ -54836,7 +55479,19 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-2
+1
+],
+"fonte": "Baleba, Yoro, Sesko, De Ligt - Man United injury news and return dates before Nottingham Forest - Manchester Evening News",
+"visto": "2026-12-27"
+},
+"baleba": {
+"nome": "Baleba",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+1
 ],
 "fonte": "Baleba, Yoro, Sesko, De Ligt - Man United injury news and return dates before Nottingham Forest - Manchester Evening News",
 "visto": "2026-12-27"
@@ -54914,11 +55569,11 @@
 "mateta": {
 "nome": "Mateta",
 "ruolo": "attaccante",
-"importanza": "stella",
+"importanza": "titolare",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-9
+12
 ],
 "fonte": "Crystal Palace News: Frank Ready for ‘Massive Challenge’ of Arsenal as Mateta Ruled Out - Dave.Sport",
 "visto": "2026-12-27"
@@ -54937,7 +55592,20 @@
 "visto": "2026-12-27"
 }
 },
-"ospite": {}
+"ospite": {
+"mosquera": {
+"nome": "Mosquera",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+33
+],
+"fonte": "Arsenal injury update: Saka, Lewis-Skelly, Mosquera latest return dates - London Evening Standard",
+"visto": "2026-12-27"
+}
+}
 },
 "Altrincham|Barrow|2026-12-28": {
 "data": "2026-12-28",
