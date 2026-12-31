@@ -45931,6 +45931,686 @@
 "n_titoli": 16
 }
 },
+"eb77b1471f8bfa3dd72970f624cc7d594e08912e": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessuna informazione su porte chiuse"
+},
+"n_titoli": 48
+}
+},
+"d4d93da0c959709f7d44dd4092a4dca59308579e": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna novità su assenze"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna novità su assenze"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "partita regolare senza restrizioni"
+},
+"n_titoli": 14
+}
+},
+"3767e0a080d13a018a031dc078e8ed09ba0c7110": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 13
+}
+},
+"8e3c42d5f32bdca7e3652b5a9d04a3e30d594cd0": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna assenza confermata"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna assenza confermata"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "partita regolare"
+},
+"n_titoli": 35
+}
+},
+"4002aa535d25782d1d81d26c4ee11d0bcc08024d": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Olly Casey",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+1,
+2
+],
+"fonte": "Blackpool injury update: Casey out long-term, Earl and Taylor to return to action soon - Blackpool Gazette"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Numerosi infortuni limitano le opzioni"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna novità rilevante"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita senza restrizioni"
+},
+"n_titoli": 15
+}
+},
+"f6b1e4a2dba4bb5ff2ecd5edb6dbe59b9c20e23a": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna assenza segnalata"
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Jarrod Bowen",
+"ruolo": "attaccante",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+1,
+48
+],
+"fonte": "West Ham injury update on Jarrod Bowen emerges - Yahoo"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Bowen fuori per infortunio"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "partita regolare"
+},
+"n_titoli": 48
+}
+},
+"a1ee715f7a6d5ef4ac74f0eff521db37e61fb2bd": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 27
+}
+},
+"6c4acf4089b3db934f216820d6fbfa4164a16326": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessuna informazione aggiuntiva"
+},
+"n_titoli": 11
+}
+},
+"25320847abe5dbbdc56d01dab0cfb2358c4f1950": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Nessuna assenza confermata"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna assenza confermata"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Derby vs Blackburn senza info su assenze"
+},
+"n_titoli": 38
+}
+},
+"993f97742187adfe1bfd388ec388dc621349f5d4": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Tahith Chong",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "in dubbio",
+"titoli": [
+21
+],
+"fonte": "SUFC News: Injury update on Tahith Chong and Ollie Arblaster ahead of Boro clash - The Star"
+},
+{
+"nome": "Ollie Arblaster",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "in dubbio",
+"titoli": [
+21
+],
+"fonte": "SUFC News: Injury update on Tahith Chong and Ollie Arblaster ahead of Boro clash - The Star"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Diversi titolari in dubbio per infortuni"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna novità su assenze"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita regolare senza restrizioni"
+},
+"n_titoli": 30
+}
+},
+"19b621f889a0c56df109876e8af55482b00d3741": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione rilevante"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione rilevante"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione rilevante"
+},
+"n_titoli": 4
+}
+},
+"cd7361e619d68e4895875ccb139740441e4b94fd": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna assenza segnalata"
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Oyegoke",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+14
+],
+"fonte": "Sheehan confirms Oyegoke, Elerewe and McGrandles out: 'Dan, Deji and Conor are still going to be out' - 懂球帝"
+},
+{
+"nome": "Elerewe",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+14
+],
+"fonte": "Sheehan confirms Oyegoke, Elerewe and McGrandles out: 'Dan, Deji and Conor are still going to be out' - 懂球帝"
+},
+{
+"nome": "McGrandles",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+14
+],
+"fonte": "Sheehan confirms Oyegoke, Elerewe and McGrandles out: 'Dan, Deji and Conor are still going to be out' - 懂球帝"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "tre titolari fuori per infortunio"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "partita regolare"
+},
+"n_titoli": 26
+}
+},
+"e26413ebb7c88b7866b4be755412ecf151638cc0": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 5
+}
+},
+"4f2f0c39dd3fa37f1a6cba6dae69be9873bb8a3e": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Jack Marriott",
+"ruolo": "attaccante",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+5
+],
+"fonte": "Jack Marriott out three months after 12th goal as Reading face 'extremely challenging' replacement search - 懂球帝"
+},
+{
+"nome": "Haydon Roberts",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+3
+],
+"fonte": "Reading FC suffer injury blow as Jack Marriott and Haydon Roberts face months out - Reading Chronicle"
+}
+],
+"turnover": "medio",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Grave crisi infortuni"
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Wiles",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "probabile",
+"titoli": [
+9
+],
+"fonte": "Wiles could be sidelined for months after suffering hamstring blow - Milton Keynes Citizen"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Solo un dubbio"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessuna restrizione di pubblico"
+},
+"n_titoli": 11
+}
+},
+"e731279c312cec8ae3c9a81b266286eef315a4e4": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione rilevante nei titoli."
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessun titolo disponibile."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessuna informazione specifica sulla partita."
+},
+"n_titoli": 5
+}
+},
+"94116ef055599367b6702264fb75a7811a158872": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Grande lista infortuni citata ma nessun nome specifico nei titoli."
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Seconda in classifica; allenatore Drury con voci su Ipswich."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Huddersfield seconda; Sheffield Weds ha vinto 5-0 con Mansfield."
+},
+"n_titoli": 7
+}
+},
+"752ac0563893551d482b6820e4e2d161e19df498": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Bree",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+1
+],
+"fonte": "Solution needed as Bree's long-term injury is already damaging Saints ambitions - Daily Echo"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Infortunio a lungo termine di Bree danneggia le ambizioni della squadra."
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione specifica su assenze nei titoli disponibili."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessuna informazione rilevante nei titoli per questa partita."
+},
+"n_titoli": 21
+}
+},
+"a4328a6f45db3c94055132d13d752bb121c66aea": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "positivo",
+"note": "Eom in grande forma, 5 gol in 6 partite"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Vittoria su Southampton, sconfitta con Norwich"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessuna informazione specifica su assenze per questa partita"
+},
+"n_titoli": 19
+}
+},
+"1443ae3b80f1a1642da2760e75f2197cca65b017": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Mitch Clark",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+1,
+7
+],
+"fonte": "Mitch Clark's hamstring injury is not severe but full-back set for short period out as Andy Woodman says he is still \"papering over the cracks\" at Swindon Town - CounterPress Media"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Mitch Clark fuori per infortunio, squadra in attesa di recupero"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessun giocatore assente, squadra pronta"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita in programma, nessuna informazione su chiusura"
+},
+"n_titoli": 18
+}
+},
+"1c03aec1226c0711eaaee7763f89c535e2892787": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna assenza per Watford."
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Jimmy Dunne",
+"ruolo": "difensore",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+16
+],
+"fonte": "QPR captain Jimmy Dunne has ankle surgery and will not train until March as defensive crisis deepens - 懂球帝"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Jimmy Dunne non parte per infortunio."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita in Championship, 2027-01-01."
+},
+"n_titoli": 17
+}
+},
+"092c0db61414481fd46994a71b13207603c0351f": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 12
+}
+},
 "_ultima": {
 "Ajax|Getafe|2026-12-17": {
 "data": "2026-12-17",
@@ -57406,7 +58086,7 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "Difesa indebolita da infortuni"
+"note": ""
 },
 "ospite": {
 "assenti": [
@@ -57419,20 +58099,22 @@
 "titoli": [
 30
 ],
-"fonte": "Wolves injury update regarding Raul Jimenez emerges - Yahoo"
+"fonte": "Wolves injury update regarding Raul Jimenez emerges - Yahoo",
+"visto": "2026-12-31",
+"memoria": true
 }
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Attacco senza Jimenez"
+"note": ""
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Sfida dura per entrambe le squadre"
+"note": "Nessuna informazione su porte chiuse"
 },
-"n_titoli": 49
+"n_titoli": 48
 }
 },
 "AFC Wimbledon|Peterboro|2027-01-01": {
@@ -57443,21 +58125,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": ""
+"note": "nessuna novità su assenze"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": ""
+"note": "nessuna novità su assenze"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": ""
+"note": "partita regolare senza restrizioni"
 },
-"n_titoli": 13
+"n_titoli": 14
 }
 },
 "Accrington|Shrewsbury|2027-01-01": {
@@ -57533,7 +58215,7 @@
 "campo_neutro": false,
 "note": ""
 },
-"n_titoli": 12
+"n_titoli": 13
 }
 },
 "Birmingham|Portsmouth|2027-01-01": {
@@ -57544,21 +58226,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna novità rilevante"
+"note": "nessuna assenza confermata"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "negativo",
-"note": "infortuni numerosi ma senza nomi"
+"clima": "neutro",
+"note": "nessuna assenza confermata"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "partita senza indicazioni particolari"
+"note": "partita regolare"
 },
-"n_titoli": 33
+"n_titoli": 35
 }
 },
 "Blackpool|Doncaster|2027-01-01": {
@@ -57568,20 +58250,21 @@
 "assenti": [
 {
 "nome": "Olly Casey",
-"ruolo": "portiere",
+"ruolo": "difensore",
 "importanza": "titolare",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-1
+1,
+2
 ],
-"fonte": "Olly Casey injury blow compounds Blackpool misery as Binnion provides update ahead of New Year’s Day - Blackpool Gazette"
+"fonte": "Blackpool injury update: Casey out long-term, Earl and Taylor to return to action soon - Blackpool Gazette"
 }
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "Infortuni limitano la squadra"
+"note": "Numerosi infortuni limitano le opzioni"
 },
 "ospite": {
 "assenti": [
@@ -57601,13 +58284,13 @@
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Attaccante fuori per infortunio"
+"clima": "neutro",
+"note": "Nessuna novità rilevante"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Nessuna restrizione di pubblico"
+"note": "Partita senza restrizioni"
 },
 "n_titoli": 15
 }
@@ -57634,21 +58317,34 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna assenza confermata"
+"note": "nessuna assenza segnalata"
 },
 "ospite": {
-"assenti": [],
+"assenti": [
+{
+"nome": "Jarrod Bowen",
+"ruolo": "attaccante",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+1,
+48
+],
+"fonte": "West Ham injury update on Jarrod Bowen emerges - Yahoo"
+}
+],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna assenza confermata"
+"note": "Bowen fuori per infortunio"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Nessuna informazione su chiusura"
+"note": "partita regolare"
 },
-"n_titoli": 46
+"n_titoli": 48
 }
 },
 "Bromley|Stevenage|2027-01-01": {
@@ -57659,32 +58355,7 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna novità rilevante"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna novità rilevante"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "partita senza info su assenze"
-},
-"n_titoli": 28
-}
-},
-"Colchester|Rotherham|2027-01-01": {
-"data": "2027-01-01",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Attesa ansiosa per Payne"
+"note": ""
 },
 "ospite": {
 "assenti": [],
@@ -57696,9 +58367,34 @@
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Nessuna informazione su porte chiuse"
+"note": ""
 },
-"n_titoli": 9
+"n_titoli": 27
+}
+},
+"Colchester|Rotherham|2027-01-01": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessuna informazione aggiuntiva"
+},
+"n_titoli": 11
 }
 },
 "Crewe|Oldham|2027-01-01": {
@@ -57733,22 +58429,22 @@
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna assenza confermata"
+"clima": "negativo",
+"note": "Nessuna assenza confermata"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna assenza confermata"
+"note": "Nessuna assenza confermata"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "nessuna informazione su chiusura"
+"note": "Derby vs Blackburn senza info su assenze"
 },
-"n_titoli": 40
+"n_titoli": 38
 }
 },
 "Grimsby|Tranmere|2027-01-01": {
@@ -57817,23 +58513,46 @@
 "data": "2027-01-01",
 "r": {
 "casa": {
-"assenti": [],
+"assenti": [
+{
+"nome": "Tahith Chong",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "in dubbio",
+"titoli": [
+21
+],
+"fonte": "SUFC News: Injury update on Tahith Chong and Ollie Arblaster ahead of Boro clash - The Star"
+},
+{
+"nome": "Ollie Arblaster",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "in dubbio",
+"titoli": [
+21
+],
+"fonte": "SUFC News: Injury update on Tahith Chong and Ollie Arblaster ahead of Boro clash - The Star"
+}
+],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "positivo",
-"note": "Leader della Championship, aggiornamenti positivi sugli infortuni."
+"clima": "negativo",
+"note": "Diversi titolari in dubbio per infortuni"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "positivo",
-"note": "Forma eccellente dopo il 6-0 su West Brom."
+"clima": "neutro",
+"note": "Nessuna novità su assenze"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Boxing Day, entrambe le squadre in ottima forma."
+"note": "Partita regolare senza restrizioni"
 },
 "n_titoli": 30
 }
@@ -57845,22 +58564,22 @@
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "positivo",
-"note": "Invitti negli ultimi 6 confronti diretti"
+"clima": "neutro",
+"note": "nessuna informazione rilevante"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": ""
+"note": "nessuna informazione rilevante"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": ""
+"note": "nessuna informazione rilevante"
 },
-"n_titoli": 6
+"n_titoli": 4
 }
 },
 "Norwich|Lincoln|2027-01-01": {
@@ -57869,9 +58588,9 @@
 "casa": {
 "assenti": [],
 "turnover": "nessuno",
-"nuovo_allenatore": true,
-"clima": "positivo",
-"note": "Tomasson nuovo allenatore, vittoria contro Charlton, top 6 in reach"
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna assenza segnalata"
 },
 "ospite": {
 "assenti": [
@@ -57882,20 +58601,18 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-1,
-23
+14
 ],
 "fonte": "Sheehan confirms Oyegoke, Elerewe and McGrandles out: 'Dan, Deji and Conor are still going to be out' - 懂球帝"
 },
 {
 "nome": "Elerewe",
-"ruolo": "centrocampista",
+"ruolo": "difensore",
 "importanza": "titolare",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-1,
-23
+14
 ],
 "fonte": "Sheehan confirms Oyegoke, Elerewe and McGrandles out: 'Dan, Deji and Conor are still going to be out' - 懂球帝"
 },
@@ -57906,8 +58623,7 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-1,
-23
+14
 ],
 "fonte": "Sheehan confirms Oyegoke, Elerewe and McGrandles out: 'Dan, Deji and Conor are still going to be out' - 懂球帝"
 }
@@ -57915,14 +58631,14 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "Tre assenti per infortunio, sconfitta a Burnley, Sheehan critica arbitro"
+"note": "tre titolari fuori per infortunio"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Norwich in forma con nuovo allenatore, Lincoln privo di tre titolari"
+"note": "partita regolare"
 },
-"n_titoli": 36
+"n_titoli": 26
 }
 },
 "Port Vale|Fleetwood Town|2027-01-01": {
@@ -57933,19 +58649,19 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione su assenze"
+"note": ""
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione su assenze"
+"note": ""
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "nessuna informazione su porte chiuse"
+"note": ""
 },
 "n_titoli": 5
 }
@@ -57958,14 +58674,13 @@
 {
 "nome": "Jack Marriott",
 "ruolo": "attaccante",
-"importanza": "titolare",
+"importanza": "stella",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-2,
-3
+5
 ],
-"fonte": "Reading FC suffer injury blow as Jack Marriott and Haydon Roberts face months out - Reading Chronicle"
+"fonte": "Jack Marriott out three months after 12th goal as Reading face 'extremely challenging' replacement search - 懂球帝"
 },
 {
 "nome": "Haydon Roberts",
@@ -57974,7 +58689,7 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-2
+3
 ],
 "fonte": "Reading FC suffer injury blow as Jack Marriott and Haydon Roberts face months out - Reading Chronicle"
 }
@@ -57982,21 +58697,33 @@
 "turnover": "medio",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "Numerosi infortuni colpiscono gli attaccanti"
+"note": "Grave crisi infortuni"
 },
 "ospite": {
-"assenti": [],
-"turnover": "medio",
+"assenti": [
+{
+"nome": "Wiles",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "probabile",
+"titoli": [
+9
+],
+"fonte": "Wiles could be sidelined for months after suffering hamstring blow - Milton Keynes Citizen"
+}
+],
+"turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna assenza confermata"
+"note": "Solo un dubbio"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Partita regolare senza restrizioni"
+"note": "Nessuna restrizione di pubblico"
 },
-"n_titoli": 9
+"n_titoli": 11
 }
 },
 "Rochdale|Chesterfield|2027-01-01": {
@@ -58019,9 +58746,9 @@
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Nessuna informazione rilevante."
+"note": "Nessuna informazione specifica sulla partita."
 },
-"n_titoli": 3
+"n_titoli": 5
 }
 },
 "Sheffield Weds|Huddersfield|2027-01-01": {
@@ -58032,21 +58759,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna assenza confermata per Sheffield Wednesday."
+"note": "Grande lista infortuni citata ma nessun nome specifico nei titoli."
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna assenza confermata per Huddersfield Town."
+"note": "Seconda in classifica; allenatore Drury con voci su Ipswich."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Partita senza indicazioni di chiusura stadio."
+"note": "Huddersfield seconda; Sheffield Weds ha vinto 5-0 con Mansfield."
 },
-"n_titoli": 8
+"n_titoli": 7
 }
 },
 "Southampton|Cardiff|2027-01-01": {
@@ -58056,36 +58783,34 @@
 "assenti": [
 {
 "nome": "Bree",
-"ruolo": "difensore",
+"ruolo": "centrocampista",
 "importanza": "titolare",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
 1
 ],
-"fonte": "Solution needed as Bree's long-term injury is already damaging Saints ambitions - Daily Echo",
-"visto": "2026-12-31",
-"memoria": true
+"fonte": "Solution needed as Bree's long-term injury is already damaging Saints ambitions - Daily Echo"
 }
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Bree infortunato, squadra in attesa"
+"clima": "negativo",
+"note": "Infortunio a lungo termine di Bree danneggia le ambizioni della squadra."
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessun assente, squadra completa"
+"note": "Nessuna informazione specifica su assenze nei titoli disponibili."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Partita regolare, nessuna chiusura"
+"note": "Nessuna informazione rilevante nei titoli per questa partita."
 },
-"n_titoli": 20
+"n_titoli": 21
 }
 },
 "Swansea|Charlton|2027-01-01": {
@@ -58096,21 +58821,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "positivo",
-"note": "Eom Ji-Sung in grande forma, 5 gol in 6 partite"
+"note": "Eom in grande forma, 5 gol in 6 partite"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "positivo",
-"note": "Vittoria contro Southampton, McConville rientrato"
+"clima": "neutro",
+"note": "Vittoria su Southampton, sconfitta con Norwich"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Partita di Capodanno in Championship"
+"note": "Nessuna informazione specifica su assenze per questa partita"
 },
-"n_titoli": 16
+"n_titoli": 19
 }
 },
 "Swindon|Crawley Town|2027-01-01": {
@@ -58125,31 +58850,30 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-4,
-5,
-6
+1,
+7
 ],
-"fonte": "Hamstrung Swindon Town struck by yet another injury as Mitch Clark limps out of Exeter City defeat - CounterPress Media"
+"fonte": "Mitch Clark's hamstring injury is not severe but full-back set for short period out as Andy Woodman says he is still \"papering over the cracks\" at Swindon Town - CounterPress Media"
 }
 ],
 "turnover": "nessuno",
-"nuovo_allenatore": true,
-"clima": "negativo",
-"note": "Numerosi infortuni muscolari, nuovo allenatore, Negru in dubbio per il rientro."
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Mitch Clark fuori per infortunio, squadra in attesa di recupero"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna informazione rilevante su assenze o turnover."
+"note": "Nessun giocatore assente, squadra pronta"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Swindon in difficoltà per infortuni, Crawley senza notizie rilevanti."
+"note": "Partita in programma, nessuna informazione su chiusura"
 },
-"n_titoli": 16
+"n_titoli": 18
 }
 },
 "Walsall|Cheltenham|2027-01-01": {
@@ -58198,10 +58922,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna assenza per la casa."
+"note": "Nessuna assenza per Watford."
 },
 "ospite": {
 "assenti": [
+{
+"nome": "Jimmy Dunne",
+"ruolo": "difensore",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+16
+],
+"fonte": "QPR captain Jimmy Dunne has ankle surgery and will not train until March as defensive crisis deepens - 懂球帝"
+},
 {
 "nome": "Kone",
 "ruolo": "difensore",
@@ -58211,31 +58946,22 @@
 "titoli": [
 15
 ],
-"fonte": "QPR boss gives update on Kone knee injury - West London Sport"
-},
-{
-"nome": "Jimmy Dunne",
-"ruolo": "difensore",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-16
-],
-"fonte": "QPR captain Jimmy Dunne has ankle surgery and will not train until March as defensive crisis deepens - 懂球帝"
+"fonte": "QPR boss gives update on Kone knee injury - West London Sport",
+"visto": "2026-12-31",
+"memoria": true
 }
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Due difensori chiave assenti."
+"note": "Jimmy Dunne non parte per infortunio."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Partita in stadio aperto."
+"note": "Partita in Championship, 2027-01-01."
 },
-"n_titoli": 18
+"n_titoli": 17
 }
 },
 "West Brom|Stoke|2027-01-01": {
@@ -58252,27 +58978,29 @@
 "titoli": [
 1
 ],
-"fonte": "Rabby Nzingoula apologises after red card as West Brom face midfield selection issue - Fan Banter"
+"fonte": "Rabby Nzingoula apologises after red card as West Brom face midfield selection issue - Fan Banter",
+"visto": "2026-12-31",
+"memoria": true
 }
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Problemi di selezione a centrocampo per squalifica di Nzingoula."
+"clima": "neutro",
+"note": ""
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna informazione rilevante sui titolari per questa partita."
+"note": ""
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Nessuna informazione particolare sulla partita."
+"note": ""
 },
-"n_titoli": 10
+"n_titoli": 12
 }
 },
 "Wigan|Bradford|2027-01-01": {
@@ -64886,14 +65614,15 @@
 "casa": {
 "olly casey": {
 "nome": "Olly Casey",
-"ruolo": "portiere",
+"ruolo": "difensore",
 "importanza": "titolare",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-1
+1,
+2
 ],
-"fonte": "Olly Casey injury blow compounds Blackpool misery as Binnion provides update ahead of New Year’s Day - Blackpool Gazette",
+"fonte": "Blackpool injury update: Casey out long-term, Earl and Taylor to return to action soon - Blackpool Gazette",
 "visto": "2026-12-31"
 }
 },
@@ -64928,7 +65657,21 @@
 "visto": "2026-12-30"
 }
 },
-"ospite": {}
+"ospite": {
+"jarrod bowen": {
+"nome": "Jarrod Bowen",
+"ruolo": "attaccante",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+1,
+48
+],
+"fonte": "West Ham injury update on Jarrod Bowen emerges - Yahoo",
+"visto": "2026-12-31"
+}
+}
 },
 "Bromley|Stevenage|2027-01-01": {
 "data": "2027-01-01",
@@ -64975,7 +65718,32 @@
 },
 "Middlesbrough|Preston|2027-01-01": {
 "data": "2027-01-01",
-"casa": {},
+"casa": {
+"tahith chong": {
+"nome": "Tahith Chong",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "in dubbio",
+"titoli": [
+21
+],
+"fonte": "SUFC News: Injury update on Tahith Chong and Ollie Arblaster ahead of Boro clash - The Star",
+"visto": "2026-12-31"
+},
+"ollie arblaster": {
+"nome": "Ollie Arblaster",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "in dubbio",
+"titoli": [
+21
+],
+"fonte": "SUFC News: Injury update on Tahith Chong and Ollie Arblaster ahead of Boro clash - The Star",
+"visto": "2026-12-31"
+}
+},
 "ospite": {}
 },
 "Newport County|Barnet|2027-01-01": {
@@ -64994,21 +65762,19 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-1,
-23
+14
 ],
 "fonte": "Sheehan confirms Oyegoke, Elerewe and McGrandles out: 'Dan, Deji and Conor are still going to be out' - 懂球帝",
 "visto": "2026-12-31"
 },
 "elerewe": {
 "nome": "Elerewe",
-"ruolo": "centrocampista",
+"ruolo": "difensore",
 "importanza": "titolare",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-1,
-23
+14
 ],
 "fonte": "Sheehan confirms Oyegoke, Elerewe and McGrandles out: 'Dan, Deji and Conor are still going to be out' - 懂球帝",
 "visto": "2026-12-31"
@@ -65020,8 +65786,7 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-1,
-23
+14
 ],
 "fonte": "Sheehan confirms Oyegoke, Elerewe and McGrandles out: 'Dan, Deji and Conor are still going to be out' - 懂球帝",
 "visto": "2026-12-31"
@@ -65039,14 +65804,13 @@
 "jack marriott": {
 "nome": "Jack Marriott",
 "ruolo": "attaccante",
-"importanza": "titolare",
+"importanza": "stella",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-2,
-3
+5
 ],
-"fonte": "Reading FC suffer injury blow as Jack Marriott and Haydon Roberts face months out - Reading Chronicle",
+"fonte": "Jack Marriott out three months after 12th goal as Reading face 'extremely challenging' replacement search - 懂球帝",
 "visto": "2026-12-31"
 },
 "haydon roberts": {
@@ -65056,13 +65820,26 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-2
+3
 ],
 "fonte": "Reading FC suffer injury blow as Jack Marriott and Haydon Roberts face months out - Reading Chronicle",
 "visto": "2026-12-31"
 }
 },
-"ospite": {}
+"ospite": {
+"wiles": {
+"nome": "Wiles",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "probabile",
+"titoli": [
+9
+],
+"fonte": "Wiles could be sidelined for months after suffering hamstring blow - Milton Keynes Citizen",
+"visto": "2026-12-31"
+}
+}
 },
 "Rochdale|Chesterfield|2027-01-01": {
 "data": "2027-01-01",
@@ -65079,7 +65856,7 @@
 "casa": {
 "bree": {
 "nome": "Bree",
-"ruolo": "difensore",
+"ruolo": "centrocampista",
 "importanza": "titolare",
 "motivo": "infortunio",
 "certezza": "certo",
@@ -65107,11 +65884,10 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-4,
-5,
-6
+1,
+7
 ],
-"fonte": "Hamstrung Swindon Town struck by yet another injury as Mitch Clark limps out of Exeter City defeat - CounterPress Media",
+"fonte": "Mitch Clark's hamstring injury is not severe but full-back set for short period out as Andy Woodman says he is still \"papering over the cracks\" at Swindon Town - CounterPress Media",
 "visto": "2026-12-31"
 }
 },
@@ -65140,6 +65916,18 @@
 "data": "2027-01-01",
 "casa": {},
 "ospite": {
+"jimmy dunne": {
+"nome": "Jimmy Dunne",
+"ruolo": "difensore",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+16
+],
+"fonte": "QPR captain Jimmy Dunne has ankle surgery and will not train until March as defensive crisis deepens - 懂球帝",
+"visto": "2026-12-31"
+},
 "kone": {
 "nome": "Kone",
 "ruolo": "difensore",
@@ -65150,18 +65938,6 @@
 15
 ],
 "fonte": "QPR boss gives update on Kone knee injury - West London Sport",
-"visto": "2026-12-31"
-},
-"jimmy dunne": {
-"nome": "Jimmy Dunne",
-"ruolo": "difensore",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-16
-],
-"fonte": "QPR captain Jimmy Dunne has ankle surgery and will not train until March as defensive crisis deepens - 懂球帝",
 "visto": "2026-12-31"
 }
 }
