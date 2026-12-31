@@ -1,66 +1,4 @@
 {
-"a641335e3c4d411404681ae9a0398cee74f41666": {
-"data": "2026-12-16",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna assenza segnalata"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna assenza segnalata"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "partita regolare"
-},
-"n_titoli": 32
-}
-},
-"11c368f72d75b6d7128b84c49e6bfd9fbd155074": {
-"data": "2026-12-16",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Nessuna assenza segnalata per Napoli"
-},
-"ospite": {
-"assenti": [
-{
-"nome": "Gonçalves",
-"ruolo": "attaccante",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-26
-],
-"fonte": "Fiorentina, infortunio Gonçalves: le sue condizioni - Fantacalcio"
-}
-],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Gonçalves fuori per infortunio"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "Ottavi di Coppa Italia Napoli-Fiorentina"
-},
-"n_titoli": 50
-}
-},
 "0db94ce2eae8d562396ed1a640851178257037db": {
 "data": "2026-12-17",
 "r": {
@@ -627,81 +565,6 @@
 "note": "Partita senza restrizioni"
 },
 "n_titoli": 31
-}
-},
-"9cd9815facadfa33cf2aa627ca79d79703130d9e": {
-"data": "2026-12-16",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Nessuna informazione su assenti o turnover."
-},
-"ospite": {
-"assenti": [
-{
-"nome": "Victor Osimhen",
-"ruolo": "attaccante",
-"importanza": "stella",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-11,
-12
-],
-"fonte": "Osimhen to miss Galatasaray's AEK Champions League tie and next two league games - 懂球帝"
-}
-],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Osimhen fuori per infortunio, nessun altro aggiornamento."
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "Nessuna indicazione di partita a porte chiuse."
-},
-"n_titoli": 32
-}
-},
-"a1285f6e2412883a4f3babb8be4c3c7058ce2bae": {
-"data": "2026-12-16",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna novità rilevante"
-},
-"ospite": {
-"assenti": [
-{
-"nome": "Goncalves",
-"ruolo": "attaccante",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-27
-],
-"fonte": "Fiorentina, Goncalves fermo per infortunio: cosa è successo - SNAI sportnews"
-}
-],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "assenza per infortunio"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "ottavi di finale Coppa Italia"
-},
-"n_titoli": 50
 }
 },
 "cf44cd8ff88a59584e18938e256b08d7cc2601fa": {
@@ -1341,68 +1204,6 @@
 "note": "Partita senza indicazioni particolari"
 },
 "n_titoli": 29
-}
-},
-"066b923e4acc335e24191f9a08a3bf1b61b21d6d": {
-"data": "2026-12-16",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna assenza segnalata"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna assenza segnalata"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "partita regolare"
-},
-"n_titoli": 32
-}
-},
-"56af00567ed1cf34d7a7f24a3d8d676eb5582237": {
-"data": "2026-12-16",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Nessuna assenza segnalata"
-},
-"ospite": {
-"assenti": [
-{
-"nome": "Goncalves",
-"ruolo": "difensore",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-27
-],
-"fonte": "Fiorentina, Goncalves fermo per infortunio: cosa è successo - SNAI sportnews"
-}
-],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Goncalves fuori per infortunio"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "Coppa Italia, ottavi di finale"
-},
-"n_titoli": 50
 }
 },
 "991f1efa8100cafa00dcea11bc6c919583c6c611": {
@@ -2363,56 +2164,6 @@
 "n_titoli": 43
 }
 },
-"33ebc7f0254de2a77fcc41e74401bac6317bef54": {
-"data": "2026-12-16",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna informazione su assenti"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna informazione su assenti"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "nessuna informazione su porte chiuse"
-},
-"n_titoli": 32
-}
-},
-"392a6bd8558513d540fa79284ec07436da12aec0": {
-"data": "2026-12-16",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna assenza segnalata"
-},
-"ospite": {
-"assenti": [],
-"turnover": "alto",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "due titolari in dubbio"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "coppa, nessuna restrizione"
-},
-"n_titoli": 50
-}
-},
 "749d733be13f0b26baf20e35d82e70966aa8c6b2": {
 "data": "2026-12-17",
 "r": {
@@ -3055,69 +2806,6 @@
 "n_titoli": 9
 }
 },
-"fa47ca9f596a81ef0c419d27733d10814b221307": {
-"data": "2026-12-16",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna novità rilevante"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna novità rilevante"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "partita regolare"
-},
-"n_titoli": 26
-}
-},
-"3f64b261f12d9d71dbd2a13f80911f8114de3deb": {
-"data": "2026-12-16",
-"r": {
-"casa": {
-"assenti": [
-{
-"nome": "Sam Beukema",
-"ruolo": "difensore",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-1,
-5
-],
-"fonte": "Napoli, Allegri perde Sam Beukema: c'è lesione, i tempi di recupero del difensore, quante partite salta e chi gioca al suo posto - Calciomercato"
-}
-],
-"turnover": "medio",
-"nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Infortuni e squalifica indeboliscono la difesa"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Nessuna novità su assenze"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "Coppa Italia, partita decisiva"
-},
-"n_titoli": 50
-}
-},
 "75d06865700d1e5c2ae205f3ebea2d558b5b3054": {
 "data": "2026-12-17",
 "r": {
@@ -3674,68 +3362,6 @@
 "note": "Partita in stadio aperto."
 },
 "n_titoli": 26
-}
-},
-"8de92628fec5f3d0271f4c3a8ab41b792e64cc61": {
-"data": "2026-12-16",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna informazione su assenti"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna informazione su assenti"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "nessuna informazione su porte chiuse"
-},
-"n_titoli": 20
-}
-},
-"d938e67ec5cdc5fbce6d898490d57ca20b8e44f1": {
-"data": "2026-12-16",
-"r": {
-"casa": {
-"assenti": [
-{
-"nome": "Sam Beukema",
-"ruolo": "difensore",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-1
-],
-"fonte": "Napoli, Allegri perde Sam Beukema: c'è lesione, i tempi di recupero del difensore, quante partite salta e chi gioca al suo posto - Calciomercato"
-}
-],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Infortuni e squalifica pesano sul Napoli"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "positivo",
-"note": "Fiorentina senza assenze segnalate"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "Coppa Italia, partita decisiva"
-},
-"n_titoli": 50
 }
 },
 "3f5a3df0ff0e58f6d077da276c12696b57cda62b": {
@@ -4417,68 +4043,6 @@
 "n_titoli": 11
 }
 },
-"518da0bf4251f795de921c493db74764d54edb6e": {
-"data": "2026-12-16",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Nessuna novità rilevante"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Osimhen fuori per infortunio"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "Partita regolare senza restrizioni"
-},
-"n_titoli": 20
-}
-},
-"fe27cfdfe548bd2b377825e2130d4464d62739ad": {
-"data": "2026-12-16",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "medio",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Rotazione difensiva, Hojlund riposato, Magnanelli squalificato"
-},
-"ospite": {
-"assenti": [
-{
-"nome": "Orsolini",
-"ruolo": "attaccante",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-48
-],
-"fonte": "Orsolini resta ricoverato in ospedale, ha un trauma contusivo al torace: salta la Fiorentina - Fanpage"
-}
-],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Orsolini fuori per trauma toracico"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "Coppa Italia, sfida decisiva"
-},
-"n_titoli": 50
-}
-},
 "9926750796e6edb759e64df4daa609ff9c154050": {
 "data": "2026-12-17",
 "r": {
@@ -5025,82 +4589,6 @@
 "n_titoli": 21
 }
 },
-"32a0c18d9cc8afe101516a1611bf26eace136269": {
-"data": "2026-12-16",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna informazione su assenti"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna informazione su assenti"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "nessuna informazione su porte chiuse"
-},
-"n_titoli": 22
-}
-},
-"dff367191eeb3e0107f0d680b6c94637e6d511df": {
-"data": "2026-12-16",
-"r": {
-"casa": {
-"assenti": [
-{
-"nome": "Sam Beukema",
-"ruolo": "difensore",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-12,
-16
-],
-"fonte": "Napoli, Allegri perde Sam Beukema: c'è lesione, i tempi di recupero del difensore, quante partite salta e chi gioca al suo posto - Calciomercato"
-}
-],
-"turnover": "medio",
-"nuovo_allenatore": false,
-"clima": "negativo",
-"note": ""
-},
-"ospite": {
-"assenti": [
-{
-"nome": "Orsolini",
-"ruolo": "attaccante",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-26,
-44
-],
-"fonte": "Infortunio Orsolini, resta in osservazione in ospedale: salta la Fiorentina, torna nel 2027 - Tuttosport"
-}
-],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": ""
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "Nessuna informazione su porte chiuse"
-},
-"n_titoli": 50
-}
-},
 "53bee39313acf8a93b1b607d212d4fb890295f1b": {
 "data": "2026-12-17",
 "r": {
@@ -5598,31 +5086,6 @@
 "note": "Partita in stadio aperto, nessuna informazione su chiusura."
 },
 "n_titoli": 33
-}
-},
-"9140ff52bf1c808e35d59e28d00c787104ee3307": {
-"data": "2026-12-16",
-"r": {
-"casa": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna informazione su assenti"
-},
-"ospite": {
-"assenti": [],
-"turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna informazione su assenti"
-},
-"partita": {
-"porte_chiuse": false,
-"campo_neutro": false,
-"note": "nessuna informazione su porte chiuse"
-},
-"n_titoli": 21
 }
 },
 "6d2f37cf4dd4a4aa7197c500377d678d4ca8898c": {
@@ -44270,9 +43733,356 @@
 "n_titoli": 28
 }
 },
-"_ultima": {
-"Atromitos|AEK|2026-12-16": {
-"data": "2026-12-16",
+"351494d5ffd7d960461cca67d6f1c57dfb23339c": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Caleb Taylor",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+19
+],
+"fonte": "Alex Neil confirms Millwall's Caleb Taylor out for weeks after ankle injury in Charlton draw - 懂球帝"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "blocco difensivo per infortunio"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna novità"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "normale confronto"
+},
+"n_titoli": 48
+}
+},
+"2223cd384fe0cd8767c972df189d0621b776fcc4": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 13
+}
+},
+"5039f2b7e845edb73ceb65488a70767dea06e6d9": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna novità rilevante"
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Jordan Archer",
+"ruolo": "portiere",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "probabile",
+"titoli": [
+4
+],
+"fonte": "Gavin Cowan provides injury update on Shrewsbury goalkeeper Jordan Archer - Shropshire Star"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "preoccupazione per infortunio portiere"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "partita di League Two"
+},
+"n_titoli": 7
+}
+},
+"145f25033e47e72a5b1e61cec7e83c6571a0ca0f": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 11
+}
+},
+"17b10b2f88514f1eb15eebf0aaf352b15b914e28": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna assenza segnalata"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna assenza segnalata"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "partita regolare"
+},
+"n_titoli": 32
+}
+},
+"d3bb56ac79c23b2cc917e65d7beb8836fe2d9c35": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Olly Casey",
+"ruolo": "portiere",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+1
+],
+"fonte": "Olly Casey injury blow compounds Blackpool misery as Binnion provides update ahead of New Year’s Day - Blackpool Gazette"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Infortuni limitano la squadra"
+},
+"ospite": {
+"assenti": [
+{
+"nome": "McCann",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "probabile",
+"titoli": [
+12
+],
+"fonte": "Cambridge v Doncaster: McCann's 'good, positive' update regarding injury-hit striker - Yorkshire Post"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Situazione infortunio incerta"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessuna restrizione di pubblico"
+},
+"n_titoli": 14
+}
+},
+"cf06cde16f1ab397de25d54fb3679d1a5f14427f": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": true,
+"clima": "negativo",
+"note": "nuovo tecnico, risultati recenti negativi"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "positivo",
+"note": "buona forma, commenti positivi"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione su assenze"
+},
+"n_titoli": 49
+}
+},
+"7d363c24621e4de86e48f023556b82837b8ecd00": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 27
+}
+},
+"61c5bea325d67eac8b23a9f168b5bfa7cc089d67": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 9
+}
+},
+"324caf06d9cc8ad6553533a3f09848668d2ba9b4": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 8
+}
+},
+"8651488067aaf47d135876ab5b11e4aee69885b7": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna assenza segnalata"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna assenza segnalata"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "partita regolare"
+},
+"n_titoli": 40
+}
+},
+"9c90e633acdf1b2947e7ff1edee0d53f71815b3e": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione rilevante"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione rilevante"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione su chiusura"
+},
+"n_titoli": 3
+}
+},
+"d8168a2eb140e090210682f1cafe43b802db378e": {
+"data": "2027-01-01",
 "r": {
 "casa": {
 "assenti": [],
@@ -44284,20 +44094,67 @@
 "ospite": {
 "assenti": [
 {
-"nome": "Victor Osimhen",
-"ruolo": "attaccante",
-"importanza": "stella",
+"nome": "Jack Currie",
+"ruolo": "portiere",
+"importanza": "titolare",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-11,
-12
+25
 ],
-"fonte": "Osimhen to miss Galatasaray's AEK Champions League tie and next two league games - 懂球帝",
-"visto": "2026-12-15",
-"memoria": true
+"fonte": "Jack Currie details bizarre injury in 'absolutely mental' Oxford United absence - Yahoo News UK"
 }
 ],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "un portiere infortunato"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna restrizione di pubblico"
+},
+"n_titoli": 25
+}
+},
+"dabe8412db3b46ca9eec5b724ea650fe95e14051": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna assenza segnalata"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna assenza segnalata"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "partita regolare"
+},
+"n_titoli": 30
+}
+},
+"c8348299367d4c7fdfee0eae8c0baea500e0f8ad": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"ospite": {
+"assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
@@ -44308,73 +44165,46 @@
 "campo_neutro": false,
 "note": "nessuna informazione su porte chiuse"
 },
-"n_titoli": 21
+"n_titoli": 4
 }
 },
-"Napoli|Fiorentina|2026-12-16": {
-"data": "2026-12-16",
+"abc15b3dd76ce4eacdf96823c2fea1efc399ded5": {
+"data": "2027-01-01",
 "r": {
 "casa": {
-"assenti": [
-{
-"nome": "Sam Beukema",
-"ruolo": "difensore",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-12,
-16
-],
-"fonte": "Napoli, Allegri perde Sam Beukema: c'è lesione, i tempi di recupero del difensore, quante partite salta e chi gioca al suo posto - Calciomercato"
-}
-],
-"turnover": "medio",
+"assenti": [],
+"turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "negativo",
+"clima": "neutro",
+"note": "nessuna novità rilevante"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna novità rilevante"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "partita regolare"
+},
+"n_titoli": 37
+}
+},
+"7ac74e029acfe377271c55768c44cac02752784e": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
 "note": ""
 },
 "ospite": {
-"assenti": [
-{
-"nome": "Orsolini",
-"ruolo": "attaccante",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-26,
-44
-],
-"fonte": "Infortunio Orsolini, resta in osservazione in ospedale: salta la Fiorentina, torna nel 2027 - Tuttosport"
-},
-{
-"nome": "Goncalves",
-"ruolo": "difensore",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-27
-],
-"fonte": "Fiorentina, Goncalves fermo per infortunio: cosa è successo - SNAI sportnews",
-"visto": "2026-12-15",
-"memoria": true
-},
-{
-"nome": "Gonçalves",
-"ruolo": "attaccante",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-26
-],
-"fonte": "Fiorentina, infortunio Gonçalves: le sue condizioni - Fantacalcio",
-"visto": "2026-12-14",
-"memoria": true
-}
-],
+"assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
@@ -44383,11 +44213,557 @@
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Nessuna informazione su porte chiuse"
+"note": ""
+},
+"n_titoli": 4
+}
+},
+"ab6b70599f49310c7a2cf12f459dca7b265e6d22": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Jack Marriott",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+2,
+3
+],
+"fonte": "Reading FC suffer injury blow as Jack Marriott and Haydon Roberts face months out - Reading Chronicle"
+},
+{
+"nome": "Haydon Roberts",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+2
+],
+"fonte": "Reading FC suffer injury blow as Jack Marriott and Haydon Roberts face months out - Reading Chronicle"
+}
+],
+"turnover": "medio",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Numerosi infortuni colpiscono gli attaccanti"
+},
+"ospite": {
+"assenti": [],
+"turnover": "medio",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna assenza confermata"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita regolare senza restrizioni"
+},
+"n_titoli": 9
+}
+},
+"7bf3bddac4b5e0459fc2e708cde644f51bac40f0": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione rilevante"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione rilevante"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione sui titoli"
+},
+"n_titoli": 2
+}
+},
+"25836f20198ede2653b1f585f53b34775834fd74": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione su porte chiuse"
+},
+"n_titoli": 6
+}
+},
+"0a4b2d646fa4a8b937b4fb03c32697a994dd7793": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Bree",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+1
+],
+"fonte": "Solution needed as Bree's long-term injury is already damaging Saints ambitions - Daily Echo"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Infortunio lungo di Bree colpisce la difesa"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna novità rilevante"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita regolare senza restrizioni"
+},
+"n_titoli": 17
+}
+},
+"5fc2a8fd2bc808ee17b10684c4193ce4ee47f82f": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 13
+}
+},
+"bd58fe1b71225c748d073632ef1628066380e3fc": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Mitch Clark",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+3
+],
+"fonte": "Hamstrung Swindon Town struck by yet another injury as Mitch Clark limps out of Exeter City defeat - CounterPress Media"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "molte assenze per infortuni"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna notizia di assenze"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "partita regolare"
+},
+"n_titoli": 12
+}
+},
+"9f00277149514f1389168095c4f7145d92cc44e1": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Mason Hancock",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "probabile",
+"titoli": [
+3
+],
+"fonte": "‘Doesn’t look good’ - Walsall issue early Mason Hancock injury update - Express and Star"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "assenza difensore chiave"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione aggiuntiva"
+},
+"n_titoli": 3
+}
+},
+"57b0f198c03840267a6e42c995d4dbf9ff63ece2": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Jimmy Dunne",
+"ruolo": "difensore",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+14
+],
+"fonte": "QPR captain Jimmy Dunne has ankle surgery and will not train until March as defensive crisis deepens - 懂球帝"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 16
+}
+},
+"7b6d735b1e61a0ef4209580b3824e7bc1f7d920c": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Rabby Nzingoula",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "squalifica",
+"certezza": "certo",
+"titoli": [
+2
+],
+"fonte": "Rabby Nzingoula apologises after red card as West Brom face midfield selection issue - Fan Banter"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "midfield selection issue after red card"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna novità"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "normale"
+},
+"n_titoli": 8
+}
+},
+"1a969289d315698b131b9479adbaf90f2c1fc85a": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Max Power",
+"ruolo": "centrocampista",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+2
+],
+"fonte": "Max Power: Wigan Athletic captain facing long spell out with hamstring injury - BBC"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Due assenti per infortuni lunghi"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 8
+}
+},
+"8b6f1809b63bb0ca5e62864f68a7465edf22f47a": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna assenza segnalata"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna assenza segnalata"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "partita regolare"
+},
+"n_titoli": 20
+}
+},
+"472b918aaa84445ffbdee04d8fc3d054cac5887c": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna novità rilevante"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna novità rilevante"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "partita regolare"
+},
+"n_titoli": 9
+}
+},
+"41daff95a15d8d6f4827a59c8ab4ba9ffcccf750": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "positivo",
+"note": "nessuna novità rilevante"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna novità rilevante"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "partita regolare"
+},
+"n_titoli": 6
+}
+},
+"ae22860952cc89a50d2454fdc9c9551a75bbeb02": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 6
+}
+},
+"6f0b97983e95a31639d7fb4ed1673a21db2ee289": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessun giocatore segnalato assente"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessun giocatore segnalato assente"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessuna informazione su assenze"
 },
 "n_titoli": 50
 }
 },
+"e3b17e689bc638fc4b0ada7c6eb99f1978c570ff": {
+"data": "2027-01-02",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "medio",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Mina fuori, rosa in difficoltà"
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Messias",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+26
+],
+"fonte": "Genoa, infortunio al polpaccio per Messias: ecco le sue condizioni - La Gazzetta dello Sport"
+}
+],
+"turnover": "medio",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Messias infortunato, ma squadra al completo"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita importante, entrambe le squadre con assenti chiave"
+},
+"n_titoli": 50
+}
+},
+"24dc9e965acf35d888833340aa5efea4cf1accfe": {
+"data": "2027-01-02",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Dunk",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+1
+],
+"fonte": "‘Dunk, Mitoma, Boscagli’ - Brighton team news ahead of Manchester United and expected return dates - SussexWorld"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 50
+}
+},
+"_ultima": {
 "Ajax|Getafe|2026-12-17": {
 "data": "2026-12-17",
 "r": {
@@ -55824,9 +56200,9 @@
 "ruolo": "difensore",
 "importanza": "titolare",
 "motivo": "infortunio",
-"certezza": "probabile",
+"certezza": "certo",
 "titoli": [
-21
+19
 ],
 "fonte": "Alex Neil confirms Millwall's Caleb Taylor out for weeks after ankle injury in Charlton draw - 懂球帝"
 },
@@ -55839,7 +56215,9 @@
 "titoli": [
 19
 ],
-"fonte": "3 strikers Millwall should target in January as Josh Coburn’s injury problems continue - Yahoo"
+"fonte": "3 strikers Millwall should target in January as Josh Coburn’s injury problems continue - Yahoo",
+"visto": "2026-12-30",
+"memoria": true
 },
 {
 "nome": "Zak Sturge",
@@ -55850,27 +56228,29 @@
 "titoli": [
 22
 ],
-"fonte": "Cardiff City injury news as Joel Colwill faces late test and Millwall wait on Zak Sturge - Dave.Sport"
+"fonte": "Cardiff City injury news as Joel Colwill faces late test and Millwall wait on Zak Sturge - Dave.Sport",
+"visto": "2026-12-30",
+"memoria": true
 }
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "positivo",
-"note": "Vittoria in rimonta 4-2 col Portsmouth"
+"clima": "negativo",
+"note": "blocco difensivo per infortunio"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna notizia rilevante dai titoli"
+"note": "nessuna novità"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Championship match at The Den"
+"note": "normale confronto"
 },
-"n_titoli": 50
+"n_titoli": 48
 }
 },
 "AFC Wimbledon|Peterboro|2027-01-01": {
@@ -55895,7 +56275,7 @@
 "campo_neutro": false,
 "note": ""
 },
-"n_titoli": 14
+"n_titoli": 13
 }
 },
 "Accrington|Shrewsbury|2027-01-01": {
@@ -55906,10 +56286,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna novità"
+"note": "nessuna novità rilevante"
 },
 "ospite": {
 "assenti": [
+{
+"nome": "Jordan Archer",
+"ruolo": "portiere",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "probabile",
+"titoli": [
+4
+],
+"fonte": "Gavin Cowan provides injury update on Shrewsbury goalkeeper Jordan Archer - Shropshire Star"
+},
 {
 "nome": "Will Brook",
 "ruolo": "portiere",
@@ -55927,14 +56318,14 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "porta infortunata"
+"note": "preoccupazione per infortunio portiere"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "normale"
+"note": "partita di League Two"
 },
-"n_titoli": 4
+"n_titoli": 7
 }
 },
 "Barnsley|Notts County|2027-01-01": {
@@ -55945,21 +56336,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna informazione rilevante nei titoli."
+"note": ""
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna informazione rilevante nei titoli."
+"note": ""
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Nessuna informazione specifica sulla partita."
+"note": ""
 },
-"n_titoli": 10
+"n_titoli": 11
 }
 },
 "Birmingham|Portsmouth|2027-01-01": {
@@ -55970,46 +56361,70 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna informazione specifica su questa partita nei titoli."
+"note": "nessuna assenza segnalata"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Grave emergenza infortuni (11+ assenti), portiere out per questa gara."
+"clima": "neutro",
+"note": "nessuna assenza segnalata"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Portsmouth con grave crisi infortuni, una vittoria in cinque."
+"note": "partita regolare"
 },
-"n_titoli": 28
+"n_titoli": 32
 }
 },
 "Blackpool|Doncaster|2027-01-01": {
 "data": "2027-01-01",
 "r": {
 "casa": {
-"assenti": [],
+"assenti": [
+{
+"nome": "Olly Casey",
+"ruolo": "portiere",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+1
+],
+"fonte": "Olly Casey injury blow compounds Blackpool misery as Binnion provides update ahead of New Year’s Day - Blackpool Gazette"
+}
+],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Nessun giocatore chiave assente oltre Casey."
+"clima": "negativo",
+"note": "Infortuni limitano la squadra"
 },
 "ospite": {
-"assenti": [],
+"assenti": [
+{
+"nome": "McCann",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "probabile",
+"titoli": [
+12
+],
+"fonte": "Cambridge v Doncaster: McCann's 'good, positive' update regarding injury-hit striker - Yorkshire Post"
+}
+],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessun giocatore chiave segnalato come assente."
+"note": "Situazione infortunio incerta"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Partita in stadio aperto, nessuna informazione sul clima."
+"note": "Nessuna restrizione di pubblico"
 },
-"n_titoli": 12
+"n_titoli": 14
 }
 },
 "Bristol City|West Ham|2027-01-01": {
@@ -56026,27 +56441,29 @@
 "titoli": [
 11
 ],
-"fonte": "Bristol City face QPR winless in nine as Scott Twine is ruled out for four to six weeks - 懂球帝"
+"fonte": "Bristol City face QPR winless in nine as Scott Twine is ruled out for four to six weeks - 懂球帝",
+"visto": "2026-12-30",
+"memoria": true
 }
 ],
 "turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Nessuna altra assenza segnalata"
+"nuovo_allenatore": true,
+"clima": "negativo",
+"note": "nuovo tecnico, risultati recenti negativi"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Nessuna assenza confermata"
+"clima": "positivo",
+"note": "buona forma, commenti positivi"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Nessuna informazione su porte chiuse"
+"note": "nessuna informazione su assenze"
 },
-"n_titoli": 40
+"n_titoli": 49
 }
 },
 "Bromley|Stevenage|2027-01-01": {
@@ -56056,90 +56473,746 @@
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Joe Aribo si allena con la squadra; pesante 0-5 col Luton"
+"clima": "neutro",
+"note": ""
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Sconfitta 0-3 col Reading nell'ultima giornata"
+"note": ""
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Nessuna informazione specifica sulla sfida"
+"note": ""
+},
+"n_titoli": 27
+}
+},
+"Colchester|Rotherham|2027-01-01": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 9
+}
+},
+"Crewe|Oldham|2027-01-01": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 8
+}
+},
+"Derby|Blackburn|2027-01-01": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna assenza segnalata"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna assenza segnalata"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "partita regolare"
+},
+"n_titoli": 40
+}
+},
+"Grimsby|Tranmere|2027-01-01": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione rilevante"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione rilevante"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione su chiusura"
+},
+"n_titoli": 3
+}
+},
+"Leyton Orient|Oxford|2027-01-01": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Jack Currie",
+"ruolo": "portiere",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+25
+],
+"fonte": "Jack Currie details bizarre injury in 'absolutely mental' Oxford United absence - Yahoo News UK"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "un portiere infortunato"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna restrizione di pubblico"
+},
+"n_titoli": 25
+}
+},
+"Middlesbrough|Preston|2027-01-01": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna assenza segnalata"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna assenza segnalata"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "partita regolare"
 },
 "n_titoli": 30
 }
+},
+"Newport County|Barnet|2027-01-01": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione su porte chiuse"
+},
+"n_titoli": 4
 }
 },
-"_assenti": {
-"Atromitos|AEK|2026-12-16": {
-"data": "2026-12-16",
-"casa": {},
+"Norwich|Lincoln|2027-01-01": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna novità rilevante"
+},
 "ospite": {
-"victor osimhen": {
-"nome": "Victor Osimhen",
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna novità rilevante"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "partita regolare"
+},
+"n_titoli": 37
+}
+},
+"Port Vale|Fleetwood Town|2027-01-01": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 4
+}
+},
+"Reading|Milton Keynes Dons|2027-01-01": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Jack Marriott",
 "ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+2,
+3
+],
+"fonte": "Reading FC suffer injury blow as Jack Marriott and Haydon Roberts face months out - Reading Chronicle"
+},
+{
+"nome": "Haydon Roberts",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+2
+],
+"fonte": "Reading FC suffer injury blow as Jack Marriott and Haydon Roberts face months out - Reading Chronicle"
+}
+],
+"turnover": "medio",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Numerosi infortuni colpiscono gli attaccanti"
+},
+"ospite": {
+"assenti": [],
+"turnover": "medio",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna assenza confermata"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita regolare senza restrizioni"
+},
+"n_titoli": 9
+}
+},
+"Rochdale|Chesterfield|2027-01-01": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione rilevante"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione rilevante"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione sui titoli"
+},
+"n_titoli": 2
+}
+},
+"Sheffield Weds|Huddersfield|2027-01-01": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione su porte chiuse"
+},
+"n_titoli": 6
+}
+},
+"Southampton|Cardiff|2027-01-01": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Bree",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+1
+],
+"fonte": "Solution needed as Bree's long-term injury is already damaging Saints ambitions - Daily Echo"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Infortunio lungo di Bree colpisce la difesa"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna novità rilevante"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita regolare senza restrizioni"
+},
+"n_titoli": 17
+}
+},
+"Swansea|Charlton|2027-01-01": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 13
+}
+},
+"Swindon|Crawley Town|2027-01-01": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Mitch Clark",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+3
+],
+"fonte": "Hamstrung Swindon Town struck by yet another injury as Mitch Clark limps out of Exeter City defeat - CounterPress Media"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "molte assenze per infortuni"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna notizia di assenze"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "partita regolare"
+},
+"n_titoli": 12
+}
+},
+"Walsall|Cheltenham|2027-01-01": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Mason Hancock",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "probabile",
+"titoli": [
+3
+],
+"fonte": "‘Doesn’t look good’ - Walsall issue early Mason Hancock injury update - Express and Star"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "assenza difensore chiave"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione aggiuntiva"
+},
+"n_titoli": 3
+}
+},
+"Watford|QPR|2027-01-01": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Jimmy Dunne",
+"ruolo": "difensore",
 "importanza": "stella",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-11,
-12
+14
 ],
-"fonte": "Osimhen to miss Galatasaray's AEK Champions League tie and next two league games - 懂球帝",
-"visto": "2026-12-15"
+"fonte": "QPR captain Jimmy Dunne has ankle surgery and will not train until March as defensive crisis deepens - 懂球帝"
 }
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 16
 }
 },
-"Napoli|Fiorentina|2026-12-16": {
-"data": "2026-12-16",
+"West Brom|Stoke|2027-01-01": {
+"data": "2027-01-01",
+"r": {
 "casa": {
-"sam beukema": {
-"nome": "Sam Beukema",
-"ruolo": "difensore",
+"assenti": [
+{
+"nome": "Rabby Nzingoula",
+"ruolo": "centrocampista",
 "importanza": "titolare",
-"motivo": "infortunio",
+"motivo": "squalifica",
 "certezza": "certo",
 "titoli": [
-12,
-16
+2
 ],
-"fonte": "Napoli, Allegri perde Sam Beukema: c'è lesione, i tempi di recupero del difensore, quante partite salta e chi gioca al suo posto - Calciomercato",
-"visto": "2026-12-16"
+"fonte": "Rabby Nzingoula apologises after red card as West Brom face midfield selection issue - Fan Banter"
 }
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "midfield selection issue after red card"
 },
 "ospite": {
-"orsolini": {
-"nome": "Orsolini",
-"ruolo": "attaccante",
-"importanza": "titolare",
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna novità"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "normale"
+},
+"n_titoli": 8
+}
+},
+"Wigan|Bradford|2027-01-01": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Max Power",
+"ruolo": "centrocampista",
+"importanza": "stella",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-26,
-44
+2
 ],
-"fonte": "Infortunio Orsolini, resta in osservazione in ospedale: salta la Fiorentina, torna nel 2027 - Tuttosport",
-"visto": "2026-12-16"
-},
-"goncalves": {
-"nome": "Goncalves",
-"ruolo": "difensore",
-"importanza": "titolare",
-"motivo": "infortunio",
-"certezza": "certo",
-"titoli": [
-27
+"fonte": "Max Power: Wigan Athletic captain facing long spell out with hamstring injury - BBC"
+}
 ],
-"fonte": "Fiorentina, Goncalves fermo per infortunio: cosa è successo - SNAI sportnews",
-"visto": "2026-12-15"
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Due assenti per infortuni lunghi"
 },
-"gonçalves": {
-"nome": "Gonçalves",
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 8
+}
+},
+"Wrexham|Bolton|2027-01-01": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna assenza segnalata"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna assenza segnalata"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "partita regolare"
+},
+"n_titoli": 20
+}
+},
+"Wycombe|Leicester|2027-01-01": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna novità rilevante"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna novità rilevante"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "partita regolare"
+},
+"n_titoli": 9
+}
+},
+"York|Salford|2027-01-01": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "positivo",
+"note": "nessuna novità rilevante"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna novità rilevante"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "partita regolare"
+},
+"n_titoli": 6
+}
+},
+"Burnley|Sheffield United|2027-01-01": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 6
+}
+},
+"Leeds|Everton|2027-01-01": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessun giocatore segnalato assente"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessun giocatore segnalato assente"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessuna informazione su assenze"
+},
+"n_titoli": 50
+}
+},
+"Cagliari|Genoa|2027-01-02": {
+"data": "2027-01-02",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "medio",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Mina fuori, rosa in difficoltà"
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Messias",
 "ruolo": "attaccante",
 "importanza": "titolare",
 "motivo": "infortunio",
@@ -56147,11 +57220,61 @@
 "titoli": [
 26
 ],
-"fonte": "Fiorentina, infortunio Gonçalves: le sue condizioni - Fantacalcio",
-"visto": "2026-12-14"
+"fonte": "Genoa, infortunio al polpaccio per Messias: ecco le sue condizioni - La Gazzetta dello Sport"
+}
+],
+"turnover": "medio",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Messias infortunato, ma squadra al completo"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita importante, entrambe le squadre con assenti chiave"
+},
+"n_titoli": 50
+}
+},
+"Brighton|Man United|2027-01-02": {
+"data": "2027-01-02",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Dunk",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+1
+],
+"fonte": "‘Dunk, Mitoma, Boscagli’ - Brighton team news ahead of Manchester United and expected return dates - SussexWorld"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 50
 }
 }
 },
+"_assenti": {
 "Ajax|Getafe|2026-12-17": {
 "data": "2026-12-17",
 "casa": {},
@@ -62415,12 +63538,12 @@
 "ruolo": "difensore",
 "importanza": "titolare",
 "motivo": "infortunio",
-"certezza": "probabile",
+"certezza": "certo",
 "titoli": [
-21
+19
 ],
 "fonte": "Alex Neil confirms Millwall's Caleb Taylor out for weeks after ankle injury in Charlton draw - 懂球帝",
-"visto": "2026-12-30"
+"visto": "2026-12-31"
 },
 "josh coburn": {
 "nome": "Josh Coburn",
@@ -62458,6 +63581,18 @@
 "data": "2027-01-01",
 "casa": {},
 "ospite": {
+"jordan archer": {
+"nome": "Jordan Archer",
+"ruolo": "portiere",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "probabile",
+"titoli": [
+4
+],
+"fonte": "Gavin Cowan provides injury update on Shrewsbury goalkeeper Jordan Archer - Shropshire Star",
+"visto": "2026-12-31"
+},
 "will brook": {
 "nome": "Will Brook",
 "ruolo": "portiere",
@@ -62484,8 +63619,34 @@
 },
 "Blackpool|Doncaster|2027-01-01": {
 "data": "2027-01-01",
-"casa": {},
-"ospite": {}
+"casa": {
+"olly casey": {
+"nome": "Olly Casey",
+"ruolo": "portiere",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+1
+],
+"fonte": "Olly Casey injury blow compounds Blackpool misery as Binnion provides update ahead of New Year’s Day - Blackpool Gazette",
+"visto": "2026-12-31"
+}
+},
+"ospite": {
+"mccann": {
+"nome": "McCann",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "probabile",
+"titoli": [
+12
+],
+"fonte": "Cambridge v Doncaster: McCann's 'good, positive' update regarding injury-hit striker - Yorkshire Post",
+"visto": "2026-12-31"
+}
+}
 },
 "Bristol City|West Ham|2027-01-01": {
 "data": "2027-01-01",
@@ -62508,6 +63669,279 @@
 "Bromley|Stevenage|2027-01-01": {
 "data": "2027-01-01",
 "casa": {},
+"ospite": {}
+},
+"Colchester|Rotherham|2027-01-01": {
+"data": "2027-01-01",
+"casa": {},
+"ospite": {}
+},
+"Crewe|Oldham|2027-01-01": {
+"data": "2027-01-01",
+"casa": {},
+"ospite": {}
+},
+"Derby|Blackburn|2027-01-01": {
+"data": "2027-01-01",
+"casa": {},
+"ospite": {}
+},
+"Grimsby|Tranmere|2027-01-01": {
+"data": "2027-01-01",
+"casa": {},
+"ospite": {}
+},
+"Leyton Orient|Oxford|2027-01-01": {
+"data": "2027-01-01",
+"casa": {},
+"ospite": {
+"jack currie": {
+"nome": "Jack Currie",
+"ruolo": "portiere",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+25
+],
+"fonte": "Jack Currie details bizarre injury in 'absolutely mental' Oxford United absence - Yahoo News UK",
+"visto": "2026-12-31"
+}
+}
+},
+"Middlesbrough|Preston|2027-01-01": {
+"data": "2027-01-01",
+"casa": {},
+"ospite": {}
+},
+"Newport County|Barnet|2027-01-01": {
+"data": "2027-01-01",
+"casa": {},
+"ospite": {}
+},
+"Norwich|Lincoln|2027-01-01": {
+"data": "2027-01-01",
+"casa": {},
+"ospite": {}
+},
+"Port Vale|Fleetwood Town|2027-01-01": {
+"data": "2027-01-01",
+"casa": {},
+"ospite": {}
+},
+"Reading|Milton Keynes Dons|2027-01-01": {
+"data": "2027-01-01",
+"casa": {
+"jack marriott": {
+"nome": "Jack Marriott",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+2,
+3
+],
+"fonte": "Reading FC suffer injury blow as Jack Marriott and Haydon Roberts face months out - Reading Chronicle",
+"visto": "2026-12-31"
+},
+"haydon roberts": {
+"nome": "Haydon Roberts",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+2
+],
+"fonte": "Reading FC suffer injury blow as Jack Marriott and Haydon Roberts face months out - Reading Chronicle",
+"visto": "2026-12-31"
+}
+},
+"ospite": {}
+},
+"Rochdale|Chesterfield|2027-01-01": {
+"data": "2027-01-01",
+"casa": {},
+"ospite": {}
+},
+"Sheffield Weds|Huddersfield|2027-01-01": {
+"data": "2027-01-01",
+"casa": {},
+"ospite": {}
+},
+"Southampton|Cardiff|2027-01-01": {
+"data": "2027-01-01",
+"casa": {
+"bree": {
+"nome": "Bree",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+1
+],
+"fonte": "Solution needed as Bree's long-term injury is already damaging Saints ambitions - Daily Echo",
+"visto": "2026-12-31"
+}
+},
+"ospite": {}
+},
+"Swansea|Charlton|2027-01-01": {
+"data": "2027-01-01",
+"casa": {},
+"ospite": {}
+},
+"Swindon|Crawley Town|2027-01-01": {
+"data": "2027-01-01",
+"casa": {
+"mitch clark": {
+"nome": "Mitch Clark",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+3
+],
+"fonte": "Hamstrung Swindon Town struck by yet another injury as Mitch Clark limps out of Exeter City defeat - CounterPress Media",
+"visto": "2026-12-31"
+}
+},
+"ospite": {}
+},
+"Walsall|Cheltenham|2027-01-01": {
+"data": "2027-01-01",
+"casa": {
+"mason hancock": {
+"nome": "Mason Hancock",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "probabile",
+"titoli": [
+3
+],
+"fonte": "‘Doesn’t look good’ - Walsall issue early Mason Hancock injury update - Express and Star",
+"visto": "2026-12-31"
+}
+},
+"ospite": {}
+},
+"Watford|QPR|2027-01-01": {
+"data": "2027-01-01",
+"casa": {},
+"ospite": {
+"jimmy dunne": {
+"nome": "Jimmy Dunne",
+"ruolo": "difensore",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+14
+],
+"fonte": "QPR captain Jimmy Dunne has ankle surgery and will not train until March as defensive crisis deepens - 懂球帝",
+"visto": "2026-12-31"
+}
+}
+},
+"West Brom|Stoke|2027-01-01": {
+"data": "2027-01-01",
+"casa": {
+"rabby nzingoula": {
+"nome": "Rabby Nzingoula",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "squalifica",
+"certezza": "certo",
+"titoli": [
+2
+],
+"fonte": "Rabby Nzingoula apologises after red card as West Brom face midfield selection issue - Fan Banter",
+"visto": "2026-12-31"
+}
+},
+"ospite": {}
+},
+"Wigan|Bradford|2027-01-01": {
+"data": "2027-01-01",
+"casa": {
+"max power": {
+"nome": "Max Power",
+"ruolo": "centrocampista",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+2
+],
+"fonte": "Max Power: Wigan Athletic captain facing long spell out with hamstring injury - BBC",
+"visto": "2026-12-31"
+}
+},
+"ospite": {}
+},
+"Wrexham|Bolton|2027-01-01": {
+"data": "2027-01-01",
+"casa": {},
+"ospite": {}
+},
+"Wycombe|Leicester|2027-01-01": {
+"data": "2027-01-01",
+"casa": {},
+"ospite": {}
+},
+"York|Salford|2027-01-01": {
+"data": "2027-01-01",
+"casa": {},
+"ospite": {}
+},
+"Burnley|Sheffield United|2027-01-01": {
+"data": "2027-01-01",
+"casa": {},
+"ospite": {}
+},
+"Leeds|Everton|2027-01-01": {
+"data": "2027-01-01",
+"casa": {},
+"ospite": {}
+},
+"Cagliari|Genoa|2027-01-02": {
+"data": "2027-01-02",
+"casa": {},
+"ospite": {
+"messias": {
+"nome": "Messias",
+"ruolo": "attaccante",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+26
+],
+"fonte": "Genoa, infortunio al polpaccio per Messias: ecco le sue condizioni - La Gazzetta dello Sport",
+"visto": "2026-12-31"
+}
+}
+},
+"Brighton|Man United|2027-01-02": {
+"data": "2027-01-02",
+"casa": {
+"dunk": {
+"nome": "Dunk",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+1
+],
+"fonte": "‘Dunk, Mitoma, Boscagli’ - Brighton team news ahead of Manchester United and expected return dates - SussexWorld",
+"visto": "2026-12-31"
+}
+},
 "ospite": {}
 }
 }
