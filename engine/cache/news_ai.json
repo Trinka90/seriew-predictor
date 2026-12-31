@@ -45495,6 +45495,442 @@
 "n_titoli": 19
 }
 },
+"0018a794b204923c6a2947589a2efb1d83488584": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Difesa indebolita da infortuni"
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Raul Jimenez",
+"ruolo": "attaccante",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+30
+],
+"fonte": "Wolves injury update regarding Raul Jimenez emerges - Yahoo"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Attacco senza Jimenez"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Sfida dura per entrambe le squadre"
+},
+"n_titoli": 49
+}
+},
+"521fc54f43bb1ebb328f0ed9abe5fe4abef4fa2b": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 12
+}
+},
+"5bab6cc23b46a70504d5fb4c729d0b69e9754d5a": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna novità rilevante"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "infortuni numerosi ma senza nomi"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "partita senza indicazioni particolari"
+},
+"n_titoli": 33
+}
+},
+"7aba126895b1194b69ecd4f2c284939e97e5d1be": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Olly Casey",
+"ruolo": "portiere",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+1
+],
+"fonte": "Olly Casey injury blow compounds Blackpool misery as Binnion provides update ahead of New Year’s Day - Blackpool Gazette"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Infortuni limitano la squadra"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Attaccante fuori per infortunio"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessuna restrizione di pubblico"
+},
+"n_titoli": 15
+}
+},
+"bc5c225037a93ebc016dd9d20fc6183e2e96446b": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna assenza confermata"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna assenza confermata"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessuna informazione su chiusura"
+},
+"n_titoli": 46
+}
+},
+"030b73c8f596330b546b8521ec0eced61916e719": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Attesa ansiosa per Payne"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessuna informazione su porte chiuse"
+},
+"n_titoli": 9
+}
+},
+"986e1799b06a16b10e65e738d17fd6f5c48a1826": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna assenza confermata"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna assenza confermata"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione su chiusura"
+},
+"n_titoli": 40
+}
+},
+"3a824fcc514868c81981276ef5228dcedadc1c28": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione rilevante nei titoli."
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "positivo",
+"note": "Ottimo momento: cinque vittorie nelle ultime sei partite."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessuna informazione particolare."
+},
+"n_titoli": 4
+}
+},
+"17c66b30156e01d26b242865a3b914c0a18ef51e": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "positivo",
+"note": "Leader della Championship, aggiornamenti positivi sugli infortuni."
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "positivo",
+"note": "Forma eccellente dopo il 6-0 su West Brom."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Boxing Day, entrambe le squadre in ottima forma."
+},
+"n_titoli": 30
+}
+},
+"02b2f53e3aa94599cdf97c0cc0bb00a6ba6a6e6c": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "positivo",
+"note": "Invitti negli ultimi 6 confronti diretti"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 6
+}
+},
+"02cf64836fba9e86540fb0a41b90a516aede11e9": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": true,
+"clima": "positivo",
+"note": "Tomasson nuovo allenatore, vittoria contro Charlton, top 6 in reach"
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Oyegoke",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+1,
+23
+],
+"fonte": "Sheehan confirms Oyegoke, Elerewe and McGrandles out: 'Dan, Deji and Conor are still going to be out' - 懂球帝"
+},
+{
+"nome": "Elerewe",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+1,
+23
+],
+"fonte": "Sheehan confirms Oyegoke, Elerewe and McGrandles out: 'Dan, Deji and Conor are still going to be out' - 懂球帝"
+},
+{
+"nome": "McGrandles",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+1,
+23
+],
+"fonte": "Sheehan confirms Oyegoke, Elerewe and McGrandles out: 'Dan, Deji and Conor are still going to be out' - 懂球帝"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Tre assenti per infortunio, sconfitta a Burnley, Sheehan critica arbitro"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Norwich in forma con nuovo allenatore, Lincoln privo di tre titolari"
+},
+"n_titoli": 36
+}
+},
+"8824b9922b9e09beaac27c2282643c7f39345b7b": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna informazione rilevante nei titoli."
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessun titolo disponibile."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessuna informazione rilevante."
+},
+"n_titoli": 3
+}
+},
+"ec3e3b036e8a38adeefacd3f86882f03b3f19262": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna assenza confermata per Sheffield Wednesday."
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna assenza confermata per Huddersfield Town."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita senza indicazioni di chiusura stadio."
+},
+"n_titoli": 8
+}
+},
+"e9cc5f95921a47020c6894cd166bb7c36eb64b6e": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Bree infortunato, squadra in attesa"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessun assente, squadra completa"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita regolare, nessuna chiusura"
+},
+"n_titoli": 20
+}
+},
+"ded99a974f741b039ee78e37035de16f1b7e0424": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "positivo",
+"note": "Eom Ji-Sung in grande forma, 5 gol in 6 partite"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "positivo",
+"note": "Vittoria contro Southampton, McConville rientrato"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita di Capodanno in Championship"
+},
+"n_titoli": 16
+}
+},
 "_ultima": {
 "Ajax|Getafe|2026-12-17": {
 "data": "2026-12-17",
@@ -56936,7 +57372,9 @@
 "titoli": [
 21
 ],
-"fonte": "Alex Neil confirms Millwall's Caleb Taylor out for weeks after ankle injury in Charlton draw - 懂球帝"
+"fonte": "Alex Neil confirms Millwall's Caleb Taylor out for weeks after ankle injury in Charlton draw - 懂球帝",
+"visto": "2026-12-31",
+"memoria": true
 },
 {
 "nome": "Josh Coburn",
@@ -56968,21 +57406,33 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": ""
+"note": "Difesa indebolita da infortuni"
 },
 "ospite": {
-"assenti": [],
+"assenti": [
+{
+"nome": "Raul Jimenez",
+"ruolo": "attaccante",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+30
+],
+"fonte": "Wolves injury update regarding Raul Jimenez emerges - Yahoo"
+}
+],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": ""
+"note": "Attacco senza Jimenez"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Millwall con difesa indebolita"
+"note": "Sfida dura per entrambe le squadre"
 },
-"n_titoli": 50
+"n_titoli": 49
 }
 },
 "AFC Wimbledon|Peterboro|2027-01-01": {
@@ -57083,7 +57533,7 @@
 "campo_neutro": false,
 "note": ""
 },
-"n_titoli": 11
+"n_titoli": 12
 }
 },
 "Birmingham|Portsmouth|2027-01-01": {
@@ -57094,21 +57544,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione su assenti"
+"note": "nessuna novità rilevante"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "squadra con infortuni numerosi"
+"note": "infortuni numerosi ma senza nomi"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "partita regolare"
+"note": "partita senza indicazioni particolari"
 },
-"n_titoli": 32
+"n_titoli": 33
 }
 },
 "Blackpool|Doncaster|2027-01-01": {
@@ -57131,7 +57581,7 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "Nessuna altra novità"
+"note": "Infortuni limitano la squadra"
 },
 "ospite": {
 "assenti": [
@@ -57151,15 +57601,15 @@
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Nessuna informazione su assenze"
+"clima": "negativo",
+"note": "Attaccante fuori per infortunio"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
 "note": "Nessuna restrizione di pubblico"
 },
-"n_titoli": 14
+"n_titoli": 15
 }
 },
 "Bristol City|West Ham|2027-01-01": {
@@ -57184,21 +57634,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna assenza segnalata"
+"note": "Nessuna assenza confermata"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna assenza segnalata"
+"note": "Nessuna assenza confermata"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "partita regolare"
+"note": "Nessuna informazione su chiusura"
 },
-"n_titoli": 48
+"n_titoli": 46
 }
 },
 "Bromley|Stevenage|2027-01-01": {
@@ -57234,21 +57684,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "Jack Payne incerto per la partita"
+"note": "Attesa ansiosa per Payne"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna novità"
+"note": ""
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Nessuna informazione aggiuntiva"
+"note": "Nessuna informazione su porte chiuse"
 },
-"n_titoli": 10
+"n_titoli": 9
 }
 },
 "Crewe|Oldham|2027-01-01": {
@@ -57296,7 +57746,7 @@
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "derby senza info su assenze"
+"note": "nessuna informazione su chiusura"
 },
 "n_titoli": 40
 }
@@ -57309,21 +57759,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione rilevante"
+"note": "Nessuna informazione rilevante nei titoli."
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna informazione rilevante"
+"clima": "positivo",
+"note": "Ottimo momento: cinque vittorie nelle ultime sei partite."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "nessuna informazione su chiusura"
+"note": "Nessuna informazione particolare."
 },
-"n_titoli": 3
+"n_titoli": 4
 }
 },
 "Leyton Orient|Oxford|2027-01-01": {
@@ -57371,21 +57821,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "positivo",
-"note": "nessuna novità rilevante"
+"note": "Leader della Championship, aggiornamenti positivi sugli infortuni."
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "positivo",
-"note": "nessuna novità rilevante"
+"note": "Forma eccellente dopo il 6-0 su West Brom."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "partita regolare"
+"note": "Boxing Day, entrambe le squadre in ottima forma."
 },
-"n_titoli": 31
+"n_titoli": 30
 }
 },
 "Newport County|Barnet|2027-01-01": {
@@ -57395,8 +57845,8 @@
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": ""
+"clima": "positivo",
+"note": "Invitti negli ultimi 6 confronti diretti"
 },
 "ospite": {
 "assenti": [],
@@ -57410,7 +57860,7 @@
 "campo_neutro": false,
 "note": ""
 },
-"n_titoli": 4
+"n_titoli": 6
 }
 },
 "Norwich|Lincoln|2027-01-01": {
@@ -57419,9 +57869,9 @@
 "casa": {
 "assenti": [],
 "turnover": "nessuno",
-"nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Nessuna assenza confermata per Norwich"
+"nuovo_allenatore": true,
+"clima": "positivo",
+"note": "Tomasson nuovo allenatore, vittoria contro Charlton, top 6 in reach"
 },
 "ospite": {
 "assenti": [
@@ -57432,18 +57882,20 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-24
+1,
+23
 ],
 "fonte": "Sheehan confirms Oyegoke, Elerewe and McGrandles out: 'Dan, Deji and Conor are still going to be out' - 懂球帝"
 },
 {
 "nome": "Elerewe",
-"ruolo": "difensore",
+"ruolo": "centrocampista",
 "importanza": "titolare",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-24
+1,
+23
 ],
 "fonte": "Sheehan confirms Oyegoke, Elerewe and McGrandles out: 'Dan, Deji and Conor are still going to be out' - 懂球帝"
 },
@@ -57454,7 +57906,8 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-24
+1,
+23
 ],
 "fonte": "Sheehan confirms Oyegoke, Elerewe and McGrandles out: 'Dan, Deji and Conor are still going to be out' - 懂球帝"
 }
@@ -57462,14 +57915,14 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "Tre titolari fuori per infortunio"
+"note": "Tre assenti per infortunio, sconfitta a Burnley, Sheehan critica arbitro"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Nessuna informazione su porte chiuse"
+"note": "Norwich in forma con nuovo allenatore, Lincoln privo di tre titolari"
 },
-"n_titoli": 37
+"n_titoli": 36
 }
 },
 "Port Vale|Fleetwood Town|2027-01-01": {
@@ -57554,21 +58007,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione rilevante"
+"note": "Nessuna informazione rilevante nei titoli."
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione rilevante"
+"note": "Nessun titolo disponibile."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "nessuna informazione sui titoli"
+"note": "Nessuna informazione rilevante."
 },
-"n_titoli": 2
+"n_titoli": 3
 }
 },
 "Sheffield Weds|Huddersfield|2027-01-01": {
@@ -57579,21 +58032,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": ""
+"note": "Nessuna assenza confermata per Sheffield Wednesday."
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": ""
+"note": "Nessuna assenza confermata per Huddersfield Town."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": ""
+"note": "Partita senza indicazioni di chiusura stadio."
 },
-"n_titoli": 7
+"n_titoli": 8
 }
 },
 "Southampton|Cardiff|2027-01-01": {
@@ -57617,20 +58070,20 @@
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Infortunio di Bree penalizza i Saints"
+"clima": "neutro",
+"note": "Bree infortunato, squadra in attesa"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna novità rilevante"
+"note": "Nessun assente, squadra completa"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Partita regolare senza restrizioni"
+"note": "Partita regolare, nessuna chiusura"
 },
 "n_titoli": 20
 }
@@ -57643,21 +58096,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "positivo",
-"note": "Eom in grande forma con 5 gol in 6 partite"
+"note": "Eom Ji-Sung in grande forma, 5 gol in 6 partite"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "positivo",
-"note": "Vittoria su Southampton, McConville rientrato"
+"note": "Vittoria contro Southampton, McConville rientrato"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Nessun assente rilevante nei titoli"
+"note": "Partita di Capodanno in Championship"
 },
-"n_titoli": 15
+"n_titoli": 16
 }
 },
 "Swindon|Crawley Town|2027-01-01": {
@@ -64367,7 +64820,20 @@
 "visto": "2026-12-30"
 }
 },
-"ospite": {}
+"ospite": {
+"raul jimenez": {
+"nome": "Raul Jimenez",
+"ruolo": "attaccante",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+30
+],
+"fonte": "Wolves injury update regarding Raul Jimenez emerges - Yahoo",
+"visto": "2026-12-31"
+}
+}
 },
 "AFC Wimbledon|Peterboro|2027-01-01": {
 "data": "2027-01-01",
@@ -64528,19 +64994,21 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-24
+1,
+23
 ],
 "fonte": "Sheehan confirms Oyegoke, Elerewe and McGrandles out: 'Dan, Deji and Conor are still going to be out' - 懂球帝",
 "visto": "2026-12-31"
 },
 "elerewe": {
 "nome": "Elerewe",
-"ruolo": "difensore",
+"ruolo": "centrocampista",
 "importanza": "titolare",
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-24
+1,
+23
 ],
 "fonte": "Sheehan confirms Oyegoke, Elerewe and McGrandles out: 'Dan, Deji and Conor are still going to be out' - 懂球帝",
 "visto": "2026-12-31"
@@ -64552,7 +65020,8 @@
 "motivo": "infortunio",
 "certezza": "certo",
 "titoli": [
-24
+1,
+23
 ],
 "fonte": "Sheehan confirms Oyegoke, Elerewe and McGrandles out: 'Dan, Deji and Conor are still going to be out' - 懂球帝",
 "visto": "2026-12-31"
