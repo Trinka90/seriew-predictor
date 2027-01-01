@@ -42118,6 +42118,414 @@
 "n_titoli": 7
 }
 },
+"e03602a09168c312aee207cea8c758a74bd03a76": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Doughty",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "in dubbio",
+"titoli": [
+6
+],
+"fonte": "Millwall boss gives update on Doughty and Osei-Tutu ahead of potential left-back problem against Wolves - Southwark News"
+},
+{
+"nome": "Osei-Tutu",
+"ruolo": "difensore",
+"importanza": "riserva",
+"motivo": "infortunio",
+"certezza": "in dubbio",
+"titoli": [
+6
+],
+"fonte": "Millwall boss gives update on Doughty and Osei-Tutu ahead of potential left-back problem against Wolves - Southwark News"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Difficoltà difensiva per infortuni"
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Raul Jimenez",
+"ruolo": "attaccante",
+"importanza": "stella",
+"motivo": "infortunio",
+"certezza": "in dubbio",
+"titoli": [
+28
+],
+"fonte": "Wolves injury update regarding Raul Jimenez emerges - Yahoo"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Attacco incerto per infortuni"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Sfida equilibrata con assenze difensive"
+},
+"n_titoli": 42
+}
+},
+"18c98d67ebb60ac1c737a99824acbecb3f039f2f": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione su porte chiuse"
+},
+"n_titoli": 13
+}
+},
+"43061d73d98b1bcce18fce6ae90844ba24b9689d": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Jordan Archer",
+"ruolo": "portiere",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "in dubbio",
+"titoli": [
+7
+],
+"fonte": "Gavin Cowan provides injury update on Shrewsbury goalkeeper Jordan Archer - Shropshire Star"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 9
+}
+},
+"d31dce106636fdd037bbaaafdbe34827ae5ed513": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna informazione su assenti"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "nessuna informazione su porte chiuse"
+},
+"n_titoli": 11
+}
+},
+"bbbe70d90e30e8b6ac326e1019a89cd46206b306": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "molti infortuni ma nessun nome specifico"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "anche Portsmouth colpita da infortuni"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "partita senza restrizioni"
+},
+"n_titoli": 33
+}
+},
+"f864063529fed73852a2ecad4dc5b33fe1f4b385": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Olly Casey",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "certo",
+"titoli": [
+1
+],
+"fonte": "Blackpool injury update: Casey out long-term, Earl and Taylor to return to action soon - Blackpool Gazette"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Infortuni limitano la rosa"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Attaccante incerto per infortunio"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessuna informazione su porte chiuse"
+},
+"n_titoli": 16
+}
+},
+"1032a622f1b0618b57c0208eda8eda749ab3809c": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "nessuna assenza segnalata"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Bowen fuori per infortunio"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "partita regolare"
+},
+"n_titoli": 49
+}
+},
+"b0a18e472739c8138bd5efb7bcf599a1f437ff77": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "negativo",
+"note": "Sconfitta 0-5 col Luton, 24° in classifica, difesa criticata"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Sconfitta 0-3 col Reading nell'ultima giornata"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Nessuna informazione su assenze o squalifiche nei titoli"
+},
+"n_titoli": 21
+}
+},
+"35c2db853bd00153ddedff0e11db515273f368ff": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [
+{
+"nome": "Jack Payne",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "probabile",
+"titoli": [
+2
+],
+"fonte": "Colchester United face anxious wait over Jack Payne ahead of Rotherham clash - Colchester Gazette"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Jack Payne in dubbio per infortunio"
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": ""
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": ""
+},
+"n_titoli": 14
+}
+},
+"a3860bc316b130c73da9315afb933d861d4ba14d": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "positivo",
+"note": "Vittoria nell'ultima giornata contro il Tranmere"
+},
+"ospite": {
+"assenti": [
+{
+"nome": "Fawunmi",
+"ruolo": "attaccante",
+"importanza": "riserva",
+"motivo": "infortunio",
+"certezza": "probabile",
+"titoli": [
+5
+],
+"fonte": "Micky Mellon on prospect of injured Fawunmi returning to resume Oldham Athletic loan - Oldham Times"
+}
+],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Fawunmi infortunato, rientro solo in prospettiva"
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita di Capodanno in League Two"
+},
+"n_titoli": 8
+}
+},
+"7caf1e986650909237f1dd7c1831dc59bf4054ad": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna assenza confermata per Derby."
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna assenza confermata per Blackburn."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita senza indicazioni di chiusura."
+},
+"n_titoli": 34
+}
+},
+"d2f3a3ae0e43db15f21e291c7e54567a570df650": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna assenza confermata per Leyton Orient."
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna assenza confermata per Oxford."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita senza indicazioni di chiusura stadio."
+},
+"n_titoli": 23
+}
+},
+"14823b3ac75930ce72344c118d3f3279fbae6562": {
+"data": "2027-01-01",
+"r": {
+"casa": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna assenza confermata per la partita."
+},
+"ospite": {
+"assenti": [],
+"turnover": "nessuno",
+"nuovo_allenatore": false,
+"clima": "neutro",
+"note": "Nessuna assenza confermata per la partita."
+},
+"partita": {
+"porte_chiuse": false,
+"campo_neutro": false,
+"note": "Partita senza indicazioni di porte chiuse."
+},
+"n_titoli": 30
+}
+},
 "_ultima": {
 "Kasimpasa|Fenerbahce|2026-12-18": {
 "data": "2026-12-18",
@@ -52648,6 +53056,28 @@
 "casa": {
 "assenti": [
 {
+"nome": "Doughty",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "in dubbio",
+"titoli": [
+6
+],
+"fonte": "Millwall boss gives update on Doughty and Osei-Tutu ahead of potential left-back problem against Wolves - Southwark News"
+},
+{
+"nome": "Osei-Tutu",
+"ruolo": "difensore",
+"importanza": "riserva",
+"motivo": "infortunio",
+"certezza": "in dubbio",
+"titoli": [
+6
+],
+"fonte": "Millwall boss gives update on Doughty and Osei-Tutu ahead of potential left-back problem against Wolves - Southwark News"
+},
+{
 "nome": "Caleb Taylor",
 "ruolo": "difensore",
 "importanza": "titolare",
@@ -52690,7 +53120,7 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "dubbio su difensori chiave"
+"note": "Difficoltà difensiva per infortuni"
 },
 "ospite": {
 "assenti": [
@@ -52699,24 +53129,22 @@
 "ruolo": "attaccante",
 "importanza": "stella",
 "motivo": "infortunio",
-"certezza": "certo",
+"certezza": "in dubbio",
 "titoli": [
-30
+28
 ],
-"fonte": "Wolves injury update regarding Raul Jimenez emerges - Yahoo",
-"visto": "2026-12-31",
-"memoria": true
+"fonte": "Wolves injury update regarding Raul Jimenez emerges - Yahoo"
 }
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna novità"
+"clima": "negativo",
+"note": "Attacco incerto per infortuni"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "partita regolare"
+"note": "Sfida equilibrata con assenze difensive"
 },
 "n_titoli": 42
 }
@@ -52729,19 +53157,19 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": ""
+"note": "nessuna informazione su assenti"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": ""
+"note": "nessuna informazione su assenti"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": ""
+"note": "nessuna informazione su porte chiuse"
 },
 "n_titoli": 13
 }
@@ -52754,7 +53182,7 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna novità rilevante"
+"note": ""
 },
 "ospite": {
 "assenti": [
@@ -52763,9 +53191,9 @@
 "ruolo": "portiere",
 "importanza": "titolare",
 "motivo": "infortunio",
-"certezza": "probabile",
+"certezza": "in dubbio",
 "titoli": [
-6
+7
 ],
 "fonte": "Gavin Cowan provides injury update on Shrewsbury goalkeeper Jordan Archer - Shropshire Star"
 },
@@ -52786,12 +53214,12 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "infortunio portiere"
+"note": ""
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "partita regolare"
+"note": ""
 },
 "n_titoli": 9
 }
@@ -52804,21 +53232,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione rilevante"
+"note": "nessuna informazione su assenti"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione rilevante"
+"note": "nessuna informazione su assenti"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
 "note": "nessuna informazione su porte chiuse"
 },
-"n_titoli": 10
+"n_titoli": 11
 }
 },
 "Birmingham|Portsmouth|2027-01-01": {
@@ -52829,21 +53257,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "Nessun giocatore specificato assente"
+"note": "molti infortuni ma nessun nome specifico"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "Nessun giocatore specificato assente"
+"note": "anche Portsmouth colpita da infortuni"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Nessuna informazione su porte chiuse"
+"note": "partita senza restrizioni"
 },
-"n_titoli": 29
+"n_titoli": 33
 }
 },
 "Blackpool|Doncaster|2027-01-01": {
@@ -52866,7 +53294,7 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "negativo",
-"note": "Infortunio importante per Blackpool"
+"note": "Infortuni limitano la rosa"
 },
 "ospite": {
 "assenti": [
@@ -52886,15 +53314,15 @@
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": "Nessuna novità rilevante"
+"clima": "negativo",
+"note": "Attaccante incerto per infortunio"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Partita regolare"
+"note": "Nessuna informazione su porte chiuse"
 },
-"n_titoli": 14
+"n_titoli": 16
 }
 },
 "Bristol City|West Ham|2027-01-01": {
@@ -52918,8 +53346,8 @@
 ],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Setback injuries per i Bristol City"
+"clima": "neutro",
+"note": "nessuna assenza segnalata"
 },
 "ospite": {
 "assenti": [
@@ -52941,14 +53369,14 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Solo Bowen fuori per infortunio"
+"note": "Bowen fuori per infortunio"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Nessuna restrizione di pubblico"
+"note": "partita regolare"
 },
-"n_titoli": 41
+"n_titoli": 49
 }
 },
 "Bromley|Stevenage|2027-01-01": {
@@ -52958,45 +53386,57 @@
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": ""
+"clima": "negativo",
+"note": "Sconfitta 0-5 col Luton, 24° in classifica, difesa criticata"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": ""
+"note": "Sconfitta 0-3 col Reading nell'ultima giornata"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": ""
+"note": "Nessuna informazione su assenze o squalifiche nei titoli"
 },
-"n_titoli": 19
+"n_titoli": 21
 }
 },
 "Colchester|Rotherham|2027-01-01": {
 "data": "2027-01-01",
 "r": {
 "casa": {
-"assenti": [],
+"assenti": [
+{
+"nome": "Jack Payne",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "probabile",
+"titoli": [
+2
+],
+"fonte": "Colchester United face anxious wait over Jack Payne ahead of Rotherham clash - Colchester Gazette"
+}
+],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "Nessuna novità rilevante oltre l'incertezza su Payne"
+"note": "Jack Payne in dubbio per infortunio"
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "negativo",
-"note": "Titoli focalizzati su incidenti e scuse"
+"clima": "neutro",
+"note": ""
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "Partita regolare senza restrizioni"
+"note": ""
 },
 "n_titoli": 14
 }
@@ -53008,22 +53448,34 @@
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
-"clima": "neutro",
-"note": "nessuna informazione su assenti"
+"clima": "positivo",
+"note": "Vittoria nell'ultima giornata contro il Tranmere"
 },
 "ospite": {
-"assenti": [],
+"assenti": [
+{
+"nome": "Fawunmi",
+"ruolo": "attaccante",
+"importanza": "riserva",
+"motivo": "infortunio",
+"certezza": "probabile",
+"titoli": [
+5
+],
+"fonte": "Micky Mellon on prospect of injured Fawunmi returning to resume Oldham Athletic loan - Oldham Times"
+}
+],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione su assenti"
+"note": "Fawunmi infortunato, rientro solo in prospettiva"
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "nessuna informazione su porte chiuse"
+"note": "Partita di Capodanno in League Two"
 },
-"n_titoli": 9
+"n_titoli": 8
 }
 },
 "Derby|Blackburn|2027-01-01": {
@@ -53034,21 +53486,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione su assenti"
+"note": "Nessuna assenza confermata per Derby."
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna informazione su assenti"
+"note": "Nessuna assenza confermata per Blackburn."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "nessuna informazione su porte chiuse"
+"note": "Partita senza indicazioni di chiusura."
 },
-"n_titoli": 39
+"n_titoli": 34
 }
 },
 "Grimsby|Tranmere|2027-01-01": {
@@ -53084,7 +53536,7 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": ""
+"note": "Nessuna assenza confermata per Leyton Orient."
 },
 "ospite": {
 "assenti": [
@@ -53103,16 +53555,16 @@
 }
 ],
 "turnover": "nessuno",
-"nuovo_allenatore": true,
+"nuovo_allenatore": false,
 "clima": "neutro",
-"note": ""
+"note": "Nessuna assenza confermata per Oxford."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": ""
+"note": "Partita senza indicazioni di chiusura stadio."
 },
-"n_titoli": 24
+"n_titoli": 23
 }
 },
 "Middlesbrough|Preston|2027-01-01": {
@@ -53150,21 +53602,21 @@
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna novità rilevante"
+"note": "Nessuna assenza confermata per la partita."
 },
 "ospite": {
 "assenti": [],
 "turnover": "nessuno",
 "nuovo_allenatore": false,
 "clima": "neutro",
-"note": "nessuna novità rilevante"
+"note": "Nessuna assenza confermata per la partita."
 },
 "partita": {
 "porte_chiuse": false,
 "campo_neutro": false,
-"note": "partita regolare"
+"note": "Partita senza indicazioni di porte chiuse."
 },
-"n_titoli": 25
+"n_titoli": 30
 }
 },
 "Newport County|Barnet|2027-01-01": {
@@ -59761,6 +60213,30 @@
 "Millwall|Wolves|2027-01-01": {
 "data": "2027-01-01",
 "casa": {
+"doughty": {
+"nome": "Doughty",
+"ruolo": "difensore",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "in dubbio",
+"titoli": [
+6
+],
+"fonte": "Millwall boss gives update on Doughty and Osei-Tutu ahead of potential left-back problem against Wolves - Southwark News",
+"visto": "2027-01-01"
+},
+"osei-tutu": {
+"nome": "Osei-Tutu",
+"ruolo": "difensore",
+"importanza": "riserva",
+"motivo": "infortunio",
+"certezza": "in dubbio",
+"titoli": [
+6
+],
+"fonte": "Millwall boss gives update on Doughty and Osei-Tutu ahead of potential left-back problem against Wolves - Southwark News",
+"visto": "2027-01-01"
+},
 "caleb taylor": {
 "nome": "Caleb Taylor",
 "ruolo": "difensore",
@@ -59804,12 +60280,12 @@
 "ruolo": "attaccante",
 "importanza": "stella",
 "motivo": "infortunio",
-"certezza": "certo",
+"certezza": "in dubbio",
 "titoli": [
-30
+28
 ],
 "fonte": "Wolves injury update regarding Raul Jimenez emerges - Yahoo",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 }
 }
 },
@@ -59827,9 +60303,9 @@
 "ruolo": "portiere",
 "importanza": "titolare",
 "motivo": "infortunio",
-"certezza": "probabile",
+"certezza": "in dubbio",
 "titoli": [
-6
+7
 ],
 "fonte": "Gavin Cowan provides injury update on Shrewsbury goalkeeper Jordan Archer - Shropshire Star",
 "visto": "2027-01-01"
@@ -59928,13 +60404,39 @@
 },
 "Colchester|Rotherham|2027-01-01": {
 "data": "2027-01-01",
-"casa": {},
+"casa": {
+"jack payne": {
+"nome": "Jack Payne",
+"ruolo": "centrocampista",
+"importanza": "titolare",
+"motivo": "infortunio",
+"certezza": "probabile",
+"titoli": [
+2
+],
+"fonte": "Colchester United face anxious wait over Jack Payne ahead of Rotherham clash - Colchester Gazette",
+"visto": "2027-01-01"
+}
+},
 "ospite": {}
 },
 "Crewe|Oldham|2027-01-01": {
 "data": "2027-01-01",
 "casa": {},
-"ospite": {}
+"ospite": {
+"fawunmi": {
+"nome": "Fawunmi",
+"ruolo": "attaccante",
+"importanza": "riserva",
+"motivo": "infortunio",
+"certezza": "probabile",
+"titoli": [
+5
+],
+"fonte": "Micky Mellon on prospect of injured Fawunmi returning to resume Oldham Athletic loan - Oldham Times",
+"visto": "2027-01-01"
+}
+}
 },
 "Derby|Blackburn|2027-01-01": {
 "data": "2027-01-01",
